@@ -1,0 +1,39 @@
+{
+ "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
+ "v": 1,
+ "models": {
+  "props/barrel": {
+   "file": "models/props/barrel.742c2ebf.glb",
+   "bytes": 27888,
+   "raw": 32060,
+   "sha384": "sha384-ryx8+9KkVtZwmUiMWVqBZNNGc+X5aub7gNrbfSqqrhyKjDWsbrGhrw8+qf2b2xU/",
+   "tris": 207,
+   "anim": [],
+   "parts": [
+    "barrel_small"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "note": "3d-s0 sample — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/chest": {
+   "file": "models/props/chest.4b52f3ec.glb",
+   "bytes": 47632,
+   "raw": 81412,
+   "sha384": "sha384-L/LZljJtkzgT1i9m/VG/EXv0MsLr2kY4ryqWHep6vnjSMMk7rmXzYSpVWg2nVXpj",
+   "tris": 728,
+   "anim": [],
+   "parts": [
+    "chest",
+    "chest_lid"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "note": "3d-s0 sample — restyled Soft Cel by ThreeKit at load"
+  }
+ },
+ "built": "2026-12-04T10:32:45.538Z",
+ "keep": []
+}
