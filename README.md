@@ -23,6 +23,9 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `nature/cloud_big` | 52 KB | 672 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
 | `nature/flower_a` | 16 KB | 262 | CC0 | Quaternius (Textured Fantasy Nature, 2017) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `nature/flower_b` | 19 KB | 316 | CC0 | Quaternius (Textured Fantasy Nature, 2017) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `nature/palm_a` | 12 KB | 206 | CC0 | Kenney (Nature Kit 2.1, kenney.nl) · kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons |
+| `nature/palm_b` | 13 KB | 220 | CC0 | Kenney (Nature Kit 2.1, kenney.nl) · kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons |
+| `nature/palm_c` | 18 KB | 356 | CC0 | Kenney (Nature Kit 2.1, kenney.nl) · kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons |
 | `nature/rock_a` | 3 KB | 18 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
 | `nature/rock_b` | 4 KB | 26 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
 | `nature/rock_c` | 5 KB | 40 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |

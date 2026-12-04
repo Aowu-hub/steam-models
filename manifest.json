@@ -227,6 +227,62 @@
    "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
   },
+  "nature/palm_a": {
+   "file": "models/nature/palm_a.1c5817a4.glb",
+   "bytes": 12400,
+   "raw": 30204,
+   "sha384": "sha384-QcXxHZGW1N3cBw+MOTu2FRbw7uIyVEDndIkt+GRQEOcTaFo/px0x2J8SxqRCxi+R",
+   "tris": 206,
+   "anim": [],
+   "parts": [
+    "Icosphere",
+    "Icosphere.001",
+    "Icosphere.002",
+    "tree_palm"
+   ],
+   "license": "CC0",
+   "credit": "Kenney (Nature Kit 2.1, kenney.nl)",
+   "source": "kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons",
+   "note": "3d-s1c — ✨ polished by the 🧊 3DKit chat: + 3 coconuts (Blender, tools/models/palm_polish.py) · recoloured to the Dashboree palm palette (bake.mjs RECOLOR) · restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/palm_b": {
+   "file": "models/nature/palm_b.50bc7a07.glb",
+   "bytes": 13196,
+   "raw": 31732,
+   "sha384": "sha384-7Sb92WXruqgydeALFyFffIaYj+4nIQDG/7vC98ycgjfisjAlB+DuZnx94PPsofCE",
+   "tris": 220,
+   "anim": [],
+   "parts": [
+    "Icosphere",
+    "Icosphere.001",
+    "Icosphere.002",
+    "tree_palmBend"
+   ],
+   "license": "CC0",
+   "credit": "Kenney (Nature Kit 2.1, kenney.nl)",
+   "source": "kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons",
+   "note": "3d-s1c — ✨ polished by the 🧊 3DKit chat: + 3 coconuts (Blender, tools/models/palm_polish.py) · recoloured to the Dashboree palm palette (bake.mjs RECOLOR) · restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/palm_c": {
+   "file": "models/nature/palm_c.1e413ea7.glb",
+   "bytes": 18088,
+   "raw": 47316,
+   "sha384": "sha384-7npF7ORO1bZzcjDvKyYKeVRUjvcn6ELKtNJp5iU3d0Ok/rzDZsFMhccvHqFU/gnY",
+   "tris": 356,
+   "anim": [],
+   "parts": [
+    "Icosphere",
+    "Icosphere.001",
+    "Icosphere.002",
+    "tree_palmDetailedTall",
+    "leafs",
+    "leafs.001"
+   ],
+   "license": "CC0",
+   "credit": "Kenney (Nature Kit 2.1, kenney.nl)",
+   "source": "kenney.nl/assets/nature-kit · CC0 copy github.com/BastiaanOlij/godot-vr-weapons",
+   "note": "3d-s1c — ✨ polished by the 🧊 3DKit chat: + 3 coconuts (Blender, tools/models/palm_polish.py) · recoloured to the Dashboree palm palette (bake.mjs RECOLOR) · restyled Soft Cel by ThreeKit at load"
+  },
   "nature/rock_a": {
    "file": "models/nature/rock_a.d3202719.glb",
    "bytes": 2860,
@@ -484,6 +540,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-04T11:24:12.183Z",
+ "built": "2026-12-04T15:42:09.129Z",
  "keep": []
 }
