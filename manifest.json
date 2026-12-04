@@ -2,6 +2,351 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "food/apple": {
+   "file": "models/food/apple.2ac4113c.glb",
+   "bytes": 11452,
+   "raw": 21644,
+   "sha384": "sha384-TyYbB9NIkEKj9GRaPmfy7T4iYR3V8xL4Y8WR8KjudfwcAIywutVdvp/KjplWTs1g",
+   "tris": 192,
+   "anim": [],
+   "parts": [
+    "Icosphere"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Food Pack Vol.1, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "food/banana": {
+   "file": "models/food/banana.29312546.glb",
+   "bytes": 7108,
+   "raw": 12332,
+   "sha384": "sha384-2ZUeB4uxLhZUru9n/sbOeHn4IlWA+sIgcdP0eqM14JDFlcknw2p789iSOhZCs235",
+   "tris": 104,
+   "anim": [],
+   "parts": [
+    "Cylinder"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Food Pack Vol.1, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "food/cherry": {
+   "file": "models/food/cherry.52ff8831.glb",
+   "bytes": 15724,
+   "raw": 31276,
+   "sha384": "sha384-V9WgiBlqlhl2jxsleH6XZ2texXGH1/uKvSIZmuc4Yv6vvPZBPcl6SWrnD9bkAzaG",
+   "tris": 280,
+   "anim": [],
+   "parts": [
+    "Icosphere"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Food Pack Vol.1, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "food/orange": {
+   "file": "models/food/orange.e90e8c56.glb",
+   "bytes": 6964,
+   "raw": 11708,
+   "sha384": "sha384-pb3vynUS5RjFJblIpKJeipaKosRyjPqcJyfmF6uVXam8S07yPtGUQ+LpAUA4eIfs",
+   "tris": 100,
+   "anim": [],
+   "parts": [
+    "Icosphere"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Food Pack Vol.1, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "items/jar_a": {
+   "file": "models/items/jar_a.a31cee88.glb",
+   "bytes": 15712,
+   "raw": 21180,
+   "sha384": "sha384-c2kw7sTN0C9fKL/uqnBn4w7mIDQJnHkk4Lgu756zQ8x/V+0REgzDusVhNb8RvDyf",
+   "tris": 188,
+   "anim": [],
+   "parts": [
+    "jar_A_medium"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Restaurant Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "items/jar_b": {
+   "file": "models/items/jar_b.5cda713f.glb",
+   "bytes": 15876,
+   "raw": 21180,
+   "sha384": "sha384-LUoAAX2j21HB4cacaXfxRJ/egBxYNKyRprPlqwB3REML4QZVUyzILm+NqKTCQ+Lg",
+   "tris": 188,
+   "anim": [],
+   "parts": [
+    "jar_B_medium"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Restaurant Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "items/jar_c": {
+   "file": "models/items/jar_c.22020595.glb",
+   "bytes": 15644,
+   "raw": 21180,
+   "sha384": "sha384-rYSxSYF+TVr5QGhRHB5DA+GOUCDQH//2CYZ4stqRj3ZSy3vypVkD4ZWH5tMnOt5u",
+   "tris": 188,
+   "anim": [],
+   "parts": [
+    "jar_C_medium"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Restaurant Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "items/jar_d": {
+   "file": "models/items/jar_d.8992a8ac.glb",
+   "bytes": 15856,
+   "raw": 21180,
+   "sha384": "sha384-EPXzx/sv3//mGQYmamEyrSPnEyLwNjagf7fY6jV75MbdOWYsCN1E7XciI/PiWcCG",
+   "tris": 188,
+   "anim": [],
+   "parts": [
+    "jar_D_medium"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Restaurant Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "items/key": {
+   "file": "models/items/key.32e3b8b0.glb",
+   "bytes": 14624,
+   "raw": 18172,
+   "sha384": "sha384-3kLtXIopHGUvx0jpQjQ91Z5aPrwg/POgi57GUHoQRw/bFFmxg96JZqs2uj8PivL+",
+   "tris": 160,
+   "anim": [],
+   "parts": [
+    "key"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "items/keyring": {
+   "file": "models/items/keyring.de48ccfa.glb",
+   "bytes": 57856,
+   "raw": 79524,
+   "sha384": "sha384-3nb29m3kUldMSxm7zHdKqqg5Lz90mDoEG1I9edJSoJSZIMp42XBY34TqpZjOamOV",
+   "tris": 728,
+   "anim": [],
+   "parts": [
+    "keyring"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/bush_a": {
+   "file": "models/nature/bush_a.f9f0058e.glb",
+   "bytes": 7260,
+   "raw": 10880,
+   "sha384": "sha384-lxy+4vwx1MbgYRzcgLAlDWEwp4w0TFNyCgUI5whdjX5c2XivDK345b6OZfTeCuw3",
+   "tris": 86,
+   "anim": [],
+   "parts": [
+    "Bush1"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Nature Pack Essentials vol.3, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .fbx (material colours) by the 🧊 3DKit chat"
+  },
+  "nature/bush_b": {
+   "file": "models/nature/bush_b.2a9d13d6.glb",
+   "bytes": 7872,
+   "raw": 12824,
+   "sha384": "sha384-qDXBRWDsgpZX36unQvTN/vMOXwRxEwTU3LAcN1cA1wCHgLCdlMx8HxywadlJex8d",
+   "tris": 104,
+   "anim": [],
+   "parts": [
+    "Bush3"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Nature Pack Essentials vol.3, 2016)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .fbx (material colours) by the 🧊 3DKit chat"
+  },
+  "nature/cloud_big": {
+   "file": "models/nature/cloud_big.c4906af1.glb",
+   "bytes": 53328,
+   "raw": 73480,
+   "sha384": "sha384-ILxi4JqdCWSloRxEJypvbPTpO0Ju9KhO2Bou8dMr5NbRWt636FyrGe9eM5egbVqk",
+   "tris": 672,
+   "anim": [],
+   "parts": [
+    "cloud_big"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/flower_a": {
+   "file": "models/nature/flower_a.8b5af11d.glb",
+   "bytes": 16564,
+   "raw": 29208,
+   "sha384": "sha384-g3mG8LnafGvlnDm1+ttyprxyJS0oaBoiw3quhQPLD+tn3fWPYcE1C6Cg+ZB9avW/",
+   "tris": 262,
+   "anim": [],
+   "parts": [
+    "Flower"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Textured Fantasy Nature, 2017)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "nature/flower_b": {
+   "file": "models/nature/flower_b.60bc1096.glb",
+   "bytes": 19756,
+   "raw": 35040,
+   "sha384": "sha384-S0jKfUb2l9CQl2lM8C9uLr8Qlrc0myitxzNGBBY62Q/ylsh8TYSLV1pr6K/fYCwi",
+   "tris": 316,
+   "anim": [],
+   "parts": [
+    "Flower"
+   ],
+   "license": "CC0",
+   "credit": "Quaternius (Textured Fantasy Nature, 2017)",
+   "source": "quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load · converted from .blend (palette PNG re-linked) by the 🧊 3DKit chat"
+  },
+  "nature/rock_a": {
+   "file": "models/nature/rock_a.d3202719.glb",
+   "bytes": 2860,
+   "raw": 2840,
+   "sha384": "sha384-7kajbt1I54i0di6fDfIYWf1b5LTESbV6UB3RTB9Nb3YB4JmBfffivXVPUxDusuxx",
+   "tris": 18,
+   "anim": [],
+   "parts": [
+    "rock_single_A"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/rock_b": {
+   "file": "models/nature/rock_b.2ba0b993.glb",
+   "bytes": 3816,
+   "raw": 3724,
+   "sha384": "sha384-QYOf+CLFXSFlP52mS7PAOy/u4XFrYNKcRGViu7ld54aawnpY16hBYQzgZnY2rAv/",
+   "tris": 26,
+   "anim": [],
+   "parts": [
+    "rock_single_B"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/rock_c": {
+   "file": "models/nature/rock_c.a687f8b0.glb",
+   "bytes": 4660,
+   "raw": 5236,
+   "sha384": "sha384-UYkYJuMpxbdosfweCtbzYrMwCI+QN304kTDh9VOQlHM791b1vLF4ulvZv9XpwWjP",
+   "tris": 40,
+   "anim": [],
+   "parts": [
+    "rock_single_C"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/rock_d": {
+   "file": "models/nature/rock_d.f01bee4e.glb",
+   "bytes": 3632,
+   "raw": 3292,
+   "sha384": "sha384-VwLlVQBkbgs+ZcDPFHPWkJS3oecezHn52MQZKBfT4cU7cUfTr6n1DxCJKlauR0th",
+   "tris": 22,
+   "anim": [],
+   "parts": [
+    "rock_single_D"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/rock_e": {
+   "file": "models/nature/rock_e.0f0f7007.glb",
+   "bytes": 6348,
+   "raw": 8584,
+   "sha384": "sha384-bCVIVDJ4A88UXez2MhovfIqzdcPFcavSo9Qw/pujbvyH+G2CTnaPAdL2kfLeYBVV",
+   "tris": 71,
+   "anim": [],
+   "parts": [
+    "rock_single_E"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/tree_a": {
+   "file": "models/nature/tree_a.44565ee6.glb",
+   "bytes": 4912,
+   "raw": 6316,
+   "sha384": "sha384-Zfy69RZOn7kX0QrzYaht4CTZPIFbIXubvTJpHSTMgm8mnv/pTp3fkOeUjsxBceiy",
+   "tris": 50,
+   "anim": [],
+   "parts": [
+    "tree_single_A"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/tree_b": {
+   "file": "models/nature/tree_b.c48823c9.glb",
+   "bytes": 17008,
+   "raw": 24676,
+   "sha384": "sha384-UEb+tO2ZQ4ktBBJYBWe+Ehe6c7TNm9K1QoWYN/rEKtMxb7u0RrKKExDgaAz7gFzl",
+   "tris": 220,
+   "anim": [],
+   "parts": [
+    "tree_single_B"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "nature/waterlily": {
+   "file": "models/nature/waterlily.0515ad87.glb",
+   "bytes": 6188,
+   "raw": 8236,
+   "sha384": "sha384-iRfV/+GzCtQa32mh71uaAHUlTquiccZ4Od2+GnnC7iPxmDYrU4SlZOKG7qBB57J8",
+   "tris": 68,
+   "anim": [],
+   "parts": [
+    "waterlily_A"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
   "props/barrel": {
    "file": "models/props/barrel.742c2ebf.glb",
    "bytes": 27888,
@@ -16,6 +361,36 @@
    "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
    "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
    "note": "3d-s0 sample — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/book_set": {
+   "file": "models/props/book_set.0bb9f4d7.glb",
+   "bytes": 15892,
+   "raw": 22072,
+   "sha384": "sha384-XgASbbOwCMhQgcrbMJqVa70w1mqsemOo4/WsPl/Kur9xYQrWTScUdGMzUtXqA0N0",
+   "tris": 196,
+   "anim": [],
+   "parts": [
+    "book_set"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Furniture Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/candle_triple": {
+   "file": "models/props/candle_triple.92bfa384.glb",
+   "bytes": 15532,
+   "raw": 22268,
+   "sha384": "sha384-Bf6glA0rzPCdeoSnCsWDo/voQ6eHTsCJ8LQCZI6mczO9Ne9BDJZ9MKLkIbHHXPjB",
+   "tris": 198,
+   "anim": [],
+   "parts": [
+    "candle_triple"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   },
   "props/chest": {
    "file": "models/props/chest.4b52f3ec.glb",
@@ -32,8 +407,83 @@
    "credit": "Kay Lousberg (KayKit Dungeon Remastered)",
    "source": "github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
    "note": "3d-s0 sample — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/crate_a": {
+   "file": "models/props/crate_a.fec432c2.glb",
+   "bytes": 9380,
+   "raw": 15176,
+   "sha384": "sha384-xSN8IJ8cRIhqC+wbntouPpvAFqWBiiwRKvLgCxF9GDcuayGoWAdVtbUbUZlfG/dy",
+   "tris": 132,
+   "anim": [],
+   "parts": [
+    "crate_A_big"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/crate_b": {
+   "file": "models/props/crate_b.1f245940.glb",
+   "bytes": 9320,
+   "raw": 15176,
+   "sha384": "sha384-GKko7bN0pH5Us3EhnIltmp2UzG4X4N+bRgFI1QchZxqRWV12L+SafuIjIfvq8s2j",
+   "tris": 132,
+   "anim": [],
+   "parts": [
+    "crate_B_big"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Medieval Hexagon Pack)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/lamp_table": {
+   "file": "models/props/lamp_table.4ffb48e8.glb",
+   "bytes": 31000,
+   "raw": 43220,
+   "sha384": "sha384-nelBPtQNUYQKiGccZPRJDTHpIYcH0MYuuT/Kr//yz5wWUxBzVh2dRaBaNjah3qLl",
+   "tris": 392,
+   "anim": [],
+   "parts": [
+    "lamp_table"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Furniture Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/pillow_a": {
+   "file": "models/props/pillow_a.ca0c07de.glb",
+   "bytes": 8456,
+   "raw": 10180,
+   "sha384": "sha384-DPwwIQC/8jPbt5v52tCIezLMvm29qcnUkcBGiLYhUG/YqSEFg5KdGxkg1CH7AMXZ",
+   "tris": 86,
+   "anim": [],
+   "parts": [
+    "pillow_A"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Furniture Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/pillow_b": {
+   "file": "models/props/pillow_b.4ea854f4.glb",
+   "bytes": 8620,
+   "raw": 10180,
+   "sha384": "sha384-V7VqXguXOUhlQPHHt+ne9VeU6j8gfjrGVL6+mQ9wbmMFs979To1t/BsQJHVB6pdw",
+   "tris": 86,
+   "anim": [],
+   "parts": [
+    "pillow_B"
+   ],
+   "license": "CC0",
+   "credit": "Kay Lousberg (KayKit Furniture Bits)",
+   "source": "github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-04T10:32:45.538Z",
+ "built": "2026-12-04T11:24:12.183Z",
  "keep": []
 }

@@ -8,8 +8,38 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 
 | Model | Size | Triangles | Licence | Credit |
 |---|---|---|---|---|
+| `food/apple` | 11 KB | 192 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `food/banana` | 7 KB | 104 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `food/cherry` | 15 KB | 280 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `food/orange` | 7 KB | 100 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `items/jar_a` | 15 KB | 188 | CC0 | Kay Lousberg (KayKit Restaurant Bits) · github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 |
+| `items/jar_b` | 16 KB | 188 | CC0 | Kay Lousberg (KayKit Restaurant Bits) · github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 |
+| `items/jar_c` | 15 KB | 188 | CC0 | Kay Lousberg (KayKit Restaurant Bits) · github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 |
+| `items/jar_d` | 15 KB | 188 | CC0 | Kay Lousberg (KayKit Restaurant Bits) · github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 |
+| `items/key` | 14 KB | 160 | CC0 | Kay Lousberg (KayKit Dungeon Remastered) · github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 |
+| `items/keyring` | 57 KB | 728 | CC0 | Kay Lousberg (KayKit Dungeon Remastered) · github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 |
+| `nature/bush_a` | 7 KB | 86 | CC0 | Quaternius (Nature Pack Essentials vol.3, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `nature/bush_b` | 8 KB | 104 | CC0 | Quaternius (Nature Pack Essentials vol.3, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `nature/cloud_big` | 52 KB | 672 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/flower_a` | 16 KB | 262 | CC0 | Quaternius (Textured Fantasy Nature, 2017) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `nature/flower_b` | 19 KB | 316 | CC0 | Quaternius (Textured Fantasy Nature, 2017) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
+| `nature/rock_a` | 3 KB | 18 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/rock_b` | 4 KB | 26 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/rock_c` | 5 KB | 40 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/rock_d` | 4 KB | 22 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/rock_e` | 6 KB | 71 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/tree_a` | 5 KB | 50 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/tree_b` | 17 KB | 220 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `nature/waterlily` | 6 KB | 68 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
 | `props/barrel` | 27 KB | 207 | CC0 | Kay Lousberg (KayKit Dungeon Remastered) · github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 |
+| `props/book_set` | 16 KB | 196 | CC0 | Kay Lousberg (KayKit Furniture Bits) · github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 |
+| `props/candle_triple` | 15 KB | 198 | CC0 | Kay Lousberg (KayKit Dungeon Remastered) · github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 |
 | `props/chest` | 47 KB | 728 | CC0 | Kay Lousberg (KayKit Dungeon Remastered) · github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 |
+| `props/crate_a` | 9 KB | 132 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `props/crate_b` | 9 KB | 132 | CC0 | Kay Lousberg (KayKit Medieval Hexagon Pack) · github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 |
+| `props/lamp_table` | 30 KB | 392 | CC0 | Kay Lousberg (KayKit Furniture Bits) · github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 |
+| `props/pillow_a` | 8 KB | 86 | CC0 | Kay Lousberg (KayKit Furniture Bits) · github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 |
+| `props/pillow_b` | 8 KB | 86 | CC0 | Kay Lousberg (KayKit Furniture Bits) · github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 |
 
 - `manifest.json` = name → hashed file · bytes · sha384 · triangles · licence. A hashed file never changes; the build keeps the previous set one more round.
 - Gate: only .glb / .png / .json / .md · ≤ 2 MB per model (VRM ≤ 6 MB) · metadata stripped · WebP textures ≤ 1024 px · meshopt compression.
