@@ -8,6 +8,7 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 
 | Model | Size | Triangles | Licence | Credit |
 |---|---|---|---|---|
+| `creatures/pudding` | 1158 KB | 10710 | Tripo | Aowu (Tripo AI model, Pudding the baby elephant) · Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs) |
 | `food/apple` | 11 KB | 192 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/banana` | 7 KB | 104 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/cherry` | 15 KB | 280 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |

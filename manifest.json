@@ -2,6 +2,23 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "creatures/pudding": {
+   "file": "models/creatures/pudding.4cbf7f43.glb",
+   "bytes": 1185440,
+   "raw": 1433772,
+   "sha384": "sha384-B+YAyFoSHsPh4NF3usXb6RDjOttSauKaei5Mt4Q97+/8YVvxMEdY4HyOzDl+U0sh",
+   "tris": 10710,
+   "anim": [],
+   "parts": [
+    "pudding_mesh",
+    "pudding",
+    "body"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Pudding the baby elephant)",
+   "source": "Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs)",
+   "note": "av-farm2 — Pudding in Avateer 3D: K.models.load('creatures/pudding'), driven by the hidden trunklet (AvateerView3D PUD), hero Soft Cel look"
+  },
   "food/apple": {
    "file": "models/food/apple.2ac4113c.glb",
    "bytes": 11452,
@@ -540,6 +557,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-04T15:42:09.129Z",
+ "built": "2026-12-11T16:06:22.443Z",
  "keep": []
 }
