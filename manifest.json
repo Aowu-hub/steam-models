@@ -2,6 +2,51 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "creatures/glowmoth": {
+   "file": "models/creatures/glowmoth.5ca5bd6b.glb",
+   "bytes": 411076,
+   "raw": 315212,
+   "sha384": "sha384-CoRR50eV37UEXYN8PjzTZCUL6tNUIbsxi/ggA7RXfk9OvV4lnmERr8TGMLlvnHoE",
+   "tris": 6206,
+   "anim": [],
+   "parts": [
+    "tripo_node_9fe06433-a08a-45c0-b94a-5da03a971aa5"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Glowmoth)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/glowmoth/3-tripo/glowmoth_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
+   "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/glowmoth')"
+  },
+  "creatures/goldtail": {
+   "file": "models/creatures/goldtail.7a57c7bf.glb",
+   "bytes": 390008,
+   "raw": 292364,
+   "sha384": "sha384-1BV4P4DcfDEGNaH1v8UsEjqCFlsdN1wjMh6TbGnKl9FQucxN9RQzVdlHkQpHtg15",
+   "tris": 6361,
+   "anim": [],
+   "parts": [
+    "tripo_node_53f89a38-99cd-4a53-bd43-b48872234b09"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Goldtail)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
+   "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/goldtail')"
+  },
+  "creatures/phuwi": {
+   "file": "models/creatures/phuwi.6a1cff92.glb",
+   "bytes": 309648,
+   "raw": 202252,
+   "sha384": "sha384-weorTcEe5pZbILJdl/nZMQP0TNLgf8f7pgKRjvA5lBTV7MzaFkMb+Ez+78ehk3P2",
+   "tris": 6442,
+   "anim": [],
+   "parts": [
+    "tripo_node_3b85cdf0-fecc-4991-832a-ec8553664391"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Phuwi)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/phuwi/3-tripo/phuwi_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
+   "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/phuwi')"
+  },
   "creatures/pudding": {
    "file": "models/creatures/pudding.4cbf7f43.glb",
    "bytes": 1185440,
@@ -18,6 +63,53 @@
    "credit": "Aowu (Tripo AI model, Pudding the baby elephant)",
    "source": "Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs)",
    "note": "av-farm2 — Pudding in Avateer 3D: K.models.load('creatures/pudding'), driven by the hidden trunklet (AvateerView3D PUD), hero Soft Cel look"
+  },
+  "creatures/ridger": {
+   "file": "models/creatures/ridger.bc6ed5db.glb",
+   "bytes": 263828,
+   "raw": 301052,
+   "sha384": "sha384-DSGAXcHjH41V8aSB0clJWWZrxMjx+vToMJaaUbdgVb8yWQRTfkCZfkGNKCyi7FKs",
+   "tris": 3467,
+   "anim": [],
+   "parts": [
+    "tripo_node_27a6027c-7266-4717-8c21-1a78cc5c6c9d",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Ridger the raptor)",
+   "source": "Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json",
+   "note": "3d-lv1 — 🦕 Lost Valley style sample for Pinball 3D: K.models.load('creatures/ridger', {height: 2.2}) = the 2 Raptor Run raptors"
+  },
+  "creatures/splashell": {
+   "file": "models/creatures/splashell.c8a0a62f.glb",
+   "bytes": 359936,
+   "raw": 213036,
+   "sha384": "sha384-Dkv5cX4jhxESBiJWEg5Xb8+IGt2QPNl15rHIn1rcmCxev7PVJd7vNGNo5XImJHJR",
+   "tris": 6158,
+   "anim": [],
+   "parts": [
+    "tripo_node_024bddbd-ccc6-4619-9ee6-2595cd1e9fd4"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Splashell)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
+   "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/splashell')"
+  },
+  "creatures/toucanoo": {
+   "file": "models/creatures/toucanoo.89f685b1.glb",
+   "bytes": 471392,
+   "raw": 349256,
+   "sha384": "sha384-R6W4M2TWobMIPif8bgaQJn88Ziqp9E+7o7O9pJtdA+3mdJddYaJ5WdUZKHojvCR7",
+   "tris": 6618,
+   "anim": [],
+   "parts": [
+    "tripo_node_bdac38b5-3f92-4435-a306-0301a1db2816"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Toucanoo)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/toucanoo/3-tripo/toucanoo_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
+   "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/toucanoo')"
   },
   "food/apple": {
    "file": "models/food/apple.2ac4113c.glb",
@@ -557,6 +649,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-11T16:06:22.443Z",
+ "built": "2026-12-18T21:27:59.458Z",
  "keep": []
 }
