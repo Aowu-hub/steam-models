@@ -2,6 +2,270 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "creatures/baby_ankylo": {
+   "file": "models/creatures/baby_ankylo.88676ce4.glb",
+   "bytes": 76516,
+   "raw": 163320,
+   "sha384": "sha384-k6fki8TZVDqRxnH5VFiY+nfFvPzhD44DHL7XpD44VWjYjMrpqSkxJcIsTLLppV0D",
+   "tris": 1998,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_ankylo",
+    "rig_dino4",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'ankylo' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_ankylo', {height}) · dino4 plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_bird": {
+   "file": "models/creatures/baby_bird.7100a84c.glb",
+   "bytes": 61560,
+   "raw": 126280,
+   "sha384": "sha384-oIah6fAF6z9vcy/r3oPSB9hLTsS5JOLSDiixsLJ6rHnaj1jI3MPIXUnzQ0WhtYvD",
+   "tris": 1746,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_bird",
+    "rig_bird",
+    "body"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'bird' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_bird', {height}) · bird plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_duckbill": {
+   "file": "models/creatures/baby_duckbill.78cfb60f.glb",
+   "bytes": 65540,
+   "raw": 135320,
+   "sha384": "sha384-wDZUkSZ8ebbO+093rwMwlt9CT1xBSQMt5aAs91rdzO8AZJI3wUIUWOtm9FaTidCl",
+   "tris": 1908,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_duckbill",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'duckbill' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_duckbill', {height}) · dino plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_fluffy": {
+   "file": "models/creatures/baby_fluffy.56093238.glb",
+   "bytes": 71496,
+   "raw": 150176,
+   "sha384": "sha384-/lpWKbgisYSPq3lQhUZKM3Y1NwWqgh13NvngmZ+thdrvmQDua9QBjOh1AEI+DvEi",
+   "tris": 1860,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_fluffy",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'fluffy' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_fluffy', {height}) · dino plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_longneck": {
+   "file": "models/creatures/baby_longneck.d73d39e0.glb",
+   "bytes": 70576,
+   "raw": 149348,
+   "sha384": "sha384-qO2F0F//olog6jTZvEwPPZyvsKhUCiiRcr/cnni021Vku1xvdPd0+Lb+NLneAf/s",
+   "tris": 1980,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_longneck",
+    "rig_dino4",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'longneck' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_longneck', {height}) · dino4 plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_ptero": {
+   "file": "models/creatures/baby_ptero.71ebc2e7.glb",
+   "bytes": 59072,
+   "raw": 115856,
+   "sha384": "sha384-YWDOAMaekUsT/PIpRjHhGl+PeezTlo6nYvb3gYIzIVMhlrBPc1TrZdCdsiFMKMpC",
+   "tris": 1612,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_ptero",
+    "rig_bird",
+    "body"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'ptero' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_ptero', {height}) · bird plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_raptor": {
+   "file": "models/creatures/baby_raptor.6df2b039.glb",
+   "bytes": 72128,
+   "raw": 151012,
+   "sha384": "sha384-BG66wF95wR18NfbzKys8GzF+ALG7xMgeG8F44fj7SFQaSyErCxgSmIWZDLNZMjWo",
+   "tris": 1820,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_raptor",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'raptor' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_raptor', {height}) · dino plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_rex": {
+   "file": "models/creatures/baby_rex.dc11f1a3.glb",
+   "bytes": 67004,
+   "raw": 139044,
+   "sha384": "sha384-cSOQL8o+ZItLeTXbOeipGtbp+Jm0fsMiDuKnl42yFJ1ayh0Y48Ja00M4teZSvyfx",
+   "tris": 1798,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_rex",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'rex' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_rex', {height}) · dino plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_spino": {
+   "file": "models/creatures/baby_spino.0034e88d.glb",
+   "bytes": 69920,
+   "raw": 145120,
+   "sha384": "sha384-KVxVFYMqCDqOWMcE4cVpt+J/aaT54vCK9VDwsoXUA6wcsQnTdOMyWielc4k808ta",
+   "tris": 1884,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_spino",
+    "rig_dino",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'spino' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_spino', {height}) · dino plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_stego": {
+   "file": "models/creatures/baby_stego.bba79b26.glb",
+   "bytes": 79940,
+   "raw": 170604,
+   "sha384": "sha384-s6slLx1Ff7IVkmYXxc23tqv2QT59dINsG9kC6yaVoCIVWK/qPtNJvJGORls83Rq8",
+   "tris": 1994,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_stego",
+    "rig_dino4",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'stego' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_stego', {height}) · dino4 plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_trike": {
+   "file": "models/creatures/baby_trike.dc790829.glb",
+   "bytes": 80172,
+   "raw": 174412,
+   "sha384": "sha384-mYIJz/FWPQCqEDNf709Wsd3coAfxfs5wQculUGSGSkwHihdYzZkFHh+79Ashu23z",
+   "tris": 1990,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_trike",
+    "rig_dino4",
+    "hips"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'trike' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_trike', {height}) · dino4 plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
+  "creatures/baby_turtle": {
+   "file": "models/creatures/baby_turtle.fa817119.glb",
+   "bytes": 53616,
+   "raw": 113456,
+   "sha384": "sha384-1PtSJcp6lpCiQxNTFqD2ExCkp+YFCb8kHf/GJ6W4TNjni0gBVLtXxjpZLw8BfpNw",
+   "tris": 1514,
+   "anim": [
+    "idle",
+    "hop",
+    "sad",
+    "first"
+   ],
+   "parts": [
+    "baby_turtle",
+    "rig_turtle",
+    "shell"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Lost Valley album baby 'turtle' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_turtle', {height}) · turtle plan bones + lidL/lidR · clips idle · hop · sad · first"
+  },
   "creatures/glowmoth": {
    "file": "models/creatures/glowmoth.5ca5bd6b.glb",
    "bytes": 411076,
@@ -31,6 +295,32 @@
    "credit": "Aowu (Tripo AI model, Goldtail)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/goldtail')"
+  },
+  "creatures/highclaw": {
+   "file": "models/creatures/highclaw.12abc6cd.glb",
+   "bytes": 126980,
+   "raw": 259596,
+   "sha384": "sha384-6ziGql09eDQiExSGAXFnRR7fZzN4ft/GIoc8Lu3ODkln1bvRv3FhMC8GY689CwUj",
+   "tris": 3778,
+   "anim": [
+    "awake",
+    "sleep",
+    "glide",
+    "flap",
+    "perchLand",
+    "cry",
+    "bankLeft",
+    "bankRight"
+   ],
+   "parts": [
+    "highclaw",
+    "rig_griffin",
+    "body"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "source": "tools/models/lv-highclaw.mjs (no texture: painted vertex colours)",
+   "note": "3d-lv2 — Highclaw the griffin (lv-griffin1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/highclaw', {height}) · griffin plan bones + 'seat' (rider hip, faces +z) + 'grip' (beak point for the basket vine) + lidL/lidR · clips awake · sleep · glide · flap · perchLand · cry · bankLeft · bankRight"
   },
   "creatures/phuwi": {
    "file": "models/creatures/phuwi.6a1cff92.glb",
@@ -80,6 +370,28 @@
    "credit": "Aowu (Tripo AI model, Ridger the raptor)",
    "source": "Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json",
    "note": "3d-lv1 — 🦕 Lost Valley style sample for Pinball 3D: K.models.load('creatures/ridger', {height: 2.2}) = the 2 Raptor Run raptors"
+  },
+  "creatures/skysail": {
+   "file": "models/creatures/skysail.43266c10.glb",
+   "bytes": 71428,
+   "raw": 146940,
+   "sha384": "sha384-Kw7R8X9OAgBpwHhEvZo3aK4pLM3e8AvbicenixWZX5UNi7i/3MRGRwGs0k0PEYXE",
+   "tris": 2842,
+   "anim": [
+    "glide",
+    "flap",
+    "turnLeft",
+    "turnRight"
+   ],
+   "parts": [
+    "skysail",
+    "rig_bird",
+    "body"
+   ],
+   "license": "CC0",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-sky1)",
+   "source": "tools/models/lv-skysail.mjs (no texture: painted vertex colours)",
+   "note": "3d-sky1 — Skysail the Lost Valley pterosaur for 🎯 Pinball 3D (c3-pb4 Skysail Glide): K.models.load('creatures/skysail', {height}) · bird plan bones + 'seat' (rider hip, faces +z) · clips glide · flap · turnLeft · turnRight"
   },
   "creatures/splashell": {
    "file": "models/creatures/splashell.c8a0a62f.glb",
@@ -649,6 +961,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-18T21:27:59.458Z",
+ "built": "2026-12-19T07:28:25.174Z",
  "keep": []
 }
