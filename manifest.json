@@ -2,6 +2,52 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "creatures/atlasmoth": {
+   "file": "models/creatures/atlasmoth.9fd3e083.glb",
+   "bytes": 745996,
+   "raw": 1337836,
+   "sha384": "sha384-SPmyNC5e5DomHMG6OXdmvagRt/mA12xQvpMmWa0h1Q9/xPG4MkA+fGb0nrCN72/N",
+   "tris": 4616,
+   "anim": [
+    "idle",
+    "hide",
+    "wing_spread",
+    "rest_still",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Atlas moth (Creatursue R-1_7), true size 25 cm across: K.models.load without height, sits on y 0 · sculpted in code: tools/models/sculpt/atlasmoth.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · wing_spread · rest_still · fly (air) · bones wingL / wingR"
+  },
+  "creatures/atlasmoth-far": {
+   "file": "models/creatures/atlasmoth-far.83ba9d8e.glb",
+   "bytes": 239088,
+   "raw": 375976,
+   "sha384": "sha384-I78Wu2MfXe4uYPM+cQFDaLDI0/noq6eMi/5VY6xlyDAuqjfZXG1+7k8ULJZb3Rtq",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "wing_spread",
+    "rest_still",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/atlasmoth"
+  },
   "creatures/baby_ankylo": {
    "file": "models/creatures/baby_ankylo.88676ce4.glb",
    "bytes": 76516,
@@ -266,6 +312,114 @@
    "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
    "note": "3d-lv2 — Lost Valley album baby 'turtle' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_turtle', {height}) · turtle plan bones + lidL/lidR · clips idle · hop · sad · first"
   },
+  "creatures/beetle": {
+   "file": "models/creatures/beetle.118b1ea0.glb",
+   "bytes": 629856,
+   "raw": 1205008,
+   "sha384": "sha384-1N0yy7E7gr1WDsn+KIufpiL741JdPvN2vNYNXTU5CfNVy6CbS7OBkhjgzSIZXTl8",
+   "tris": 7628,
+   "anim": [
+    "idle",
+    "hide",
+    "horn_push",
+    "dig_in",
+    "walk",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_beetle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Siamese rhinoceros beetle (Creatursue R-1_6), true size: K.models.load without height, feet on y 0 · sculpted in code: tools/models/sculpt/beetle.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · horn_push · dig_in · walk · fly (air: wing cases open, wings beat)",
+   "speed": {
+    "walk": 0.04
+   }
+  },
+  "creatures/beetle-far": {
+   "file": "models/creatures/beetle-far.f358cc24.glb",
+   "bytes": 311488,
+   "raw": 524900,
+   "sha384": "sha384-IDBJZXZNnFow6DefpN3lGih+zfFQ851mfOFx47d/Ev3aMwLMB9Ykh00LVfQv32kT",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "horn_push",
+    "dig_in",
+    "walk",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_beetle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/beetle",
+   "speed": {
+    "walk": 0.04
+   }
+  },
+  "creatures/draco": {
+   "file": "models/creatures/draco.722efb00.glb",
+   "bytes": 740500,
+   "raw": 1398564,
+   "sha384": "sha384-AAnWi1IYfpl9I9wKgZv2iNyNGj+4/7cnUl9sP1xQDbbd3ImAciQinv1+vP+cuYif",
+   "tris": 6820,
+   "anim": [
+    "idle",
+    "hide",
+    "glide_open",
+    "dewlap_flash",
+    "glide",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_draco",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Flying lizard (Creatursue R-1_5), true size: K.models.load without height, y 0 = the bark, +z = up the trunk · sculpted in code: tools/models/sculpt/draco.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · glide_open · dewlap_flash · glide (air) · climb",
+   "speed": {
+    "climb": 0.083
+   }
+  },
+  "creatures/draco-far": {
+   "file": "models/creatures/draco-far.64c41080.glb",
+   "bytes": 290932,
+   "raw": 534204,
+   "sha384": "sha384-APU8iPSpyadE6mE0genRc6wN8Rs0axKgd2K29egZI5YZpBPJ78e8aoYklStCYQmu",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "glide_open",
+    "dewlap_flash",
+    "glide",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_draco",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/draco",
+   "speed": {
+    "climb": 0.083
+   }
+  },
   "creatures/elephant": {
    "file": "models/creatures/elephant.de947955.glb",
    "bytes": 1163072,
@@ -318,12 +472,122 @@
     "walk": 0.52
    }
   },
+  "creatures/firefly": {
+   "file": "models/creatures/firefly.142eb607.glb",
+   "bytes": 426312,
+   "raw": 924820,
+   "sha384": "sha384-VNTKzaF8l6ywssGb0hCYJS5EBGP4gSCzA+9lh3g+zv3+gs3IHslKyT2xLkSXGoLS",
+   "tris": 5596,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "fly",
+    "glow_pulse",
+    "blink_code"
+   ],
+   "parts": [
+    "body",
+    "rig_firefly",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Firefly (Creatursue R-1_9), true size 7 mm: K.models.load without height, feet on y 0 · the game adds its light at the bone 'lantern' · sculpted in code: tools/models/sculpt/firefly.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · walk · fly (air) · glow_pulse · blink_code",
+   "speed": {
+    "walk": 0.00476
+   }
+  },
+  "creatures/firefly-far": {
+   "file": "models/creatures/firefly-far.c6c30dcd.glb",
+   "bytes": 198376,
+   "raw": 419540,
+   "sha384": "sha384-dkvxtV80DNGcKeHQxd2mCeeZIiIMddSIXqozjEaj95lPEqL7Edbe1TRrMkARF+pA",
+   "tris": 2499,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "fly",
+    "glow_pulse",
+    "blink_code"
+   ],
+   "parts": [
+    "body",
+    "rig_firefly",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/firefly",
+   "speed": {
+    "walk": 0.00476
+   }
+  },
+  "creatures/flyfrog": {
+   "file": "models/creatures/flyfrog.8d9d8942.glb",
+   "bytes": 836948,
+   "raw": 1554052,
+   "sha384": "sha384-70iMBaPKjrO5hZqliCNfrJ56zzxty2UFGtFPm5VLhWrl6FKb/FM5g6YmGd5Bpmzq",
+   "tris": 8012,
+   "anim": [
+    "idle",
+    "hide",
+    "glide_frog",
+    "spread_flaps",
+    "foam_whip",
+    "hop"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body",
+    "foam"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Wallace's flying frog (Creatursue R-1_8), true size: K.models.load without height, sits on y 0 · sculpted in code: tools/models/sculpt/flyfrog.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · glide_frog (air) · spread_flaps · foam_whip · hop (24 cm a hop)",
+   "speed": {
+    "hop": 0.218
+   }
+  },
+  "creatures/flyfrog-far": {
+   "file": "models/creatures/flyfrog-far.77091c2c.glb",
+   "bytes": 290408,
+   "raw": 513160,
+   "sha384": "sha384-wva3J0AJgjZan7nKYyXbX/DuwdYuXZXA4an9DgAL3Bx4UmNffX7xdLNh34ifhNys",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "glide_frog",
+    "spread_flaps",
+    "foam_whip",
+    "hop"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body",
+    "foam"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/flyfrog",
+   "speed": {
+    "hop": 0.218
+   }
+  },
   "creatures/gibbon": {
-   "file": "models/creatures/gibbon.ecd4dac9.glb",
-   "bytes": 685136,
-   "raw": 663592,
-   "sha384": "sha384-caUoLzHKeAwVpHRHMUtlRiXgzDU+pV3lwosqd8HY53VAUQbDbmoW1agPYFMqYkC6",
-   "tris": 6584,
+   "file": "models/creatures/gibbon.3b9ed083.glb",
+   "bytes": 1131496,
+   "raw": 1752416,
+   "sha384": "sha384-wu4+hnECa1H/k0KsmLnhExJS8xImsoNFnZpVWsVflQls2T63gy6H00h/MDNMHTkl",
+   "tris": 8466,
    "anim": [
     "idle",
     "hide",
@@ -331,17 +595,47 @@
     "sing_duet",
     "family_hug",
     "sit",
-    "climb"
+    "climb",
+    "leap"
    ],
    "parts": [
-    "tripo_node_2dc6a9ce-a62a-4936-89a4-4f11b25dae96",
+    "body",
     "rig_ape",
     "hips"
    ],
-   "license": "Tripo",
-   "credit": "Aowu (Tripo AI model, Gibbon)",
-   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/gibbon/3-tripo/gibbon_004_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
-   "note": "3d-cs2 — 🔭 Creatursue R-1_4 white-handed gibbon, fawn colour phase: K.models.load('creatures/gibbon', {height: 0.5}) = true size · clips idle · hide · brachiate (air: hangs under a branch 1.56 × model height above the origin; the holding hand stays still when the game moves it forward 0.70 × height per second) · sing_duet · family_hug · curl_ball: play once + clampWhenFinished, the rest loop · 3d-mv1 sit (on a branch) · climb (y 0 = the bark, +z = up)",
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "White-handed gibbon (Creatursue R-1_4), dark phase like the card painting: K.models.load('creatures/gibbon', {height: 0.62}) = the size in Creatursue · sculpted in code: tools/models/sculpt/gibbon.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · brachiate (air: hangs under a branch 1.56 × model height above the origin; the holding hand stays still when the game moves it 0.70 × height a second) · sing_duet · family_hug · sit (on a branch, y 0 = its top) · climb (y 0 = the bark, +z = up, chest 11 cm off it) · leap (air, 0.8 s, once: crouch, arms reach forward from 0.13 to 0.58 s, lands low; the game flies the body)",
+   "speed": {
+    "climb": 0.357
+   }
+  },
+  "creatures/gibbon-far": {
+   "file": "models/creatures/gibbon-far.5c687f42.glb",
+   "bytes": 385620,
+   "raw": 518948,
+   "sha384": "sha384-GfCY0bdyqIdFbsw9Dvj8WYHp1XVs/XRDOc9RK6qXbbD8xpoIBoNIWFItqImmH5Kp",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "brachiate",
+    "sing_duet",
+    "family_hug",
+    "sit",
+    "climb",
+    "leap"
+   ],
+   "parts": [
+    "body",
+    "rig_ape",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/gibbon",
    "speed": {
     "climb": 0.357
    }
@@ -449,35 +743,61 @@
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/hornbill"
   },
   "creatures/loris": {
-   "file": "models/creatures/loris.900544e7.glb",
-   "bytes": 614248,
-   "raw": 602912,
-   "sha384": "sha384-6yVO9ihY2AGTbENePta+cEeJpKFFZicWIuRIuHJVggVJh6TDwuPU9+zbwhV05JDk",
-   "tris": 6495,
+   "file": "models/creatures/loris.a8f24379.glb",
+   "bytes": 1067224,
+   "raw": 1646548,
+   "sha384": "sha384-rKuQFh4QLnXsxABgcSX49fBUMuEMt3wKDnD5pCd8If6+cOf1YHETuIQHWef5+9yH",
+   "tris": 8236,
    "anim": [
     "idle",
     "hide",
     "stare",
     "slow_climb",
     "arms_up",
-    "curl_ball"
+    "curl_ball",
+    "sit"
    ],
    "parts": [
-    "tripo_node_7ac02d22-ff90-481c-be27-ccff6243d9d0",
+    "body",
     "rig_ape",
     "hips"
    ],
-   "license": "Tripo",
-   "credit": "Aowu (Tripo AI model, Slow loris)",
-   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/lorisleep/3-tripo/lorisleep_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
-   "note": "3d-cs2 — 🔭 Creatursue R-2_2 slow loris: K.models.load('creatures/loris', {height: 0.3}) = true size · clips idle · hide · stare · slow_climb (move forward 0.073 × height per second = no foot slip) · arms_up · curl_ball · curl_ball: play once + clampWhenFinished, the rest loop"
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Slow loris (Creatursue R-2_2): K.models.load('creatures/loris', {height: 0.3}) = true size · sculpted in code: tools/models/sculpt/loris.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · stare · slow_climb (0.073 × height a second = no foot slip) · arms_up · curl_ball · sit (y 0 = top of a branch that runs left to right) · curl_ball: play once + clampWhenFinished, the rest loop"
+  },
+  "creatures/loris-far": {
+   "file": "models/creatures/loris-far.c30098e1.glb",
+   "bytes": 375556,
+   "raw": 489308,
+   "sha384": "sha384-XQU3DJ5eKyYEWzsyPrMOTBYE0oafrmZFWcRFrEorl3Jbq1x4fU4ZKPCR1eQOfYZy",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "stare",
+    "slow_climb",
+    "arms_up",
+    "curl_ball",
+    "sit"
+   ],
+   "parts": [
+    "body",
+    "rig_ape",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/loris"
   },
   "creatures/pangolin": {
-   "file": "models/creatures/pangolin.b0441c83.glb",
-   "bytes": 504856,
-   "raw": 449208,
-   "sha384": "sha384-8MsIz71ql+wIAqKddUQIkhrGULfi9LlTVTugZL0HrBAG9c4tYYzt8wugBtx07b2T",
-   "tris": 6641,
+   "file": "models/creatures/pangolin.aa587efc.glb",
+   "bytes": 832960,
+   "raw": 1409292,
+   "sha384": "sha384-XO+SwUCAWol/Zd0tnrnKPfTTHa5cXnd65SLGZ2pUu79GyP6cJnlIA/vL4u0O/nch",
+   "tris": 8150,
    "anim": [
     "idle",
     "hide",
@@ -488,14 +808,42 @@
     "walk"
    ],
    "parts": [
-    "tripo_node_44efcf85-219f-4ef1-9d8b-d431df8e5f80",
+    "body",
     "rig_quad",
     "hips"
    ],
-   "license": "Tripo",
-   "credit": "Aowu (Tripo AI model, Pangolin)",
-   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/rollgolin/3-tripo/rollgolin_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
-   "note": "3d-cs2 — 🔭 Creatursue R-2_3 Sunda pangolin: K.models.load('creatures/pangolin', {height: 0.43}) = true size · clips idle · hide · scale_shine · curl_ball · tongue_flick · dig · curl_ball: play once + clampWhenFinished, the rest loop · 3d-mv1 walk",
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Sunda pangolin (Creatursue R-2_3): K.models.load('creatures/pangolin') = true size, no height needed · sculpted in code: tools/models/sculpt/pangolin.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · scale_shine · curl_ball · tongue_flick · dig · walk · curl_ball: play once + clampWhenFinished, the rest loop",
+   "speed": {
+    "walk": 0.176
+   }
+  },
+  "creatures/pangolin-far": {
+   "file": "models/creatures/pangolin-far.57ed4848.glb",
+   "bytes": 316300,
+   "raw": 442948,
+   "sha384": "sha384-hpqHe/N9xnnrk5WB7kCmFjHZHr5fSta6O62z2x8zd9RNEFvDbzWOhbjnxh73LdoP",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "scale_shine",
+    "curl_ball",
+    "tongue_flick",
+    "dig",
+    "walk"
+   ],
+   "parts": [
+    "body",
+    "rig_quad",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/pangolin",
    "speed": {
     "walk": 0.176
    }
@@ -645,6 +993,58 @@
    "credit": "Aowu (Tripo AI model, Splashell)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/splashell')"
+  },
+  "creatures/tokay": {
+   "file": "models/creatures/tokay.4e2844fa.glb",
+   "bytes": 962448,
+   "raw": 1696612,
+   "sha384": "sha384-y2xrjthwVwuSLjweYCyzwn7b6waLFmZHxavunGUMCjg1uSFfyLqMkrkrGT/yrXtl",
+   "tris": 8316,
+   "anim": [
+    "idle",
+    "hide",
+    "cling_wall",
+    "call_tokay",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Tokay gecko (Creatursue R-1_1), true size 32 cm: K.models.load without height, feet on y 0 = the bark or the ground · sculpted in code: tools/models/sculpt/tokay.py · 3d-an1 (Aowu 2026-12-23 16:35 \"Go, all animals\") · clips idle · hide · cling_wall · call_tokay · climb",
+   "speed": {
+    "climb": 0.187
+   }
+  },
+  "creatures/tokay-far": {
+   "file": "models/creatures/tokay-far.2428bf7e.glb",
+   "bytes": 273260,
+   "raw": 412196,
+   "sha384": "sha384-fxzthUstLJ2Hp6jYbtuvKqJgfHS3s5yhsYjEGrpra3HNTGqxJRDYpEocNextvGOG",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "cling_wall",
+    "call_tokay",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/tokay",
+   "speed": {
+    "climb": 0.187
+   }
   },
   "creatures/toucanoo": {
    "file": "models/creatures/toucanoo.89f685b1.glb",
@@ -1244,11 +1644,14 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T10:45:04.025Z",
+ "built": "2026-12-23T14:18:15.844Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
   "models/creatures/gibbon.087885ac.glb",
-  "models/creatures/pangolin.9157b9e3.glb"
+  "models/creatures/pangolin.9157b9e3.glb",
+  "models/creatures/gibbon.ecd4dac9.glb",
+  "models/creatures/loris.900544e7.glb",
+  "models/creatures/pangolin.b0441c83.glb"
  ]
 }

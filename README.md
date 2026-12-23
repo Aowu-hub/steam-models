@@ -8,6 +8,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 
 | Model | Size | Triangles | Licence | Credit |
 |---|---|---|---|---|
+| `creatures/atlasmoth` | 729 KB | 4616 | own | © STEAM Playground |
+| `creatures/atlasmoth-far` | 233 KB | 3000 | own | © STEAM Playground |
 | `creatures/baby_ankylo` | 75 KB | 1998 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_bird` | 60 KB | 1746 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_duckbill` | 64 KB | 1908 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
@@ -20,16 +22,27 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/baby_stego` | 78 KB | 1994 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_trike` | 78 KB | 1990 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_turtle` | 52 KB | 1514 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
+| `creatures/beetle` | 615 KB | 7628 | own | © STEAM Playground |
+| `creatures/beetle-far` | 304 KB | 3000 | own | © STEAM Playground |
+| `creatures/draco` | 723 KB | 6820 | own | © STEAM Playground |
+| `creatures/draco-far` | 284 KB | 3000 | own | © STEAM Playground |
 | `creatures/elephant` | 1136 KB | 13934 | own | © STEAM Playground |
 | `creatures/elephant-far` | 293 KB | 4000 | own | © STEAM Playground |
-| `creatures/gibbon` | 669 KB | 6584 | Tripo | Aowu (Tripo AI model, Gibbon) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/gibbon/3-tripo/gibbon_004_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs |
+| `creatures/firefly` | 416 KB | 5596 | own | © STEAM Playground |
+| `creatures/firefly-far` | 194 KB | 2499 | own | © STEAM Playground |
+| `creatures/flyfrog` | 817 KB | 8012 | own | © STEAM Playground |
+| `creatures/flyfrog-far` | 284 KB | 3000 | own | © STEAM Playground |
+| `creatures/gibbon` | 1105 KB | 8466 | own | © STEAM Playground |
+| `creatures/gibbon-far` | 377 KB | 3000 | own | © STEAM Playground |
 | `creatures/glowmoth` | 401 KB | 6206 | Tripo | Aowu (Tripo AI model, Glowmoth) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/glowmoth/3-tripo/glowmoth_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/goldtail` | 381 KB | 6361 | Tripo | Aowu (Tripo AI model, Goldtail) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/highclaw` | 280 KB | 13918 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2) · tools/models/lv-highclaw.mjs (no texture: painted vertex colours) |
 | `creatures/hornbill` | 783 KB | 8224 | own | © STEAM Playground |
 | `creatures/hornbill-far` | 240 KB | 3000 | own | © STEAM Playground |
-| `creatures/loris` | 600 KB | 6495 | Tripo | Aowu (Tripo AI model, Slow loris) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/lorisleep/3-tripo/lorisleep_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs |
-| `creatures/pangolin` | 493 KB | 6641 | Tripo | Aowu (Tripo AI model, Pangolin) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/rollgolin/3-tripo/rollgolin_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs |
+| `creatures/loris` | 1042 KB | 8236 | own | © STEAM Playground |
+| `creatures/loris-far` | 367 KB | 3000 | own | © STEAM Playground |
+| `creatures/pangolin` | 813 KB | 8150 | own | © STEAM Playground |
+| `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/phuwi` | 302 KB | 6442 | Tripo | Aowu (Tripo AI model, Phuwi) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/phuwi/3-tripo/phuwi_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/pudding` | 1158 KB | 10710 | Tripo | Aowu (Tripo AI model, Pudding the baby elephant) · Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs) |
 | `creatures/pul_calf` | 1024 KB | 10121 | Tripo | Aowu (Tripo AI model, baby elephant in a harness) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-calf.glb) |
@@ -39,6 +52,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/ridger` | 258 KB | 3467 | Tripo | Aowu (Tripo AI model, Ridger the raptor) · Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json |
 | `creatures/skysail` | 185 KB | 10338 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-sky1 → 3d-ds2) · tools/models/lv-skysail.mjs (no texture: painted vertex colours) |
 | `creatures/splashell` | 352 KB | 6158 | Tripo | Aowu (Tripo AI model, Splashell) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/tokay` | 940 KB | 8316 | own | © STEAM Playground |
+| `creatures/tokay-far` | 267 KB | 3000 | own | © STEAM Playground |
 | `creatures/toucanoo` | 460 KB | 6618 | Tripo | Aowu (Tripo AI model, Toucanoo) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/toucanoo/3-tripo/toucanoo_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `food/apple` | 11 KB | 192 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/banana` | 7 KB | 104 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
