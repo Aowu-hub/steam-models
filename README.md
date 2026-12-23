@@ -26,14 +26,18 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/beetle-far` | 304 KB | 3000 | own | © STEAM Playground |
 | `creatures/binturong` | 1004 KB | 8425 | own | © STEAM Playground |
 | `creatures/binturong-far` | 434 KB | 3000 | own | © STEAM Playground |
+| `creatures/birdwing` | 643 KB | 7330 | own | © STEAM Playground |
+| `creatures/birdwing-far` | 222 KB | 2999 | own | © STEAM Playground |
+| `creatures/bullfrog` | 632 KB | 6908 | own | © STEAM Playground |
+| `creatures/bullfrog-far` | 217 KB | 3000 | own | © STEAM Playground |
 | `creatures/civet` | 1000 KB | 8028 | own | © STEAM Playground |
 | `creatures/civet-far` | 419 KB | 3000 | own | © STEAM Playground |
 | `creatures/colugo` | 612 KB | 6774 | own | © STEAM Playground |
 | `creatures/colugo-far` | 310 KB | 2999 | own | © STEAM Playground |
 | `creatures/draco` | 723 KB | 6820 | own | © STEAM Playground |
 | `creatures/draco-far` | 284 KB | 3000 | own | © STEAM Playground |
-| `creatures/elephant` | 1136 KB | 13934 | own | © STEAM Playground |
-| `creatures/elephant-far` | 293 KB | 4000 | own | © STEAM Playground |
+| `creatures/elephant` | 1157 KB | 13934 | own | © STEAM Playground |
+| `creatures/elephant-far` | 315 KB | 4000 | own | © STEAM Playground |
 | `creatures/fireback` | 901 KB | 8306 | own | © STEAM Playground |
 | `creatures/fireback-far` | 284 KB | 2999 | own | © STEAM Playground |
 | `creatures/firefly` | 416 KB | 5596 | own | © STEAM Playground |
@@ -52,17 +56,23 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/goldencat` | 1070 KB | 7862 | own | © STEAM Playground |
 | `creatures/goldencat-far` | 446 KB | 3000 | own | © STEAM Playground |
 | `creatures/goldtail` | 381 KB | 6361 | Tripo | Aowu (Tripo AI model, Goldtail) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/hawkmoth` | 641 KB | 6150 | own | © STEAM Playground |
+| `creatures/hawkmoth-far` | 266 KB | 3000 | own | © STEAM Playground |
 | `creatures/highclaw` | 280 KB | 13918 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2) · tools/models/lv-highclaw.mjs (no texture: painted vertex colours) |
 | `creatures/hornbill` | 783 KB | 8224 | own | © STEAM Playground |
 | `creatures/hornbill-far` | 240 KB | 3000 | own | © STEAM Playground |
 | `creatures/junglefowl` | 916 KB | 8484 | own | © STEAM Playground |
 | `creatures/junglefowl-far` | 268 KB | 3000 | own | © STEAM Playground |
+| `creatures/lanternbug` | 530 KB | 6054 | own | © STEAM Playground |
+| `creatures/lanternbug-far` | 255 KB | 3000 | own | © STEAM Playground |
 | `creatures/leopardcat` | 1091 KB | 7860 | own | © STEAM Playground |
 | `creatures/leopardcat-far` | 437 KB | 2999 | own | © STEAM Playground |
 | `creatures/loris` | 1042 KB | 8236 | own | © STEAM Playground |
 | `creatures/loris-far` | 367 KB | 3000 | own | © STEAM Playground |
 | `creatures/muntjac` | 884 KB | 7820 | own | © STEAM Playground |
 | `creatures/muntjac-far` | 360 KB | 3000 | own | © STEAM Playground |
+| `creatures/orchidmantis` | 596 KB | 6884 | own | © STEAM Playground |
+| `creatures/orchidmantis-far` | 281 KB | 3000 | own | © STEAM Playground |
 | `creatures/pangolin` | 813 KB | 8150 | own | © STEAM Playground |
 | `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/peacockpheasant` | 1044 KB | 7832 | own | © STEAM Playground |
@@ -70,11 +80,15 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/phuwi` | 302 KB | 6442 | Tripo | Aowu (Tripo AI model, Phuwi) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/phuwi/3-tripo/phuwi_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/pitta` | 757 KB | 6126 | own | © STEAM Playground |
 | `creatures/pitta-far` | 221 KB | 3000 | own | © STEAM Playground |
+| `creatures/porcupine` | 945 KB | 8434 | own | © STEAM Playground |
+| `creatures/porcupine-far` | 518 KB | 3000 | own | © STEAM Playground |
 | `creatures/pudding` | 1158 KB | 10710 | Tripo | Aowu (Tripo AI model, Pudding the baby elephant) · Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs) |
 | `creatures/pul_calf` | 1024 KB | 10121 | Tripo | Aowu (Tripo AI model, baby elephant in a harness) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-calf.glb) |
 | `creatures/pul_goat` | 946 KB | 10801 | Tripo | Aowu (Tripo AI model, mountain goat in a rescue harness) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-goat.glb) |
 | `creatures/pul_hippo` | 1050 KB | 9775 | Tripo | Aowu (Tripo AI model, young hippo in a harness) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-hippo.glb) |
 | `creatures/pul_tack` | 1013 KB | 11129 | Tripo | Aowu (Tripo AI model, Tack the gull) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-tack.glb) |
+| `creatures/python` | 855 KB | 7704 | own | © STEAM Playground |
+| `creatures/python-far` | 252 KB | 2999 | own | © STEAM Playground |
 | `creatures/rhinohornbill` | 749 KB | 8124 | own | © STEAM Playground |
 | `creatures/rhinohornbill-far` | 244 KB | 3000 | own | © STEAM Playground |
 | `creatures/ridger` | 258 KB | 3467 | Tripo | Aowu (Tripo AI model, Ridger the raptor) · Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json |
@@ -88,8 +102,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/stick-far` | 273 KB | 2999 | own | © STEAM Playground |
 | `creatures/sunbear` | 922 KB | 7418 | own | © STEAM Playground |
 | `creatures/sunbear-far` | 404 KB | 3000 | own | © STEAM Playground |
-| `creatures/tapir` | 775 KB | 8172 | own | © STEAM Playground |
-| `creatures/tapir-far` | 331 KB | 3000 | own | © STEAM Playground |
+| `creatures/tapir` | 794 KB | 8172 | own | © STEAM Playground |
+| `creatures/tapir-far` | 350 KB | 3000 | own | © STEAM Playground |
 | `creatures/tiger` | 1158 KB | 7982 | own | © STEAM Playground |
 | `creatures/tiger-far` | 479 KB | 3000 | own | © STEAM Playground |
 | `creatures/tokay` | 940 KB | 8316 | own | © STEAM Playground |
@@ -97,6 +111,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/toucanoo` | 460 KB | 6618 | Tripo | Aowu (Tripo AI model, Toucanoo) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/toucanoo/3-tripo/toucanoo_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/treeshrew` | 1081 KB | 8238 | own | © STEAM Playground |
 | `creatures/treeshrew-far` | 449 KB | 3000 | own | © STEAM Playground |
+| `creatures/weaverants` | 793 KB | 8128 | own | © STEAM Playground |
+| `creatures/weaverants-far` | 344 KB | 3000 | own | © STEAM Playground |
 | `food/apple` | 11 KB | 192 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/banana` | 7 KB | 104 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/cherry` | 15 KB | 280 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |

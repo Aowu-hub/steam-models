@@ -424,6 +424,106 @@
     "climb_down": 0.111
    }
   },
+  "creatures/birdwing": {
+   "file": "models/creatures/birdwing.35c4a2e0.glb",
+   "bytes": 658680,
+   "raw": 1247520,
+   "sha384": "sha384-qroWULy93JUFR7pjyZx3aMSGIffFZgFDE7qgP40eH6BDh29LYyk8uz9Bags70O5T",
+   "tris": 7330,
+   "anim": [
+    "idle",
+    "hide",
+    "wing_open",
+    "munch",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body",
+    "cat"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rajah birdwing (Creatursue R-3_6): K.models.load('creatures/birdwing') = true size, no height needed · sculpted in code: tools/models/sculpt/leafwing.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · wing_open · munch · fly · sits: y 0 = the leaf or bark, all clips keep their own height; fly: +z ahead, the game moves it"
+  },
+  "creatures/birdwing-far": {
+   "file": "models/creatures/birdwing-far.5f373c68.glb",
+   "bytes": 227364,
+   "raw": 398728,
+   "sha384": "sha384-3cnPoTjPytHuOC0c0FsaGBXKK/mdHQ3oGGHddNKSuRJZjiVKmorPoK6d5JryjLWp",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "wing_open",
+    "munch",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body",
+    "cat"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rajah birdwing, far version (past 15 m), same bones and clips as creatures/birdwing · made by tools/models/far.mjs"
+  },
+  "creatures/bullfrog": {
+   "file": "models/creatures/bullfrog.c1639dea.glb",
+   "bytes": 646796,
+   "raw": 1167020,
+   "sha384": "sha384-5GXGoeUgJWkeuD2xP6inBgT9cU4xs2sqxoyan4PJfur0qmDbHf/XNgTZF6QEqskd",
+   "tris": 6908,
+   "anim": [
+    "idle",
+    "hide",
+    "hop",
+    "puff_up",
+    "call_croak"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Painted bullfrog (Creatursue R-5_8): K.models.load('creatures/bullfrog') = true size, no height needed · sculpted in code: tools/models/sculpt/bullfrog.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · hop · puff_up · call_croak · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "hop": 0.1
+   }
+  },
+  "creatures/bullfrog-far": {
+   "file": "models/creatures/bullfrog-far.8c6e195a.glb",
+   "bytes": 222548,
+   "raw": 367940,
+   "sha384": "sha384-hdJEZAj+jn+ez4wK+TelRXZq4pToU/SO87hL2gWCAGRLW4fqrw9LQ6dYRj1RSdtX",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "hop",
+    "puff_up",
+    "call_croak"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Painted bullfrog, far version (past 15 m), same bones and clips as creatures/bullfrog · made by tools/models/far.mjs",
+   "speed": {
+    "hop": 0.1
+   }
+  },
   "creatures/civet": {
    "file": "models/creatures/civet.8dd0cec7.glb",
    "bytes": 1024268,
@@ -597,17 +697,18 @@
    }
   },
   "creatures/elephant": {
-   "file": "models/creatures/elephant.de947955.glb",
-   "bytes": 1163072,
-   "raw": 2087060,
-   "sha384": "sha384-UBAdFR/xPjtMa7f48kbKt57n6UN+4vZ919nlEwDVJXknmc9OHot0Qu9cgvt09n3L",
+   "file": "models/creatures/elephant.6f01a0b2.glb",
+   "bytes": 1185268,
+   "raw": 2116780,
+   "sha384": "sha384-CDwRB86GT6rSXwQPOkdXQNxrrIDSHiE0B6aORDAS0WuxsyJJlm2s1+ayABYpRVwD",
    "tris": 13934,
    "anim": [
     "idle",
     "hide",
     "trunk_lift",
     "ear_flap",
-    "walk"
+    "walk",
+    "run"
    ],
    "parts": [
     "body",
@@ -617,23 +718,25 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Asian elephant (Creatursue R-1_2), 2.6 m at the back · sculpted in code: tools/models/sculpt/elephant.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\"",
+   "note": "Asian elephant (Creatursue R-1_2), 2.6 m at the back · sculpted in code: tools/models/sculpt/elephant.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\" · clips idle · hide · trunk_lift · ear_flap · walk · run (3d-an2: quick footfall, never all four feet off the ground)",
    "speed": {
-    "walk": 0.52
+    "walk": 0.52,
+    "run": 3.99
    }
   },
   "creatures/elephant-far": {
-   "file": "models/creatures/elephant-far.75b68463.glb",
-   "bytes": 299892,
-   "raw": 447536,
-   "sha384": "sha384-f3kKc61soJRNjwTOo1MAq/k+8pqPOlHcRSnrtYk8XmaIzpWu4koRqwasdXqYh4Wf",
+   "file": "models/creatures/elephant-far.f3e443ee.glb",
+   "bytes": 322088,
+   "raw": 477256,
+   "sha384": "sha384-0ef9gwBSYFBBzKSqfkwBjgN5jHTC1b4u4rFdBuY+2f+sx6Ky1VzcsvhlbmAXEgg2",
    "tris": 4000,
    "anim": [
     "idle",
     "hide",
     "trunk_lift",
     "ear_flap",
-    "walk"
+    "walk",
+    "run"
    ],
    "parts": [
     "body",
@@ -645,7 +748,8 @@
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/elephant",
    "speed": {
-    "walk": 0.52
+    "walk": 0.52,
+    "run": 3.99
    }
   },
   "creatures/fireback": {
@@ -1134,6 +1238,54 @@
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/goldtail')"
   },
+  "creatures/hawkmoth": {
+   "file": "models/creatures/hawkmoth.2474a526.glb",
+   "bytes": 656384,
+   "raw": 1231096,
+   "sha384": "sha384-yHDs4Ynjv4AD9YW5Yk8D2vrlUjM6WbmZ55xUDhWSEVqhtt4rVkS7KYqgQKMwBulY",
+   "tris": 6150,
+   "anim": [
+    "idle",
+    "hide",
+    "hover",
+    "eyespot_flash",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body",
+    "cat"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Hawk moth (Creatursue R-5_7): K.models.load('creatures/hawkmoth') = true size, no height needed · sculpted in code: tools/models/sculpt/leafwing.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · hover · eyespot_flash · fly · sits: y 0 = the bark or leaf; hover, fly: +z ahead, the game moves it"
+  },
+  "creatures/hawkmoth-far": {
+   "file": "models/creatures/hawkmoth-far.e127cd6d.glb",
+   "bytes": 272660,
+   "raw": 488524,
+   "sha384": "sha384-MJKmgrTIa6OiIwTT3ztqxpZ2gVCVWv0Z/Uxx7t0bN6iK1BaFKJG5qeHHWv3Ku2PN",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "hover",
+    "eyespot_flash",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_moth",
+    "body",
+    "cat"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Hawk moth, far version (past 15 m), same bones and clips as creatures/hawkmoth · made by tools/models/far.mjs"
+  },
   "creatures/highclaw": {
    "file": "models/creatures/highclaw.5e8f1ed3.glb",
    "bytes": 286400,
@@ -1262,6 +1414,60 @@
    "speed": {
     "walk": 0.378,
     "run": 1.96
+   }
+  },
+  "creatures/lanternbug": {
+   "file": "models/creatures/lanternbug.75816f86.glb",
+   "bytes": 542536,
+   "raw": 1062092,
+   "sha384": "sha384-xBh02zs5OKFQL9ZlA8vBfUeZKvKD909pGqcTmWMLst2Yk5oH7MbtK1VI0WekfrOt",
+   "tris": 6054,
+   "anim": [
+    "idle",
+    "hide",
+    "climb",
+    "fly",
+    "sip",
+    "head_point"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Lantern bug (Creatursue R-3_5): K.models.load('creatures/lanternbug') = true size, no height needed · sculpted in code: tools/models/sculpt/lanternbug.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · climb · fly · sip · head_point · y 0 = the bark, +z up the trunk; fly: +z ahead, orange back wings open, the game moves it · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "climb": 0.03
+   }
+  },
+  "creatures/lanternbug-far": {
+   "file": "models/creatures/lanternbug-far.092bf4f3.glb",
+   "bytes": 260996,
+   "raw": 473548,
+   "sha384": "sha384-eG7yAQ+q89kDbLz8tDFXJL668//wO6Z09gi4MlaNpUCe7hle+awc6Azk+u7wZeyR",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "climb",
+    "fly",
+    "sip",
+    "head_point"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Lantern bug, far version (past 15 m), same bones and clips as creatures/lanternbug · made by tools/models/far.mjs",
+   "speed": {
+    "climb": 0.03
    }
   },
   "creatures/leopardcat": {
@@ -1434,6 +1640,62 @@
     "walk": 0.56,
     "trot": 1.53,
     "run": 5.12
+   }
+  },
+  "creatures/orchidmantis": {
+   "file": "models/creatures/orchidmantis.2625cd8c.glb",
+   "bytes": 610432,
+   "raw": 1233536,
+   "sha384": "sha384-Fr6sFnKp6ymPmPbTfH38MyFagdEH/XHc1WtlCXOZPJAlWzFaCKdRy6jq4wSAgYtR",
+   "tris": 6884,
+   "anim": [
+    "idle",
+    "hide",
+    "climb",
+    "sway",
+    "wait",
+    "grab",
+    "pose"
+   ],
+   "parts": [
+    "body",
+    "rig_mantis",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Orchid mantis (Creatursue R-4_1): K.models.load('creatures/orchidmantis') = true size, no height needed · sculpted in code: tools/models/sculpt/orchidmantis.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · climb · sway · wait · grab · pose · y 0 = the flower, twig or bark it stands on · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "climb": 0.03
+   }
+  },
+  "creatures/orchidmantis-far": {
+   "file": "models/creatures/orchidmantis-far.fe1fcf9e.glb",
+   "bytes": 287640,
+   "raw": 553308,
+   "sha384": "sha384-2vFLcI/U/js5A3VR7BCC6e2M4XQzG/nVGYOstmWhuoVJu/5yPkj2eiw78mFPLi1s",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "climb",
+    "sway",
+    "wait",
+    "grab",
+    "pose"
+   ],
+   "parts": [
+    "body",
+    "rig_mantis",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Orchid mantis, far version (past 15 m), same bones and clips as creatures/orchidmantis · made by tools/models/far.mjs",
+   "speed": {
+    "climb": 0.03
    }
   },
   "creatures/pangolin": {
@@ -1621,6 +1883,64 @@
     "hop": 0.358
    }
   },
+  "creatures/porcupine": {
+   "file": "models/creatures/porcupine.6cf013fd.glb",
+   "bytes": 967172,
+   "raw": 1586332,
+   "sha384": "sha384-etHcguc4BsEaSRHEx0+UnGA0YTNeelc0dXVYNktiMqt8C9vuu+ZEm5aklUfrsARA",
+   "tris": 8434,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "quills_up",
+    "rattle",
+    "charge_back"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan porcupine (Creatursue R-5_6): K.models.load('creatures/porcupine') = true size, no height needed · sculpted in code: tools/models/sculpt/mammal.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · run · quills_up · rattle · charge_back · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.234,
+    "run": 0.95
+   }
+  },
+  "creatures/porcupine-far": {
+   "file": "models/creatures/porcupine-far.0df97a2c.glb",
+   "bytes": 530848,
+   "raw": 786588,
+   "sha384": "sha384-j79rVDmp968I7TYfZX+8J/t3WumypHh+WYB+6KUki8lCqz5P4uevkR86mhz6nm6d",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "quills_up",
+    "rattle",
+    "charge_back"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan porcupine, far version (past 15 m), same bones and clips as creatures/porcupine · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.234,
+    "run": 0.95
+   }
+  },
   "creatures/pudding": {
    "file": "models/creatures/pudding.4cbf7f43.glb",
    "bytes": 1185440,
@@ -1697,6 +2017,60 @@
    "credit": "Aowu (Tripo AI model, Tack the gull)",
    "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-tack.glb)",
    "note": "pul-r1 — Tack the gull (tips) sits on the beam in Pultrick: K.models.load('creatures/pul_tack')"
+  },
+  "creatures/python": {
+   "file": "models/creatures/python.1ee3e1a9.glb",
+   "bytes": 875276,
+   "raw": 1620096,
+   "sha384": "sha384-/+mKrGo4CBLEjdckX35UKfDOWAFsAHrlDddSdoXxNCFTR1E1fxDvR6CeebS92UCp",
+   "tris": 7704,
+   "anim": [
+    "idle",
+    "hide",
+    "tongue_flick",
+    "swim",
+    "slither"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Reticulated python (Creatursue R-3_9): K.models.load('creatures/python') = true size, no height needed · sculpted in code: tools/models/sculpt/python.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · tongue_flick · swim · slither · hide = coiled flat like a pancake; swim: y 0 = the water, only its back and head show · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "slither": 0.403,
+    "swim": 0.575
+   }
+  },
+  "creatures/python-far": {
+   "file": "models/creatures/python-far.35baf2ce.glb",
+   "bytes": 257876,
+   "raw": 453092,
+   "sha384": "sha384-P26ztT6L2QE2AmuCqg1ZhUgU9ULNQLCus50d7il4tGpP6YdiXBAbswT2ZioDWJIC",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "tongue_flick",
+    "swim",
+    "slither"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Reticulated python, far version (past 15 m), same bones and clips as creatures/python · made by tools/models/far.mjs",
+   "speed": {
+    "slither": 0.403,
+    "swim": 0.575
+   }
   },
   "creatures/rhinohornbill": {
    "file": "models/creatures/rhinohornbill.a544f54f.glb",
@@ -2035,16 +2409,17 @@
    }
   },
   "creatures/tapir": {
-   "file": "models/creatures/tapir.95fe4c33.glb",
-   "bytes": 793088,
-   "raw": 1288644,
-   "sha384": "sha384-aJqjcoEyP94kRaW8GcTzfg9eqbKQO/gSov3iyJRB/3bO54WtpiaV7hzGpPMmbJ+g",
+   "file": "models/creatures/tapir.145067a1.glb",
+   "bytes": 812664,
+   "raw": 1311004,
+   "sha384": "sha384-Fs8GKlMqFh8NiDlxQV1rj0IwUbf7GSahskGG1eSpmtturE3sL28OXc9BxBRqXLNN",
    "tris": 8172,
    "anim": [
     "idle",
     "hide",
     "walk",
     "trot",
+    "run",
     "stand_side",
     "snout_grab",
     "night_walk"
@@ -2057,24 +2432,26 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Malayan tapir (Creatursue R-2_4): K.models.load('creatures/tapir') = true size, no height needed · sculpted in code: tools/models/sculpt/tapir.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · stand_side · snout_grab · night_walk · speed = metres a second at which the feet hold the ground",
+   "note": "Malayan tapir (Creatursue R-2_4): K.models.load('creatures/tapir') = true size, no height needed · sculpted in code: tools/models/sculpt/tapir.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stand_side · snout_grab · night_walk · speed = metres a second at which the feet hold the ground",
    "speed": {
     "walk": 0.478,
     "trot": 1.78,
-    "night_walk": 0.297
+    "night_walk": 0.297,
+    "run": 4.15
    }
   },
   "creatures/tapir-far": {
-   "file": "models/creatures/tapir-far.1911401c.glb",
-   "bytes": 338452,
-   "raw": 475384,
-   "sha384": "sha384-NMO0VJGWtP5fNS1ayVpeOy9oKjbr4SLurOdALQtApE8LvxhqV0atmwhkm8nMoW+P",
+   "file": "models/creatures/tapir-far.a398d882.glb",
+   "bytes": 358028,
+   "raw": 497744,
+   "sha384": "sha384-GHyCVjfUbCVfeFJaPoKXxi/QNRkrJI6DKqLXpoSNham78AQW7uPuau8Dws0GYOrq",
    "tris": 3000,
    "anim": [
     "idle",
     "hide",
     "walk",
     "trot",
+    "run",
     "stand_side",
     "snout_grab",
     "night_walk"
@@ -2091,7 +2468,8 @@
    "speed": {
     "walk": 0.478,
     "trot": 1.78,
-    "night_walk": 0.297
+    "night_walk": 0.297,
+    "run": 4.15
    }
   },
   "creatures/tiger": {
@@ -2290,6 +2668,50 @@
     "trot": 0.274,
     "run": 0.74
    }
+  },
+  "creatures/weaverants": {
+   "file": "models/creatures/weaverants.a9663181.glb",
+   "bytes": 811600,
+   "raw": 1562532,
+   "sha384": "sha384-bNGzulAjFZJO4rqdJhKbH3fW59VDAGsJJKSBfSTjAic3GEzBhMT6srb2LwKVXHbA",
+   "tris": 8128,
+   "anim": [
+    "idle",
+    "hide",
+    "pull_leaf",
+    "stitch"
+   ],
+   "parts": [
+    "body",
+    "rig_nest",
+    "nest"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Weaver ants and nest (Creatursue R-3_8): K.models.load('creatures/weaverants') = true size, no height needed · sculpted in code: tools/models/sculpt/weaverants.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · pull_leaf · stitch · y 0 = the top of the branch the nest grows from (its stalk goes 1.4 cm into the wood); eight ants, the front leaf opens to +z"
+  },
+  "creatures/weaverants-far": {
+   "file": "models/creatures/weaverants-far.9ff68261.glb",
+   "bytes": 352760,
+   "raw": 637244,
+   "sha384": "sha384-P0yJpJnbXqZ1DjJG566haWW5w5mElHH9RdsMO4bqW2X02WxmGqc0uwEOMdoyQInh",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "pull_leaf",
+    "stitch"
+   ],
+   "parts": [
+    "body",
+    "rig_nest",
+    "nest"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Weaver ants and nest, far version (past 15 m), same bones and clips as creatures/weaverants · made by tools/models/far.mjs"
   },
   "food/apple": {
    "file": "models/food/apple.2ac4113c.glb",
@@ -2874,7 +3296,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T18:03:10.317Z",
+ "built": "2026-12-23T19:19:43.453Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
@@ -2882,6 +3304,10 @@
   "models/creatures/pangolin.9157b9e3.glb",
   "models/creatures/gibbon.ecd4dac9.glb",
   "models/creatures/loris.900544e7.glb",
-  "models/creatures/pangolin.b0441c83.glb"
+  "models/creatures/pangolin.b0441c83.glb",
+  "models/creatures/elephant.de947955.glb",
+  "models/creatures/elephant-far.75b68463.glb",
+  "models/creatures/tapir.95fe4c33.glb",
+  "models/creatures/tapir-far.1911401c.glb"
  ]
 }
