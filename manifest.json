@@ -266,6 +266,29 @@
    "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
    "note": "3d-lv2 — Lost Valley album baby 'turtle' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_turtle', {height}) · turtle plan bones + lidL/lidR · clips idle · hop · sad · first"
   },
+  "creatures/gibbon": {
+   "file": "models/creatures/gibbon.087885ac.glb",
+   "bytes": 665032,
+   "raw": 636092,
+   "sha384": "sha384-D/p5bt3cSniXlrHAuagYPxAa2/NngcrMIC/ytuCt0N6ia2N6LDPmKv/GWALKtsgd",
+   "tris": 6584,
+   "anim": [
+    "idle",
+    "hide",
+    "brachiate",
+    "sing_duet",
+    "family_hug"
+   ],
+   "parts": [
+    "tripo_node_2dc6a9ce-a62a-4936-89a4-4f11b25dae96",
+    "rig_ape",
+    "hips"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Gibbon)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/gibbon/3-tripo/gibbon_004_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
+   "note": "3d-cs2 — 🔭 Creatursue R-1_4 white-handed gibbon, fawn colour phase: K.models.load('creatures/gibbon', {height: 0.5}) = true size · clips idle · hide · brachiate (air: hangs under a branch 1.56 × model height above the origin; the holding hand stays still when the game moves it forward 0.70 × height per second) · sing_duet · family_hug · curl_ball: play once + clampWhenFinished, the rest loop"
+  },
   "creatures/glowmoth": {
    "file": "models/creatures/glowmoth.5ca5bd6b.glb",
    "bytes": 411076,
@@ -321,6 +344,54 @@
    "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
    "source": "tools/models/lv-highclaw.mjs (no texture: painted vertex colours)",
    "note": "3d-lv2 — Highclaw the griffin (lv-griffin1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/highclaw', {height}) · griffin plan bones + 'seat' (rider hip, faces +z) + 'grip' (beak point for the basket vine) + lidL/lidR · clips awake · sleep · glide · flap · perchLand · cry · bankLeft · bankRight"
+  },
+  "creatures/loris": {
+   "file": "models/creatures/loris.900544e7.glb",
+   "bytes": 614248,
+   "raw": 602912,
+   "sha384": "sha384-6yVO9ihY2AGTbENePta+cEeJpKFFZicWIuRIuHJVggVJh6TDwuPU9+zbwhV05JDk",
+   "tris": 6495,
+   "anim": [
+    "idle",
+    "hide",
+    "stare",
+    "slow_climb",
+    "arms_up",
+    "curl_ball"
+   ],
+   "parts": [
+    "tripo_node_7ac02d22-ff90-481c-be27-ccff6243d9d0",
+    "rig_ape",
+    "hips"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Slow loris)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/lorisleep/3-tripo/lorisleep_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
+   "note": "3d-cs2 — 🔭 Creatursue R-2_2 slow loris: K.models.load('creatures/loris', {height: 0.3}) = true size · clips idle · hide · stare · slow_climb (move forward 0.073 × height per second = no foot slip) · arms_up · curl_ball · curl_ball: play once + clampWhenFinished, the rest loop"
+  },
+  "creatures/pangolin": {
+   "file": "models/creatures/pangolin.9157b9e3.glb",
+   "bytes": 489676,
+   "raw": 431636,
+   "sha384": "sha384-1atOxuMg65tcmX1Eb+zbEYrt+RxHQ1dmCqnla6yNPxiT8XG1S2ohvc1ea6okJzYV",
+   "tris": 6641,
+   "anim": [
+    "idle",
+    "hide",
+    "scale_shine",
+    "curl_ball",
+    "tongue_flick",
+    "dig"
+   ],
+   "parts": [
+    "tripo_node_44efcf85-219f-4ef1-9d8b-d431df8e5f80",
+    "rig_quad",
+    "hips"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Pangolin)",
+   "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/rollgolin/3-tripo/rollgolin_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
+   "note": "3d-cs2 — 🔭 Creatursue R-2_3 Sunda pangolin: K.models.load('creatures/pangolin', {height: 0.43}) = true size · clips idle · hide · scale_shine · curl_ball · tongue_flick · dig · curl_ball: play once + clampWhenFinished, the rest loop"
   },
   "creatures/phuwi": {
    "file": "models/creatures/phuwi.6a1cff92.glb",
@@ -961,6 +1032,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-19T07:28:25.174Z",
+ "built": "2026-12-23T04:47:23.257Z",
  "keep": []
 }
