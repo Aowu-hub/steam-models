@@ -35,12 +35,18 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/gibbon` | 1105 KB | 8466 | own | © STEAM Playground |
 | `creatures/gibbon-far` | 377 KB | 3000 | own | © STEAM Playground |
 | `creatures/glowmoth` | 401 KB | 6206 | Tripo | Aowu (Tripo AI model, Glowmoth) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/glowmoth/3-tripo/glowmoth_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/goldencat` | 1070 KB | 7862 | own | © STEAM Playground |
+| `creatures/goldencat-far` | 446 KB | 3000 | own | © STEAM Playground |
 | `creatures/goldtail` | 381 KB | 6361 | Tripo | Aowu (Tripo AI model, Goldtail) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/highclaw` | 280 KB | 13918 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2) · tools/models/lv-highclaw.mjs (no texture: painted vertex colours) |
 | `creatures/hornbill` | 783 KB | 8224 | own | © STEAM Playground |
 | `creatures/hornbill-far` | 240 KB | 3000 | own | © STEAM Playground |
+| `creatures/leopardcat` | 1091 KB | 7860 | own | © STEAM Playground |
+| `creatures/leopardcat-far` | 437 KB | 2999 | own | © STEAM Playground |
 | `creatures/loris` | 1042 KB | 8236 | own | © STEAM Playground |
 | `creatures/loris-far` | 367 KB | 3000 | own | © STEAM Playground |
+| `creatures/muntjac` | 884 KB | 7820 | own | © STEAM Playground |
+| `creatures/muntjac-far` | 360 KB | 3000 | own | © STEAM Playground |
 | `creatures/pangolin` | 813 KB | 8150 | own | © STEAM Playground |
 | `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/phuwi` | 302 KB | 6442 | Tripo | Aowu (Tripo AI model, Phuwi) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/phuwi/3-tripo/phuwi_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
@@ -50,8 +56,16 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/pul_hippo` | 1050 KB | 9775 | Tripo | Aowu (Tripo AI model, young hippo in a harness) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-hippo.glb) |
 | `creatures/pul_tack` | 1013 KB | 11129 | Tripo | Aowu (Tripo AI model, Tack the gull) · Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-tack.glb) |
 | `creatures/ridger` | 258 KB | 3467 | Tripo | Aowu (Tripo AI model, Ridger the raptor) · Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json |
+| `creatures/sambar` | 905 KB | 8355 | own | © STEAM Playground |
+| `creatures/sambar-far` | 368 KB | 3000 | own | © STEAM Playground |
 | `creatures/skysail` | 185 KB | 10338 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-sky1 → 3d-ds2) · tools/models/lv-skysail.mjs (no texture: painted vertex colours) |
 | `creatures/splashell` | 352 KB | 6158 | Tripo | Aowu (Tripo AI model, Splashell) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/stick` | 496 KB | 6612 | own | © STEAM Playground |
+| `creatures/stick-far` | 273 KB | 2999 | own | © STEAM Playground |
+| `creatures/tapir` | 775 KB | 8172 | own | © STEAM Playground |
+| `creatures/tapir-far` | 331 KB | 3000 | own | © STEAM Playground |
+| `creatures/tiger` | 1158 KB | 7982 | own | © STEAM Playground |
+| `creatures/tiger-far` | 479 KB | 3000 | own | © STEAM Playground |
 | `creatures/tokay` | 940 KB | 8316 | own | © STEAM Playground |
 | `creatures/tokay-far` | 267 KB | 3000 | own | © STEAM Playground |
 | `creatures/toucanoo` | 460 KB | 6618 | Tripo | Aowu (Tripo AI model, Toucanoo) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/toucanoo/3-tripo/toucanoo_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |

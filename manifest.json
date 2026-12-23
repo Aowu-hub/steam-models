@@ -655,6 +655,72 @@
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/glowmoth/3-tripo/glowmoth_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/glowmoth')"
   },
+  "creatures/goldencat": {
+   "file": "models/creatures/goldencat.73f9cda3.glb",
+   "bytes": 1095928,
+   "raw": 1686792,
+   "sha384": "sha384-nORyG9g/RnIQS7dVB50tViUISMJKakpKD+SyAZeBXK96I2KaV2JzCp9yr5OWmDlG",
+   "tris": 7862,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "look",
+    "turn",
+    "stalk",
+    "pounce"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian golden cat (Creatursue R-6_4): K.models.load('creatures/goldencat') = true size, no height needed · sculpted in code: tools/models/sculpt/cat.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · look · turn · stalk · pounce · pounce: a mouse jump on the spot, can be played once or looped · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.544,
+    "trot": 1.73,
+    "run": 5.032,
+    "stalk": 0.162
+   }
+  },
+  "creatures/goldencat-far": {
+   "file": "models/creatures/goldencat-far.9e28d2d7.glb",
+   "bytes": 457180,
+   "raw": 571656,
+   "sha384": "sha384-a56Uqzk5I69Dy509OIJxbT84lQYhJ5nu6mSXSp2QZv96WDIjRN8IVhVtC5ZaIjqN",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "look",
+    "turn",
+    "stalk",
+    "pounce"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian golden cat, far version (past 15 m), same bones and clips as creatures/goldencat · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.544,
+    "trot": 1.73,
+    "run": 5.032,
+    "stalk": 0.162
+   }
+  },
   "creatures/goldtail": {
    "file": "models/creatures/goldtail.7a57c7bf.glb",
    "bytes": 390008,
@@ -742,6 +808,68 @@
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/hornbill"
   },
+  "creatures/leopardcat": {
+   "file": "models/creatures/leopardcat.d0836737.glb",
+   "bytes": 1117152,
+   "raw": 1710400,
+   "sha384": "sha384-KGWuCS27z4B7W/9FmADw8aazii3Sodq/EIhDkeelTj3fw+K/O84YBb5CturjwKSa",
+   "tris": 7860,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "crouch_stalk",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Leopard cat (Creatursue R-5_4): K.models.load('creatures/leopardcat') = true size, no height needed · sculpted in code: tools/models/sculpt/cat.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · crouch_stalk · climb · climb: y 0 = the bark, +z = up the trunk · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.463,
+    "trot": 1.47,
+    "run": 4.094,
+    "climb": 0.251
+   }
+  },
+  "creatures/leopardcat-far": {
+   "file": "models/creatures/leopardcat-far.db4b0f33.glb",
+   "bytes": 447656,
+   "raw": 554372,
+   "sha384": "sha384-a7YQW88Z8plctxUtvRyEYMv8JgMLcOp6ezpxcTpUoI3/Y2W/jK8/v+UEQq/jTWRo",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "crouch_stalk",
+    "climb"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Leopard cat, far version (past 15 m), same bones and clips as creatures/leopardcat · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.463,
+    "trot": 1.47,
+    "run": 4.094,
+    "climb": 0.251
+   }
+  },
   "creatures/loris": {
    "file": "models/creatures/loris.a8f24379.glb",
    "bytes": 1067224,
@@ -791,6 +919,66 @@
    "credit": "© STEAM Playground",
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/loris"
+  },
+  "creatures/muntjac": {
+   "file": "models/creatures/muntjac.96c2f668.glb",
+   "bytes": 905556,
+   "raw": 1470200,
+   "sha384": "sha384-Bz7+3Q2qesX78ufDeH9jOP86zI2e6gmJOwB63Eeog6dq/SNsspGv7DkpvQWDyiyX",
+   "tris": 7820,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "trot",
+    "bark",
+    "head_shake"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Red muntjac (barking deer) (Creatursue R-3_4): K.models.load('creatures/muntjac') = true size, no height needed · sculpted in code: tools/models/sculpt/deer.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · bark · head_shake · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.56,
+    "trot": 1.53,
+    "run": 5.12
+   }
+  },
+  "creatures/muntjac-far": {
+   "file": "models/creatures/muntjac-far.64c72921.glb",
+   "bytes": 368360,
+   "raw": 491344,
+   "sha384": "sha384-FBM/iahhJ+NxRQdcYl6RZdBRPMcYfmGrO8hQGQRf/g/QGa6ey4yEYeDnC56hlJqH",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "trot",
+    "bark",
+    "head_shake"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Red muntjac (barking deer), far version (past 15 m), same bones and clips as creatures/muntjac · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.56,
+    "trot": 1.53,
+    "run": 5.12
+   }
   },
   "creatures/pangolin": {
    "file": "models/creatures/pangolin.aa587efc.glb",
@@ -957,6 +1145,66 @@
    "source": "Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json",
    "note": "3d-lv1 — 🦕 Lost Valley style sample for Pinball 3D: K.models.load('creatures/ridger', {height: 2.2}) = the 2 Raptor Run raptors"
   },
+  "creatures/sambar": {
+   "file": "models/creatures/sambar.2534c79e.glb",
+   "bytes": 927220,
+   "raw": 1494032,
+   "sha384": "sha384-ixgAp7GkaFHWsTNuAszuKfFQwnrWTXE4HO8tbF8+UwDPZcAlkRgsLLCAje4qNgTq",
+   "tris": 8355,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "trot",
+    "graze_dusk",
+    "browse"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Sambar deer (Creatursue R-5_9): K.models.load('creatures/sambar') = true size, no height needed · sculpted in code: tools/models/sculpt/deer.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · graze_dusk · browse · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.879,
+    "trot": 2.51,
+    "run": 9.143
+   }
+  },
+  "creatures/sambar-far": {
+   "file": "models/creatures/sambar-far.d11038bb.glb",
+   "bytes": 377108,
+   "raw": 527932,
+   "sha384": "sha384-m1NIeIppsndtqQ5VGRjVs003CpDDh2mjCHKxmySylazKoYlEMHvhjZjCbc+zzxQr",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "trot",
+    "graze_dusk",
+    "browse"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Sambar deer, far version (past 15 m), same bones and clips as creatures/sambar · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.879,
+    "trot": 2.51,
+    "run": 9.143
+   }
+  },
   "creatures/skysail": {
    "file": "models/creatures/skysail.5356e4b1.glb",
    "bytes": 189356,
@@ -993,6 +1241,190 @@
    "credit": "Aowu (Tripo AI model, Splashell)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/splashell')"
+  },
+  "creatures/stick": {
+   "file": "models/creatures/stick.50f69f26.glb",
+   "bytes": 508384,
+   "raw": 1008688,
+   "sha384": "sha384-YdQZJErNae/35ph2sBmQUKEJZnV7bUfdLQMd3LtG4ELFoxNORnaMubOf9kvj8kyC",
+   "tris": 6612,
+   "anim": [
+    "idle",
+    "hide",
+    "freeze_twig",
+    "sway",
+    "climb",
+    "drop_egg",
+    "nibble_leaf"
+   ],
+   "parts": [
+    "body",
+    "rig_stick",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Stick insect (Creatursue R-2_1): K.models.load('creatures/stick') = true size, no height needed · sculpted in code: tools/models/sculpt/stick.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · freeze_twig · sway · climb · drop_egg · nibble_leaf · y 0 = the bark (or a leaf), +z = up the trunk · the egg and the leaf show only in drop_egg and nibble_leaf · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "climb": 0.0284
+   }
+  },
+  "creatures/stick-far": {
+   "file": "models/creatures/stick-far.b3aeecb4.glb",
+   "bytes": 279712,
+   "raw": 488848,
+   "sha384": "sha384-gHyhPYSQWLdlFObSqN5YcVFN2KO2lrIfvvS3fxzdCi8P9D5lKFWE/1UZxDVIsfHN",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "freeze_twig",
+    "sway",
+    "climb",
+    "drop_egg",
+    "nibble_leaf"
+   ],
+   "parts": [
+    "body",
+    "rig_stick",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Stick insect, far version (past 15 m), same bones and clips as creatures/stick · made by tools/models/far.mjs",
+   "speed": {
+    "climb": 0.0284
+   }
+  },
+  "creatures/tapir": {
+   "file": "models/creatures/tapir.95fe4c33.glb",
+   "bytes": 793088,
+   "raw": 1288644,
+   "sha384": "sha384-aJqjcoEyP94kRaW8GcTzfg9eqbKQO/gSov3iyJRB/3bO54WtpiaV7hzGpPMmbJ+g",
+   "tris": 8172,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "stand_side",
+    "snout_grab",
+    "night_walk"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan tapir (Creatursue R-2_4): K.models.load('creatures/tapir') = true size, no height needed · sculpted in code: tools/models/sculpt/tapir.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · stand_side · snout_grab · night_walk · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.478,
+    "trot": 1.78,
+    "night_walk": 0.297
+   }
+  },
+  "creatures/tapir-far": {
+   "file": "models/creatures/tapir-far.1911401c.glb",
+   "bytes": 338452,
+   "raw": 475384,
+   "sha384": "sha384-NMO0VJGWtP5fNS1ayVpeOy9oKjbr4SLurOdALQtApE8LvxhqV0atmwhkm8nMoW+P",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "stand_side",
+    "snout_grab",
+    "night_walk"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan tapir, far version (past 15 m), same bones and clips as creatures/tapir · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.478,
+    "trot": 1.78,
+    "night_walk": 0.297
+   }
+  },
+  "creatures/tiger": {
+   "file": "models/creatures/tiger.514eb672.glb",
+   "bytes": 1186228,
+   "raw": 1800476,
+   "sha384": "sha384-na6oi0eZkACWRvGDsik3JW0VWisUcEaZQuN+pYxVv1JZJbXUqiAa0/zXVPrFq78z",
+   "tris": 7982,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "stalk_grass",
+    "turn_side",
+    "balance_turn",
+    "dusk_walk"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Tiger (Creatursue L-1_1): K.models.load('creatures/tiger') = true size, no height needed · sculpted in code: tools/models/sculpt/cat.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stalk_grass · turn_side · balance_turn · dusk_walk · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.77,
+    "trot": 2.18,
+    "run": 7.378,
+    "stalk_grass": 0.237,
+    "dusk_walk": 0.482
+   }
+  },
+  "creatures/tiger-far": {
+   "file": "models/creatures/tiger-far.3357eafb.glb",
+   "bytes": 490880,
+   "raw": 601276,
+   "sha384": "sha384-DQs1c2jn0QunWzd/h0hiDOMmAFecURWd9oWQiFz+EbG0CUyOQ/3fbNrYrka07Ohy",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "trot",
+    "run",
+    "stalk_grass",
+    "turn_side",
+    "balance_turn",
+    "dusk_walk"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Tiger, far version (past 15 m), same bones and clips as creatures/tiger · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.77,
+    "trot": 2.18,
+    "run": 7.378,
+    "stalk_grass": 0.237,
+    "dusk_walk": 0.482
+   }
   },
   "creatures/tokay": {
    "file": "models/creatures/tokay.4e2844fa.glb",
@@ -1644,7 +2076,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T14:18:15.844Z",
+ "built": "2026-12-23T16:38:44.807Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
