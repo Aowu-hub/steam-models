@@ -425,6 +425,36 @@
    "source": "Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs)",
    "note": "av-farm2 — Pudding in Avateer 3D: K.models.load('creatures/pudding'), driven by the hidden trunklet (AvateerView3D PUD), hero Soft Cel look"
   },
+  "creatures/pul_calf": {
+   "file": "models/creatures/pul_calf.199e7cb0.glb",
+   "bytes": 1048340,
+   "raw": 1185548,
+   "sha384": "sha384-DrkTHCKgcy7CdFLMCByrL6Obw8ZvnsrRw7NGgkzjrnft7sW5xxubalU4WrEOUqUP",
+   "tris": 10121,
+   "anim": [],
+   "parts": [
+    "tripo_node_535ac178-e61e-4a3a-8902-f11b4f094ae7"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, baby elephant in a harness)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-calf.glb)",
+   "note": "pul-r1 — the baby elephant load of Pultrick quest J3: K.models.load('creatures/pul_calf'), front +z"
+  },
+  "creatures/pul_tack": {
+   "file": "models/creatures/pul_tack.1c71a85d.glb",
+   "bytes": 1037704,
+   "raw": 1185196,
+   "sha384": "sha384-GjNgY7cwXLhCPSqsVrhdnVpe0Znc4RpWBQCQechZfgt1VVh1vZgDCsTldX5pTj7Q",
+   "tris": 11129,
+   "anim": [],
+   "parts": [
+    "tripo_node_5cea497a-6b54-48e1-a5a0-05ea30f6f814"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, Tack the gull)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-tack.glb)",
+   "note": "pul-r1 — Tack the gull (tips) sits on the beam in Pultrick: K.models.load('creatures/pul_tack')"
+  },
   "creatures/ridger": {
    "file": "models/creatures/ridger.bc6ed5db.glb",
    "bytes": 263828,
@@ -1032,6 +1062,6 @@
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
   }
  },
- "built": "2026-12-23T04:47:23.257Z",
+ "built": "2026-12-23T07:06:27.940Z",
  "keep": []
 }
