@@ -266,18 +266,72 @@
    "source": "tools/models/lv-babies.mjs (no texture: painted vertex colours)",
    "note": "3d-lv2 — Lost Valley album baby 'turtle' (lv-baby1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/baby_turtle', {height}) · turtle plan bones + lidL/lidR · clips idle · hop · sad · first"
   },
+  "creatures/elephant": {
+   "file": "models/creatures/elephant.de947955.glb",
+   "bytes": 1163072,
+   "raw": 2087060,
+   "sha384": "sha384-UBAdFR/xPjtMa7f48kbKt57n6UN+4vZ919nlEwDVJXknmc9OHot0Qu9cgvt09n3L",
+   "tris": 13934,
+   "anim": [
+    "idle",
+    "hide",
+    "trunk_lift",
+    "ear_flap",
+    "walk"
+   ],
+   "parts": [
+    "body",
+    "rig_elephant",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian elephant (Creatursue R-1_2), 2.6 m at the back · sculpted in code: tools/models/sculpt/elephant.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\"",
+   "speed": {
+    "walk": 0.52
+   }
+  },
+  "creatures/elephant-far": {
+   "file": "models/creatures/elephant-far.75b68463.glb",
+   "bytes": 299892,
+   "raw": 447536,
+   "sha384": "sha384-f3kKc61soJRNjwTOo1MAq/k+8pqPOlHcRSnrtYk8XmaIzpWu4koRqwasdXqYh4Wf",
+   "tris": 4000,
+   "anim": [
+    "idle",
+    "hide",
+    "trunk_lift",
+    "ear_flap",
+    "walk"
+   ],
+   "parts": [
+    "body",
+    "rig_elephant",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/elephant",
+   "speed": {
+    "walk": 0.52
+   }
+  },
   "creatures/gibbon": {
-   "file": "models/creatures/gibbon.087885ac.glb",
-   "bytes": 665032,
-   "raw": 636092,
-   "sha384": "sha384-D/p5bt3cSniXlrHAuagYPxAa2/NngcrMIC/ytuCt0N6ia2N6LDPmKv/GWALKtsgd",
+   "file": "models/creatures/gibbon.ecd4dac9.glb",
+   "bytes": 685136,
+   "raw": 663592,
+   "sha384": "sha384-caUoLzHKeAwVpHRHMUtlRiXgzDU+pV3lwosqd8HY53VAUQbDbmoW1agPYFMqYkC6",
    "tris": 6584,
    "anim": [
     "idle",
     "hide",
     "brachiate",
     "sing_duet",
-    "family_hug"
+    "family_hug",
+    "sit",
+    "climb"
    ],
    "parts": [
     "tripo_node_2dc6a9ce-a62a-4936-89a4-4f11b25dae96",
@@ -287,7 +341,10 @@
    "license": "Tripo",
    "credit": "Aowu (Tripo AI model, Gibbon)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/gibbon/3-tripo/gibbon_004_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
-   "note": "3d-cs2 — 🔭 Creatursue R-1_4 white-handed gibbon, fawn colour phase: K.models.load('creatures/gibbon', {height: 0.5}) = true size · clips idle · hide · brachiate (air: hangs under a branch 1.56 × model height above the origin; the holding hand stays still when the game moves it forward 0.70 × height per second) · sing_duet · family_hug · curl_ball: play once + clampWhenFinished, the rest loop"
+   "note": "3d-cs2 — 🔭 Creatursue R-1_4 white-handed gibbon, fawn colour phase: K.models.load('creatures/gibbon', {height: 0.5}) = true size · clips idle · hide · brachiate (air: hangs under a branch 1.56 × model height above the origin; the holding hand stays still when the game moves it forward 0.70 × height per second) · sing_duet · family_hug · curl_ball: play once + clampWhenFinished, the rest loop · 3d-mv1 sit (on a branch) · climb (y 0 = the bark, +z = up)",
+   "speed": {
+    "climb": 0.357
+   }
   },
   "creatures/glowmoth": {
    "file": "models/creatures/glowmoth.5ca5bd6b.glb",
@@ -345,6 +402,52 @@
    "source": "tools/models/lv-highclaw.mjs (no texture: painted vertex colours)",
    "note": "3d-lv2, remade in 3d-ds2 — Highclaw the griffin (lv-griffin1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/highclaw', {height}) · griffin plan bones + 'seat' (rider hip, faces +z) + 'grip' (beak point for the basket vine) + lidL/lidR · clips awake · sleep · glide · flap · perchLand · cry · bankLeft · bankRight"
   },
+  "creatures/hornbill": {
+   "file": "models/creatures/hornbill.ebba394e.glb",
+   "bytes": 801992,
+   "raw": 1418632,
+   "sha384": "sha384-gnR1JalTkMUKSoWy0qPh4qID3SinlnZJX2DMJMlnJZL+48zdpg2TcRnyjVt/SOIN",
+   "tris": 8224,
+   "anim": [
+    "idle",
+    "hide",
+    "head_bob",
+    "toss_fruit",
+    "fly_whoosh"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Great hornbill (Creatursue R-1_3), 1.1 m, perch grip = y 0 (load with ground:false) · sculpted in code: tools/models/sculpt/hornbill.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\""
+  },
+  "creatures/hornbill-far": {
+   "file": "models/creatures/hornbill-far.89f2934e.glb",
+   "bytes": 245276,
+   "raw": 450900,
+   "sha384": "sha384-99dRkQxGqUlzl3HbsznMynsGyKdtQ7DhJk8avrqLRtUDg1cA4ss8zBim5Xk0VGRv",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "head_bob",
+    "toss_fruit",
+    "fly_whoosh"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/hornbill"
+  },
   "creatures/loris": {
    "file": "models/creatures/loris.900544e7.glb",
    "bytes": 614248,
@@ -370,10 +473,10 @@
    "note": "3d-cs2 — 🔭 Creatursue R-2_2 slow loris: K.models.load('creatures/loris', {height: 0.3}) = true size · clips idle · hide · stare · slow_climb (move forward 0.073 × height per second = no foot slip) · arms_up · curl_ball · curl_ball: play once + clampWhenFinished, the rest loop"
   },
   "creatures/pangolin": {
-   "file": "models/creatures/pangolin.9157b9e3.glb",
-   "bytes": 489676,
-   "raw": 431636,
-   "sha384": "sha384-1atOxuMg65tcmX1Eb+zbEYrt+RxHQ1dmCqnla6yNPxiT8XG1S2ohvc1ea6okJzYV",
+   "file": "models/creatures/pangolin.b0441c83.glb",
+   "bytes": 504856,
+   "raw": 449208,
+   "sha384": "sha384-8MsIz71ql+wIAqKddUQIkhrGULfi9LlTVTugZL0HrBAG9c4tYYzt8wugBtx07b2T",
    "tris": 6641,
    "anim": [
     "idle",
@@ -381,7 +484,8 @@
     "scale_shine",
     "curl_ball",
     "tongue_flick",
-    "dig"
+    "dig",
+    "walk"
    ],
    "parts": [
     "tripo_node_44efcf85-219f-4ef1-9d8b-d431df8e5f80",
@@ -391,7 +495,10 @@
    "license": "Tripo",
    "credit": "Aowu (Tripo AI model, Pangolin)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/rollgolin/3-tripo/rollgolin_001_tex.glb) — copied, mesh untouched, texture 512 JPEG; rig + clips by tools/models/cs-animals.mjs",
-   "note": "3d-cs2 — 🔭 Creatursue R-2_3 Sunda pangolin: K.models.load('creatures/pangolin', {height: 0.43}) = true size · clips idle · hide · scale_shine · curl_ball · tongue_flick · dig · curl_ball: play once + clampWhenFinished, the rest loop"
+   "note": "3d-cs2 — 🔭 Creatursue R-2_3 Sunda pangolin: K.models.load('creatures/pangolin', {height: 0.43}) = true size · clips idle · hide · scale_shine · curl_ball · tongue_flick · dig · curl_ball: play once + clampWhenFinished, the rest loop · 3d-mv1 walk",
+   "speed": {
+    "walk": 0.176
+   }
   },
   "creatures/phuwi": {
    "file": "models/creatures/phuwi.6a1cff92.glb",
@@ -1137,9 +1244,11 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T08:43:12.634Z",
+ "built": "2026-12-23T10:45:04.025Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
-  "models/creatures/skysail.43266c10.glb"
+  "models/creatures/skysail.43266c10.glb",
+  "models/creatures/gibbon.087885ac.glb",
+  "models/creatures/pangolin.9157b9e3.glb"
  ]
 }
