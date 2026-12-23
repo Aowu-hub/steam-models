@@ -1416,6 +1416,52 @@
     "run": 1.96
    }
   },
+  "creatures/kingfisher": {
+   "file": "models/creatures/kingfisher.9559ab13.glb",
+   "bytes": 873380,
+   "raw": 1627308,
+   "sha384": "sha384-DIlnsX/BuRa6ipOgI3szjaDkdZ+PgDrrx92+FJPh4D6PV6DzxHOHyfoincjCPjtC",
+   "tris": 8490,
+   "anim": [
+    "idle",
+    "hide",
+    "fly",
+    "plunge",
+    "shake"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Common kingfisher (Creatursue V-1_5): K.models.load('creatures/kingfisher') = true size, no height needed · sculpted in code: tools/models/sculpt/kingfisher.py · 3d-rv1 (Aowu 2026-12-24 02:24 \"Go, all your picks\") · clips idle · hide · fly · plunge · shake · sits: y 0 = the branch; fly: +z ahead, the game moves it (~9 m/s, low over the water); plunge plays once, from 0.55 s it holds the dart pose and the game moves it down"
+  },
+  "creatures/kingfisher-far": {
+   "file": "models/creatures/kingfisher-far.363c1cd8.glb",
+   "bytes": 235364,
+   "raw": 480208,
+   "sha384": "sha384-R1TSHxWk7SQ6VPIWpcqkY5vkQ4mp5PXcdQ28KE0sv0rk68mRpaQ2hZswAL7L5/IS",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "fly",
+    "plunge",
+    "shake"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Common kingfisher, far version (past 15 m), same bones and clips as creatures/kingfisher · made by tools/models/far.mjs"
+  },
   "creatures/lanternbug": {
    "file": "models/creatures/lanternbug.75816f86.glb",
    "bytes": 542536,
@@ -1696,6 +1742,70 @@
    "note": "Orchid mantis, far version (past 15 m), same bones and clips as creatures/orchidmantis · made by tools/models/far.mjs",
    "speed": {
     "climb": 0.03
+   }
+  },
+  "creatures/otter": {
+   "file": "models/creatures/otter.abe6f069.glb",
+   "bytes": 1015316,
+   "raw": 1680672,
+   "sha384": "sha384-LQsjR+iyzl3zBtCEe1V+xHbxBSjO8n8joFSCkJbuNzPLAQdVhzOB2VFxuD0cZGC8",
+   "tris": 8200,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "swim",
+    "dive",
+    "shake_dry",
+    "sniff",
+    "grab"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Smooth-coated otter (Creatursue V-2_1): K.models.load('creatures/otter') = true size, no height needed · sculpted in code: tools/models/sculpt/mammal.py · 3d-rv1 (Aowu 2026-12-24 02:24 \"Go, all your picks\") · clips idle · hide · walk · run · swim · dive · shake_dry · sniff · grab · swim, dive: y 0 = the water (dive plays once on the spot, the game keeps swimming 1.05 m/s); a fish shows in its mouth during grab · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.306,
+    "run": 2.1,
+    "swim": 1.05
+   }
+  },
+  "creatures/otter-far": {
+   "file": "models/creatures/otter-far.92910d43.glb",
+   "bytes": 452964,
+   "raw": 693372,
+   "sha384": "sha384-3aBBPzNuDzhy2i9Zxyu+mqk9yeKphfvFMFidnEzh1oyPIMEAKVEqJcCEsJpylB/H",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "swim",
+    "dive",
+    "shake_dry",
+    "sniff",
+    "grab"
+   ],
+   "parts": [
+    "body",
+    "rig_beast",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Smooth-coated otter, far version (past 15 m), same bones and clips as creatures/otter · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.306,
+    "run": 2.1,
+    "swim": 1.05
    }
   },
   "creatures/pangolin": {
@@ -3296,7 +3406,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T19:19:43.453Z",
+ "built": "2026-12-23T21:14:44.505Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",

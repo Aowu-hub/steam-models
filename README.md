@@ -63,6 +63,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/hornbill-far` | 240 KB | 3000 | own | © STEAM Playground |
 | `creatures/junglefowl` | 916 KB | 8484 | own | © STEAM Playground |
 | `creatures/junglefowl-far` | 268 KB | 3000 | own | © STEAM Playground |
+| `creatures/kingfisher` | 853 KB | 8490 | own | © STEAM Playground |
+| `creatures/kingfisher-far` | 230 KB | 2999 | own | © STEAM Playground |
 | `creatures/lanternbug` | 530 KB | 6054 | own | © STEAM Playground |
 | `creatures/lanternbug-far` | 255 KB | 3000 | own | © STEAM Playground |
 | `creatures/leopardcat` | 1091 KB | 7860 | own | © STEAM Playground |
@@ -73,6 +75,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/muntjac-far` | 360 KB | 3000 | own | © STEAM Playground |
 | `creatures/orchidmantis` | 596 KB | 6884 | own | © STEAM Playground |
 | `creatures/orchidmantis-far` | 281 KB | 3000 | own | © STEAM Playground |
+| `creatures/otter` | 992 KB | 8200 | own | © STEAM Playground |
+| `creatures/otter-far` | 442 KB | 3000 | own | © STEAM Playground |
 | `creatures/pangolin` | 813 KB | 8150 | own | © STEAM Playground |
 | `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/peacockpheasant` | 1044 KB | 7832 | own | © STEAM Playground |
