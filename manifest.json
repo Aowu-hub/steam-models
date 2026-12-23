@@ -320,11 +320,11 @@
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/goldtail')"
   },
   "creatures/highclaw": {
-   "file": "models/creatures/highclaw.12abc6cd.glb",
-   "bytes": 126980,
-   "raw": 259596,
-   "sha384": "sha384-6ziGql09eDQiExSGAXFnRR7fZzN4ft/GIoc8Lu3ODkln1bvRv3FhMC8GY689CwUj",
-   "tris": 3778,
+   "file": "models/creatures/highclaw.5e8f1ed3.glb",
+   "bytes": 286400,
+   "raw": 652396,
+   "sha384": "sha384-ui5NvYSYw9/UIjl5fQH1E24gDas70FIh1737RZrMHiCY1yq7U4EqLrsX2DsnqljO",
+   "tris": 13918,
    "anim": [
     "awake",
     "sleep",
@@ -341,9 +341,9 @@
     "body"
    ],
    "license": "CC0",
-   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2)",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2)",
    "source": "tools/models/lv-highclaw.mjs (no texture: painted vertex colours)",
-   "note": "3d-lv2 — Highclaw the griffin (lv-griffin1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/highclaw', {height}) · griffin plan bones + 'seat' (rider hip, faces +z) + 'grip' (beak point for the basket vine) + lidL/lidR · clips awake · sleep · glide · flap · perchLand · cry · bankLeft · bankRight"
+   "note": "3d-lv2, remade in 3d-ds2 — Highclaw the griffin (lv-griffin1) for 🎯 Pinball 3D c3-pb5: K.models.load('creatures/highclaw', {height}) · griffin plan bones + 'seat' (rider hip, faces +z) + 'grip' (beak point for the basket vine) + lidL/lidR · clips awake · sleep · glide · flap · perchLand · cry · bankLeft · bankRight"
   },
   "creatures/loris": {
    "file": "models/creatures/loris.900544e7.glb",
@@ -440,6 +440,36 @@
    "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-calf.glb)",
    "note": "pul-r1 — the baby elephant load of Pultrick quest J3: K.models.load('creatures/pul_calf'), front +z"
   },
+  "creatures/pul_goat": {
+   "file": "models/creatures/pul_goat.85e3a06d.glb",
+   "bytes": 968304,
+   "raw": 868772,
+   "sha384": "sha384-qXv3ZWOwJe36sd2tM2nXbfKNy96pU2gCtz8OUwl+Bp9o6F9BtrDyf35OAuTHJXdt",
+   "tris": 10801,
+   "anim": [],
+   "parts": [
+    "tripo_node_88237cb5-2534-47a9-aebe-e29c8307bd11"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, mountain goat in a rescue harness)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-goat.glb)",
+   "note": "pul-r3b — the stuck goat load of Pultrick quest M2: K.models.load('creatures/pul_goat'), front +z"
+  },
+  "creatures/pul_hippo": {
+   "file": "models/creatures/pul_hippo.e7f70b75.glb",
+   "bytes": 1074944,
+   "raw": 1137036,
+   "sha384": "sha384-e3HmLSYVYoaSRi4gliDinWcgPxmUCulDiiSvjnuqNHufozZqNnRPFyNTsytqviVg",
+   "tris": 9775,
+   "anim": [],
+   "parts": [
+    "tripo_node_2a50017a-14ef-40ef-9b19-ecb90fd53af8"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, young hippo in a harness)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-hippo.glb)",
+   "note": "pul-r2 — the young hippo load of Pultrick quest J5: K.models.load('creatures/pul_hippo'), front +z"
+  },
   "creatures/pul_tack": {
    "file": "models/creatures/pul_tack.1c71a85d.glb",
    "bytes": 1037704,
@@ -473,11 +503,11 @@
    "note": "3d-lv1 — 🦕 Lost Valley style sample for Pinball 3D: K.models.load('creatures/ridger', {height: 2.2}) = the 2 Raptor Run raptors"
   },
   "creatures/skysail": {
-   "file": "models/creatures/skysail.43266c10.glb",
-   "bytes": 71428,
-   "raw": 146940,
-   "sha384": "sha384-Kw7R8X9OAgBpwHhEvZo3aK4pLM3e8AvbicenixWZX5UNi7i/3MRGRwGs0k0PEYXE",
-   "tris": 2842,
+   "file": "models/creatures/skysail.5356e4b1.glb",
+   "bytes": 189356,
+   "raw": 422860,
+   "sha384": "sha384-1NwJ7LOOL7w8Iya0ThPEDfbHFIX759a7YAWLNsn7fnHxpHQoeU5qNMJQSJ8g578Y",
+   "tris": 10338,
    "anim": [
     "glide",
     "flap",
@@ -490,9 +520,9 @@
     "body"
    ],
    "license": "CC0",
-   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-sky1)",
+   "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-sky1 → 3d-ds2)",
    "source": "tools/models/lv-skysail.mjs (no texture: painted vertex colours)",
-   "note": "3d-sky1 — Skysail the Lost Valley pterosaur for 🎯 Pinball 3D (c3-pb4 Skysail Glide): K.models.load('creatures/skysail', {height}) · bird plan bones + 'seat' (rider hip, faces +z) · clips glide · flap · turnLeft · turnRight"
+   "note": "3d-sky1, remade in 3d-ds2 — Skysail the Lost Valley pterosaur for 🎯 Pinball 3D (c3-pb4 Skysail Glide): K.models.load('creatures/skysail', {height}) · bird plan bones + 'seat' (rider hip, faces +z) + lidL/lidR · clips glide · flap · turnLeft · turnRight"
   },
   "creatures/splashell": {
    "file": "models/creatures/splashell.c8a0a62f.glb",
@@ -1060,8 +1090,56 @@
    "credit": "Kay Lousberg (KayKit Furniture Bits)",
    "source": "github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
    "note": "3d-s1 Wave A — restyled Soft Cel by ThreeKit at load"
+  },
+  "props/pul_dragon": {
+   "file": "models/props/pul_dragon.32032f7d.glb",
+   "bytes": 1254836,
+   "raw": 1327644,
+   "sha384": "sha384-1MxnRClHfQdmPvNc5jmXZCl4wakrImMR6Y8cWxGrQwHbdLmg2lOz2rjzm5llG2iM",
+   "tris": 10368,
+   "anim": [],
+   "parts": [
+    "tripo_node_48654e2d-7705-4e93-8e6b-6735aa9fc2f6"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, stage dragon prop)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-dragon.glb)",
+   "note": "pul-r3b — the dragon prop load of Pultrick quest S3: K.models.load('props/pul_dragon'), front +z"
+  },
+  "props/pul_jeep": {
+   "file": "models/props/pul_jeep.03627a5f.glb",
+   "bytes": 1248056,
+   "raw": 1412140,
+   "sha384": "sha384-Yeno+dTrYomRQx/1Vzoq7xx+Oa2vawiJhnTJH4rJfwlt2r7hRTLxyrtmhAPA0Y0G",
+   "tris": 10152,
+   "anim": [],
+   "parts": [
+    "tripo_node_68095eb3-05b7-4661-af4e-b30106284112"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, muddy yellow jeep)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-jeep.glb)",
+   "note": "pul-r2 — the jeep load of Pultrick quest J6: K.models.load('props/pul_jeep'), front +z"
+  },
+  "props/pul_piano": {
+   "file": "models/props/pul_piano.55338667.glb",
+   "bytes": 1220100,
+   "raw": 1559452,
+   "sha384": "sha384-Ao4nF78euh/0tCxpULane4H/19Qb9kK0jpgFkwp2FdtZbj3xRAwRz800M/DfVEXF",
+   "tris": 9779,
+   "anim": [],
+   "parts": [
+    "tripo_node_1cd3dc79-0211-4e7f-8a6b-8f4389a1be3b"
+   ],
+   "license": "Tripo",
+   "credit": "Aowu (Tripo AI model, grand piano with a lifting ring)",
+   "source": "Aowu's own Tripo generation for Pultrick (Drive Game Ideas/Pultrick data/models/pul-piano.glb)",
+   "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T07:06:27.940Z",
- "keep": []
+ "built": "2026-12-23T08:43:12.634Z",
+ "keep": [
+  "models/creatures/highclaw.12abc6cd.glb",
+  "models/creatures/skysail.43266c10.glb"
+ ]
 }
