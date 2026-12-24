@@ -2,6 +2,112 @@
  "_": "🗃️ STEAM Playground 3D models — built by aowu-hub/steam-source tools/models/models.mjs. Files are hashed: a name never changes content.",
  "v": 1,
  "models": {
+  "creatures/applesnail": {
+   "file": "models/creatures/applesnail.07082b03.glb",
+   "bytes": 602244,
+   "raw": 1255524,
+   "sha384": "sha384-1oFIrPXP5Danc4dqhmVXb7XZKfBxYhCPKHeKqSZkCLx1VblztQrczsH7eaXIS3Kg",
+   "tris": 7848,
+   "anim": [
+    "idle",
+    "hide",
+    "crawl",
+    "lay_eggs",
+    "breathe_both"
+   ],
+   "parts": [
+    "body",
+    "rig_snail",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Golden apple snail (Creatursue V-3_7): K.models.load('creatures/applesnail') = true size, no height needed · sculpted in code: tools/models/sculpt/applesnail.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · crawl · lay_eggs · breathe_both · y 0 = what its sole sticks to; lay_eggs: y 0 = the front of a stem 2 cm thick, +z = up, the eggs grow 4 to 8 cm in front of it; breathe_both: the water is 5 cm over the ground · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "crawl": 0.005
+   }
+  },
+  "creatures/applesnail-far": {
+   "file": "models/creatures/applesnail-far.4e77a702.glb",
+   "bytes": 239904,
+   "raw": 506256,
+   "sha384": "sha384-8ctUNvFoukpfln3+y6DCpIrZTwADTBtWg0/kiHokWbOcq3oZiTkgNEoMGQWqYzFS",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "crawl",
+    "lay_eggs",
+    "breathe_both"
+   ],
+   "parts": [
+    "body",
+    "rig_snail",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Golden apple snail, far version (past 15 m), same bones and clips as creatures/applesnail · made by tools/models/far.mjs",
+   "speed": {
+    "crawl": 0.005
+   }
+  },
+  "creatures/archerfish": {
+   "file": "models/creatures/archerfish.92e3d141.glb",
+   "bytes": 512228,
+   "raw": 987536,
+   "sha384": "sha384-iErob5sbcqwRFqTmTrIxo6pcm82uIKg/6nkT2G3xWWM8gRo/fbMibJHFpBUiQ/y+",
+   "tris": 6242,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "aim",
+    "spit_water",
+    "jump_snap"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Banded archerfish (Creatursue V-3_3): K.models.load('creatures/archerfish') = true size, no height needed · sculpted in code: tools/models/sculpt/archerfish.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · aim · spit_water · jump_snap · y 0 = the middle of its body; aim, spit_water, jump_snap: y 0 = the water; the shot of water is part of the model · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.3
+   }
+  },
+  "creatures/archerfish-far": {
+   "file": "models/creatures/archerfish-far.8503fbea.glb",
+   "bytes": 210284,
+   "raw": 367088,
+   "sha384": "sha384-a7tX8ldAtMci1Z6k3gWUkUjr80yaVTca/z80PmSWnV6WGsvUdECl/z1gyYZjT8to",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "aim",
+    "spit_water",
+    "jump_snap"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Banded archerfish, far version (past 15 m), same bones and clips as creatures/archerfish · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.3
+   }
+  },
   "creatures/atlasmoth": {
    "file": "models/creatures/atlasmoth.9fd3e083.glb",
    "bytes": 745996,
@@ -366,6 +472,60 @@
     "walk": 0.04
    }
   },
+  "creatures/bettafish": {
+   "file": "models/creatures/bettafish.0d9035f0.glb",
+   "bytes": 479620,
+   "raw": 1006640,
+   "sha384": "sha384-DKvGjyWgohsWj+MPUJYcWi0o2acoSbIyIlONmFCxXtij9V3mo7wioZN2JLw5Nosl",
+   "tris": 5346,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "flare",
+    "gulp",
+    "blow_bubbles"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Siamese fighting fish (Creatursue V-1_6): K.models.load('creatures/bettafish') = true size, no height needed · sculpted in code: tools/models/sculpt/bettafish.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · flare · gulp · blow_bubbles · y 0 = the middle of its body, the game sets the depth; gulp, blow_bubbles: y 0 = the water · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.08
+   }
+  },
+  "creatures/bettafish-far": {
+   "file": "models/creatures/bettafish-far.b512b46a.glb",
+   "bytes": 256636,
+   "raw": 491528,
+   "sha384": "sha384-yXMcrfx6M/0h0pLwIvP07OXiIYV3TLgeh4ZJ5yOE7SrPXzAg5WxxBoYe6/6oSkFo",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "flare",
+    "gulp",
+    "blow_bubbles"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Siamese fighting fish, far version (past 15 m), same bones and clips as creatures/bettafish · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.08
+   }
+  },
   "creatures/binturong": {
    "file": "models/creatures/binturong.ef790907.glb",
    "bytes": 1027648,
@@ -471,6 +631,64 @@
    "credit": "© STEAM Playground",
    "source": "",
    "note": "Rajah birdwing, far version (past 15 m), same bones and clips as creatures/birdwing · made by tools/models/far.mjs"
+  },
+  "creatures/boxturtle": {
+   "file": "models/creatures/boxturtle.360b3a35.glb",
+   "bytes": 732240,
+   "raw": 1457052,
+   "sha384": "sha384-uA9j7OkEQYb75JvCQ0tuWmJuWfZvUYA6YUUFsTTUZEiIMXYGSHPyIIyp6MyH40eg",
+   "tris": 8134,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "head_out",
+    "swim",
+    "shell_close",
+    "swim_hide"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Amboina box turtle (Creatursue V-2_4): K.models.load('creatures/boxturtle') = true size, no height needed · sculpted in code: tools/models/sculpt/boxturtle.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · head_out · swim · shell_close · swim_hide · y 0 = the ground or the pond bottom; swim: y 0 = the middle of its body; swim_hide starts and ends swimming 16 cm over the bottom · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.046,
+    "swim": 0.1
+   }
+  },
+  "creatures/boxturtle-far": {
+   "file": "models/creatures/boxturtle-far.458dc362.glb",
+   "bytes": 279412,
+   "raw": 581676,
+   "sha384": "sha384-dJ97uH1iREKYxB7VqCYgOK41UL1HGfUZDqBOASpce0+h1Fqf1/s4dpTdIOel0AuA",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "head_out",
+    "swim",
+    "shell_close",
+    "swim_hide"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Amboina box turtle, far version (past 15 m), same bones and clips as creatures/boxturtle · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.046,
+    "swim": 0.1
+   }
   },
   "creatures/bullfrog": {
    "file": "models/creatures/bullfrog.c1639dea.glb",
@@ -584,6 +802,60 @@
     "run": 1.835
    }
   },
+  "creatures/climbingperch": {
+   "file": "models/creatures/climbingperch.5feb66c8.glb",
+   "bytes": 448400,
+   "raw": 889708,
+   "sha384": "sha384-qxQ5iJNY+Gcq2o+EuBObodwk/9e/fscxwKb2rc7FbOYjNP4jPH5TWJWjptG0aRCK",
+   "tris": 6466,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "gulp_air",
+    "walk_land"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Climbing perch (Creatursue V-3_4): K.models.load('creatures/climbingperch') = true size, no height needed · sculpted in code: tools/models/sculpt/climbingperch.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · gulp_air · walk_land · y 0 = the middle of its body; gulp_air: y 0 = the water; walk_land: y 0 = the ground · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.2,
+    "walk_land": 0.034
+   }
+  },
+  "creatures/climbingperch-far": {
+   "file": "models/creatures/climbingperch-far.303ec4bf.glb",
+   "bytes": 184088,
+   "raw": 322332,
+   "sha384": "sha384-SPar+BQVIq1M28ef0q1jsiR31HQXO5X8lcmMdVM0/34mZs5ChaqooPDLoS9cnWQm",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "gulp_air",
+    "walk_land"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Climbing perch, far version (past 15 m), same bones and clips as creatures/climbingperch · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.2,
+    "walk_land": 0.034
+   }
+  },
   "creatures/colugo": {
    "file": "models/creatures/colugo.3f497a07.glb",
    "bytes": 626488,
@@ -640,6 +912,178 @@
    "note": "Colugo, far version (past 15 m), same bones and clips as creatures/colugo · made by tools/models/far.mjs",
    "speed": {
     "climb": 0.068
+   }
+  },
+  "creatures/crocodile": {
+   "file": "models/creatures/crocodile.7c4b701d.glb",
+   "bytes": 932268,
+   "raw": 1798884,
+   "sha384": "sha384-F67AP6HgTPJW8rrdkag1qCB4gihdW59NlS64Q6iQ/cxY9ZJd2zudJkpHPxaOf0sB",
+   "tris": 8438,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "gape",
+    "snap",
+    "rest",
+    "pile_nest",
+    "swim",
+    "slide"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Siamese crocodile (Creatursue V-2_3): K.models.load('creatures/crocodile') = true size, no height needed · sculpted in code: tools/models/sculpt/crocodile.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · gape · snap · rest · pile_nest · swim · slide · y 0 = the ground; hide, swim: y 0 = the water, only eyes, nose and a few back plates look out; slide plays once: from the bank (y 0) 2.3 m forward and 1 m down · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.357,
+    "swim": 0.9
+   }
+  },
+  "creatures/crocodile-far": {
+   "file": "models/creatures/crocodile-far.015d0742.glb",
+   "bytes": 414836,
+   "raw": 793856,
+   "sha384": "sha384-LSs6EY0ANvYLL34BTwAwf4W3/5YXSQjtiYO6AEoXyDZ7xOPMXbYZsa++I8BljjTe",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "gape",
+    "snap",
+    "rest",
+    "pile_nest",
+    "swim",
+    "slide"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Siamese crocodile, far version (past 15 m), same bones and clips as creatures/crocodile · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.357,
+    "swim": 0.9
+   }
+  },
+  "creatures/damselfly": {
+   "file": "models/creatures/damselfly.6f86e88b.glb",
+   "bytes": 628464,
+   "raw": 1357964,
+   "sha384": "sha384-RZq44a4z4z5rjs+H4x+z9oo+qLHMJb/Z9hthXp+BrgzyBHhgPmfwplJcwQWq7DGM",
+   "tris": 7136,
+   "anim": [
+    "idle",
+    "hide",
+    "fold_wings",
+    "scoop_bug",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Blue damselfly (Creatursue V-3_9): K.models.load('creatures/damselfly') = true size, no height needed · sculpted in code: tools/models/sculpt/damselfly.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · fold_wings · scoop_bug · fly · y 0 = the tip of its reed, 8 mm thick, like the red skimmer · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "fly": 0.8
+   }
+  },
+  "creatures/damselfly-far": {
+   "file": "models/creatures/damselfly-far.a6128fb6.glb",
+   "bytes": 343668,
+   "raw": 740188,
+   "sha384": "sha384-oFyNuUc8/SO2Gpy/0BsiuYNtJD3B1och5xtmqEz0UKLUQbgUcsmcxSG1LkD979bw",
+   "tris": 3065,
+   "anim": [
+    "idle",
+    "hide",
+    "fold_wings",
+    "scoop_bug",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Blue damselfly, far version (past 15 m), same bones and clips as creatures/damselfly · made by tools/models/far.mjs",
+   "speed": {
+    "fly": 0.8
+   }
+  },
+  "creatures/darter": {
+   "file": "models/creatures/darter.79d1c622.glb",
+   "bytes": 854960,
+   "raw": 1635108,
+   "sha384": "sha384-4Esar1cjCh3VjE+odViFOClzb1WiYkvKmjkyOqI928GCj4HWctMteN/ectozHJLb",
+   "tris": 8438,
+   "anim": [
+    "idle",
+    "hide",
+    "neck_strike",
+    "wings_open",
+    "swim_low",
+    "dive",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Oriental darter (Creatursue V-5_9): K.models.load('creatures/darter') = true size, no height needed · sculpted in code: tools/models/sculpt/darter.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · neck_strike · wings_open · swim_low · dive · fly · y 0 = the branch, the tail hangs 7 cm below it; swim_low, dive: y 0 = the water; dive plays once: 55 cm forward, 90 cm down · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim_low": 0.35,
+    "fly": 10
+   }
+  },
+  "creatures/darter-far": {
+   "file": "models/creatures/darter-far.c37cecaa.glb",
+   "bytes": 297232,
+   "raw": 649012,
+   "sha384": "sha384-B0kLNKL1iSXm37juL2Zk87GHjwq6uder5j6BWCSw//LeFq0/LB9YXlcsH8+h85Eq",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "neck_strike",
+    "wings_open",
+    "swim_low",
+    "dive",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Oriental darter, far version (past 15 m), same bones and clips as creatures/darter · made by tools/models/far.mjs",
+   "speed": {
+    "swim_low": 0.35,
+    "fly": 10
    }
   },
   "creatures/draco": {
@@ -750,6 +1194,58 @@
    "speed": {
     "walk": 0.52,
     "run": 3.99
+   }
+  },
+  "creatures/featherback": {
+   "file": "models/creatures/featherback.dc8bb2a6.glb",
+   "bytes": 486076,
+   "raw": 951572,
+   "sha384": "sha384-yRkogsBmnMhR+pyELGSsq9jLgUpFaJ/zWywmPLyhpvHzfH7MB7mhBoTnHmqJDdNB",
+   "tris": 4960,
+   "anim": [
+    "idle",
+    "hide",
+    "glide",
+    "gulp",
+    "hunt"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Clown featherback (Creatursue V-2_2): K.models.load('creatures/featherback') = true size, no height needed · sculpted in code: tools/models/sculpt/featherback.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · glide · gulp · hunt · y 0 = the middle of its body; gulp: y 0 = the water; hunt snaps 37 cm forward and drifts back · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "glide": 0.35
+   }
+  },
+  "creatures/featherback-far": {
+   "file": "models/creatures/featherback-far.751b9f59.glb",
+   "bytes": 205660,
+   "raw": 368960,
+   "sha384": "sha384-m3nsPrVV9Znwc/5rFNpXylEl01l/NPbci1May4/O+dU4C+ux7DtUx1KbuTjuNEeo",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "glide",
+    "gulp",
+    "hunt"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Clown featherback, far version (past 15 m), same bones and clips as creatures/featherback · made by tools/models/far.mjs",
+   "speed": {
+    "glide": 0.35
    }
   },
   "creatures/fireback": {
@@ -864,6 +1360,116 @@
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/firefly",
    "speed": {
     "walk": 0.00476
+   }
+  },
+  "creatures/fishingspider": {
+   "file": "models/creatures/fishingspider.b112065e.glb",
+   "bytes": 510532,
+   "raw": 1001460,
+   "sha384": "sha384-wKv7eeRXsMFhw+yuvd0DvOVO4mIJ5iwS/VX8VxVKtffMgcqzrBGAXxPsQj3+gXU6",
+   "tris": 7676,
+   "anim": [
+    "idle",
+    "hide",
+    "run_on_water",
+    "dive"
+   ],
+   "parts": [
+    "body",
+    "rig_spider",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Fishing spider (Creatursue V-5_8): K.models.load('creatures/fishingspider') = true size, no height needed · sculpted in code: tools/models/sculpt/fishingspider.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · run_on_water · dive · y 0 = the water, leaf or bark under its feet; dive plays once: head down to 18 cm, best along a stem · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "run_on_water": 0.167
+   }
+  },
+  "creatures/fishingspider-far": {
+   "file": "models/creatures/fishingspider-far.f8b67478.glb",
+   "bytes": 289424,
+   "raw": 508416,
+   "sha384": "sha384-kz7DnozUm9nEmPPCrx6WxJ+I0klypS7dhYM0VNdkfGaEL+Q8QM6vSQ5HRtrSqVUu",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "run_on_water",
+    "dive"
+   ],
+   "parts": [
+    "body",
+    "rig_spider",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Fishing spider, far version (past 15 m), same bones and clips as creatures/fishingspider · made by tools/models/far.mjs",
+   "speed": {
+    "run_on_water": 0.167
+   }
+  },
+  "creatures/fishowl": {
+   "file": "models/creatures/fishowl.25802327.glb",
+   "bytes": 985096,
+   "raw": 1734372,
+   "sha384": "sha384-uVrKmZ62rhzMuABImIjjDAcOryXbFTXOa4llhjjXZC+/aPuqC9ADR4RnSuQOObFC",
+   "tris": 8482,
+   "anim": [
+    "idle",
+    "hide",
+    "hoot",
+    "grip",
+    "wade",
+    "skim",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Brown fish owl (Creatursue V-5_1): K.models.load('creatures/fishowl') = true size, no height needed · sculpted in code: tools/models/sculpt/fishowl.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · hoot · grip · wade · skim · fly · y 0 = the top of its branch; wade: y 0 = the shallow bottom; skim: y 0 = the water its feet rake · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "wade": 0.086,
+    "skim": 6,
+    "fly": 7
+   }
+  },
+  "creatures/fishowl-far": {
+   "file": "models/creatures/fishowl-far.dc3b4745.glb",
+   "bytes": 295388,
+   "raw": 591956,
+   "sha384": "sha384-CMzjtMY+HR3VJbIxf0rvBrw3UwQwnToiRM+TDW4coFNNylbojMfwQp8Q4qMY5otf",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "hoot",
+    "grip",
+    "wade",
+    "skim",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Brown fish owl, far version (past 15 m), same bones and clips as creatures/fishowl · made by tools/models/far.mjs",
+   "speed": {
+    "wade": 0.086,
+    "skim": 6,
+    "fly": 7
    }
   },
   "creatures/flyfrog": {
@@ -1628,6 +2234,66 @@
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/loris"
   },
+  "creatures/mudskipper": {
+   "file": "models/creatures/mudskipper.3aa7e99e.glb",
+   "bytes": 547732,
+   "raw": 1085816,
+   "sha384": "sha384-cgaPf4EZcuj0f8SM8XvXUYI0irspO3QsmNZTDUAxrfP/EXL/pMKLxsx6bHbWWCZc",
+   "tris": 6610,
+   "anim": [
+    "idle",
+    "hide",
+    "fin_flick",
+    "walk",
+    "skip",
+    "slide",
+    "swim",
+    "eye_peek"
+   ],
+   "parts": [
+    "body",
+    "rig_mudskipper",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Mudskipper (Creatursue V-1_2): K.models.load('creatures/mudskipper') = true size, no height needed · sculpted in code: tools/models/sculpt/mudskipper.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · fin_flick · walk · skip · slide · swim · eye_peek · swim, eye_peek: y 0 = the water; slide plays once and ends under the water · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.02,
+    "skip": 0.2
+   }
+  },
+  "creatures/mudskipper-far": {
+   "file": "models/creatures/mudskipper-far.9e892113.glb",
+   "bytes": 205600,
+   "raw": 418048,
+   "sha384": "sha384-DIRjP78GJ4U+yCN6pwXUMDyd7QJVGtF3weaYzgcxAQbbg5CVIbFIcB9RyYHYfg/f",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "fin_flick",
+    "walk",
+    "skip",
+    "slide",
+    "swim",
+    "eye_peek"
+   ],
+   "parts": [
+    "body",
+    "rig_mudskipper",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Mudskipper, far version (past 15 m), same bones and clips as creatures/mudskipper · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.02,
+    "skip": 0.2
+   }
+  },
   "creatures/muntjac": {
    "file": "models/creatures/muntjac.96c2f668.glb",
    "bytes": 905556,
@@ -1686,6 +2352,120 @@
     "walk": 0.56,
     "trot": 1.53,
     "run": 5.12
+   }
+  },
+  "creatures/nightheron": {
+   "file": "models/creatures/nightheron.5befabaa.glb",
+   "bytes": 944260,
+   "raw": 1744500,
+   "sha384": "sha384-LHASFjs5bVCetNjNf3VAY3tylrzw8fk0FcO2pCs+D3LtowZTMZI7c++p+ttpDG4k",
+   "tris": 8482,
+   "anim": [
+    "idle",
+    "hide",
+    "stare",
+    "bill_vibrate",
+    "stab",
+    "walk",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Black-crowned night heron (Creatursue V-5_2): K.models.load('creatures/nightheron') = true size, no height needed · sculpted in code: tools/models/sculpt/nightheron.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · stare · bill_vibrate · stab · walk · fly · y 0 = the ground, branch or shallow bottom it stands on; bill_vibrate, stab: the bill tip comes down 34 to 40 cm in front, best in 5 cm of water · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.161,
+    "fly": 8
+   }
+  },
+  "creatures/nightheron-far": {
+   "file": "models/creatures/nightheron-far.4c4f4dcb.glb",
+   "bytes": 294820,
+   "raw": 670048,
+   "sha384": "sha384-j+Mxfo5SJsgLJuJ2ndhLYV31JO/ksZig61roCLIdESUu8AToTbh24MHmSwJqOYLS",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "stare",
+    "bill_vibrate",
+    "stab",
+    "walk",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Black-crowned night heron, far version (past 15 m), same bones and clips as creatures/nightheron · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.161,
+    "fly": 8
+   }
+  },
+  "creatures/openbill": {
+   "file": "models/creatures/openbill.d70e915f.glb",
+   "bytes": 865096,
+   "raw": 1706572,
+   "sha384": "sha384-Nydl+qRiDPuc6P/UrpnzQ9n2God7bsW7Kfv19z1vc4RO18XwSKjuYNhzj2sNA5j7",
+   "tris": 8480,
+   "anim": [
+    "idle",
+    "hide",
+    "wade",
+    "crush_shell",
+    "bill_clatter",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian openbill (Creatursue V-3_1): K.models.load('creatures/openbill') = true size, no height needed · sculpted in code: tools/models/sculpt/openbill.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · wade · crush_shell · bill_clatter · fly · y 0 = the ground or the shallow bottom, best in 10 to 30 cm of water; crush_shell: the bill comes down 40 cm in front and brings its own snail · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "wade": 0.161,
+    "fly": 9
+   }
+  },
+  "creatures/openbill-far": {
+   "file": "models/creatures/openbill-far.31b4f60c.glb",
+   "bytes": 291840,
+   "raw": 740500,
+   "sha384": "sha384-wfHsqgFGrUvhnLZMCuNDxGuAxQPjmdn9NKz41QHg6Crin+hMCY3D7cqlZaMuALTN",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "wade",
+    "crush_shell",
+    "bill_clatter",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian openbill, far version (past 15 m), same bones and clips as creatures/openbill · made by tools/models/far.mjs",
+   "speed": {
+    "wade": 0.161,
+    "fly": 9
    }
   },
   "creatures/orchidmantis": {
@@ -2068,6 +2848,58 @@
    "source": "Aowu's own Tripo generation (Avateer Standalone cr_pudding.glb) — simplified (meshopt 0.45) + rigged with the 17 ThreeChibi trunklet joint names by the 🧳 Avateer chat (av-farm1d simp.mjs + rig.mjs)",
    "note": "av-farm2 — Pudding in Avateer 3D: K.models.load('creatures/pudding'), driven by the hidden trunklet (AvateerView3D PUD), hero Soft Cel look"
   },
+  "creatures/pufferfish": {
+   "file": "models/creatures/pufferfish.474cd47c.glb",
+   "bytes": 569536,
+   "raw": 1108704,
+   "sha384": "sha384-eO8l6VWDH+Rkr8TuSLEmGdM1bXwR+M5jdemymetvIm4dLCrAzgiMT9BL8yKNllt3",
+   "tris": 6576,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "puff",
+    "puffed"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Green pufferfish (Creatursue V-5_7): K.models.load('creatures/pufferfish') = true size, no height needed · sculpted in code: tools/models/sculpt/pufferfish.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · puff · puffed · y 0 = the middle of its body; puff blows up and lets go again, puffed = the loop while it stays round · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.08
+   }
+  },
+  "creatures/pufferfish-far": {
+   "file": "models/creatures/pufferfish-far.5d3bcc30.glb",
+   "bytes": 243588,
+   "raw": 431288,
+   "sha384": "sha384-6+MimbNXq/DLt4n0EL+6yDIbcUfj3QVRlnEu30MNCsbmCdsyUBoa1LdICreSSQkQ",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "puff",
+    "puffed"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Green pufferfish, far version (past 15 m), same bones and clips as creatures/pufferfish · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.08
+   }
+  },
   "creatures/pul_calf": {
    "file": "models/creatures/pul_calf.199e7cb0.glb",
    "bytes": 1048340,
@@ -2234,6 +3066,116 @@
    "source": "",
    "note": "Rhinoceros hornbill, far version (past 15 m), same bones and clips as creatures/rhinohornbill · made by tools/models/far.mjs"
   },
+  "creatures/ricecrab": {
+   "file": "models/creatures/ricecrab.73c770ad.glb",
+   "bytes": 567252,
+   "raw": 1120864,
+   "sha384": "sha384-RvApqieEQIuUX89tid6QVy5sOdSM5sVcw8c8Tmf2EbbCSe5ngWwyifX4SEIbjU9r",
+   "tris": 8376,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "claw_wave",
+    "pinch",
+    "burrow"
+   ],
+   "parts": [
+    "body",
+    "rig_crab",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rice field crab (Creatursue V-1_8): K.models.load('creatures/ricecrab') = true size, no height needed · sculpted in code: tools/models/sculpt/ricecrab.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · claw_wave · pinch · burrow · walk goes sideways to its own right (+x); burrow plays once and ends under the mud · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.05
+   }
+  },
+  "creatures/ricecrab-far": {
+   "file": "models/creatures/ricecrab-far.9deffc54.glb",
+   "bytes": 309808,
+   "raw": 551336,
+   "sha384": "sha384-4fvi7ErB/1JOeFVL0eoXNOpyckqi611su47ucEFOCL3TbKX1toK75KVDf5AQI/5O",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "claw_wave",
+    "pinch",
+    "burrow"
+   ],
+   "parts": [
+    "body",
+    "rig_crab",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rice field crab, far version (past 15 m), same bones and clips as creatures/ricecrab · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.05
+   }
+  },
+  "creatures/ricefrog": {
+   "file": "models/creatures/ricefrog.615f603f.glb",
+   "bytes": 683816,
+   "raw": 1256304,
+   "sha384": "sha384-E4oCxwKKIHEH6AqZahplUnT4FnaD8V4HQp0NKuoniLez3U6sQYpGGboHDBA+lWB1",
+   "tris": 8176,
+   "anim": [
+    "idle",
+    "hide",
+    "call",
+    "tongue_snap",
+    "hop",
+    "swim"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rice field frog (Creatursue V-1_1): K.models.load('creatures/ricefrog') = true size, no height needed · sculpted in code: tools/models/sculpt/ricefrog.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · call · tongue_snap · hop · swim · swim: y 0 = the water, eyes and back stay over it; hop moves 30 cm a loop · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "hop": 0.316,
+    "swim": 0.45
+   }
+  },
+  "creatures/ricefrog-far": {
+   "file": "models/creatures/ricefrog-far.f65e7ee0.glb",
+   "bytes": 253168,
+   "raw": 444628,
+   "sha384": "sha384-xNm9IaRbqEPkNgOntiXrSdAp/F9CFA5DSmbmelJgHU2BRL3pVA3/xXRNMAw0b9t0",
+   "tris": 3072,
+   "anim": [
+    "idle",
+    "hide",
+    "call",
+    "tongue_snap",
+    "hop",
+    "swim"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Rice field frog, far version (past 15 m), same bones and clips as creatures/ricefrog · made by tools/models/far.mjs",
+   "speed": {
+    "hop": 0.316,
+    "swim": 0.45
+   }
+  },
   "creatures/ridger": {
    "file": "models/creatures/ridger.bc6ed5db.glb",
    "bytes": 263828,
@@ -2250,6 +3192,66 @@
    "credit": "Aowu (Tripo AI model, Ridger the raptor)",
    "source": "Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json",
    "note": "3d-lv1 — 🦕 Lost Valley style sample for Pinball 3D: K.models.load('creatures/ridger', {height: 2.2}) = the 2 Raptor Run raptors"
+  },
+  "creatures/riverprawn": {
+   "file": "models/creatures/riverprawn.7742b3ba.glb",
+   "bytes": 733068,
+   "raw": 1642144,
+   "sha384": "sha384-fY6FDkh28HTWkuVUjeBn+jtttOMHNreja81GAb6oaFeWsuvN8MaZQGT3gqb7sAgU",
+   "tris": 8256,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "walk_wall",
+    "claw_wave",
+    "pick_food",
+    "swim"
+   ],
+   "parts": [
+    "body",
+    "rig_crab",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Giant river prawn (Creatursue V-3_6): K.models.load('creatures/riverprawn') = true size, no height needed · sculpted in code: tools/models/sculpt/riverprawn.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · walk_wall · claw_wave · pick_food · swim · y 0 = the ground; walk_wall: y 0 = the wall, +z = up; swim: y 0 = the middle of its body · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.036,
+    "walk_wall": 0.024,
+    "swim": 0.15
+   }
+  },
+  "creatures/riverprawn-far": {
+   "file": "models/creatures/riverprawn-far.a914d0b3.glb",
+   "bytes": 484460,
+   "raw": 1064764,
+   "sha384": "sha384-ZN0uExzlLHS+QQHXJWTOUF6rT/fB6aaOYb/0nWJf9dJp0pGwxi8tA1zG/kxR8Y1Y",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "walk_wall",
+    "claw_wave",
+    "pick_food",
+    "swim"
+   ],
+   "parts": [
+    "body",
+    "rig_crab",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Giant river prawn, far version (past 15 m), same bones and clips as creatures/riverprawn · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.036,
+    "walk_wall": 0.024,
+    "swim": 0.15
+   }
   },
   "creatures/sambar": {
    "file": "models/creatures/sambar.2534c79e.glb",
@@ -2359,6 +3361,52 @@
    "source": "",
    "note": "Collared scops owl, far version (past 15 m), same bones and clips as creatures/scopsowl · made by tools/models/far.mjs"
   },
+  "creatures/skimmer": {
+   "file": "models/creatures/skimmer.3ed2d917.glb",
+   "bytes": 522876,
+   "raw": 1144712,
+   "sha384": "sha384-Rrbzvhqbak+ahO2LEVMC+99zeVyib3dX7tzWCzyG9fXWOzT6knJpdvlYhlVfbSZh",
+   "tris": 7206,
+   "anim": [
+    "idle",
+    "hide",
+    "head_turn",
+    "hover",
+    "dart"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Scarlet skimmer dragonfly (Creatursue V-1_3): K.models.load('creatures/skimmer') = true size, no height needed · sculpted in code: tools/models/sculpt/skimmer.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · head_turn · hover · dart · sits: y 0 = the tip of a reed, stem at most 4 mm thick under z +4.5 mm; dart: the game moves it (~4 m/s)"
+  },
+  "creatures/skimmer-far": {
+   "file": "models/creatures/skimmer-far.f11d53f1.glb",
+   "bytes": 275180,
+   "raw": 580392,
+   "sha384": "sha384-KbCJXc3me6Ca+W4PU5K6X5zFP4czVw4iNNswe+9VfhJyoCv9jicpPvXCGW9LnzM/",
+   "tris": 2976,
+   "anim": [
+    "idle",
+    "hide",
+    "head_turn",
+    "hover",
+    "dart"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Scarlet skimmer dragonfly, far version (past 15 m), same bones and clips as creatures/skimmer · made by tools/models/far.mjs"
+  },
   "creatures/skysail": {
    "file": "models/creatures/skysail.5356e4b1.glb",
    "bytes": 189356,
@@ -2380,6 +3428,126 @@
    "credit": "STEAM Playground (code-built, 🧊 3DKit 3d-sky1 → 3d-ds2)",
    "source": "tools/models/lv-skysail.mjs (no texture: painted vertex colours)",
    "note": "3d-sky1, remade in 3d-ds2 — Skysail the Lost Valley pterosaur for 🎯 Pinball 3D (c3-pb4 Skysail Glide): K.models.load('creatures/skysail', {height}) · bird plan bones + 'seat' (rider hip, faces +z) + lidL/lidR · clips glide · flap · turnLeft · turnRight"
+  },
+  "creatures/snailturtle": {
+   "file": "models/creatures/snailturtle.6bf70eb4.glb",
+   "bytes": 711040,
+   "raw": 1416440,
+   "sha384": "sha384-VtXObSnVCkfw/gSwDxGunABgyTs8gdi8t81XmzMJgBIcDct5r4ZXJelxpVl7bn0w",
+   "tris": 8336,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "head_out",
+    "swim",
+    "crunch"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body",
+    "snail"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan snail-eating turtle (Creatursue V-5_4): K.models.load('creatures/snailturtle') = true size, no height needed · sculpted in code: tools/models/sculpt/snailturtle.py · 3d-rv4 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · head_out · swim · crunch · y 0 = the ground or the pond bottom; swim: y 0 = the middle of its body; crunch brings its own pond snail · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.046,
+    "swim": 0.1
+   }
+  },
+  "creatures/snailturtle-far": {
+   "file": "models/creatures/snailturtle-far.40987df6.glb",
+   "bytes": 251884,
+   "raw": 521460,
+   "sha384": "sha384-FQ6ldAfntAyK9DH/qqr7CEz5rkXt5msioBaAM5bnXyuOXXeXH8G9Duv694hE/QNK",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "head_out",
+    "swim",
+    "crunch"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body",
+    "snail"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Malayan snail-eating turtle, far version (past 15 m), same bones and clips as creatures/snailturtle · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.046,
+    "swim": 0.1
+   }
+  },
+  "creatures/snakehead": {
+   "file": "models/creatures/snakehead.b1e00255.glb",
+   "bytes": 516412,
+   "raw": 1112196,
+   "sha384": "sha384-DOtnjjTSG2gC9UGoyCK4I4NNada4RpgEbdqpsRM5oAJF2osezkXrFWKI3ArOfY8Y",
+   "tris": 7352,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "ambush",
+    "wriggle_land",
+    "guard_young"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body",
+    "fry1",
+    "fry2",
+    "fry3"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Striped snakehead (Creatursue V-3_5): K.models.load('creatures/snakehead') = true size, no height needed · sculpted in code: tools/models/sculpt/snakehead.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · ambush · wriggle_land · guard_young · y 0 = the middle of its body; wriggle_land: y 0 = the ground; ambush shoots 44 cm forward and drifts back; guard_young brings its own cloud of babies · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.5,
+    "wriggle_land": 0.06
+   }
+  },
+  "creatures/snakehead-far": {
+   "file": "models/creatures/snakehead-far.b4b4e7a1.glb",
+   "bytes": 218124,
+   "raw": 437848,
+   "sha384": "sha384-68oJDupsM0t8Gbbbq0/sENhmFZhxe6Sv5msEvQeT4zrtbs88D8/uEuWgyjlHMo+6",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "ambush",
+    "wriggle_land",
+    "guard_young"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body",
+    "fry1",
+    "fry2",
+    "fry3"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Striped snakehead, far version (past 15 m), same bones and clips as creatures/snakehead · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.5,
+    "wriggle_land": 0.06
+   }
   },
   "creatures/splashell": {
    "file": "models/creatures/splashell.c8a0a62f.glb",
@@ -2518,6 +3686,62 @@
     "climb": 0.247
    }
   },
+  "creatures/swampeel": {
+   "file": "models/creatures/swampeel.98b19510.glb",
+   "bytes": 377188,
+   "raw": 822004,
+   "sha384": "sha384-UC7CeO2f4Kwsr4KnIXUVIlAv3OrOeS/hpCq32fXS2pErP9q+/6/Nsu9HaTOxDi5L",
+   "tris": 5878,
+   "anim": [
+    "idle",
+    "hide",
+    "peek",
+    "swim",
+    "wriggle",
+    "burrow"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Swamp eel (Creatursue V-5_3): K.models.load('creatures/swampeel') = true size, no height needed · sculpted in code: tools/models/sculpt/swampeel.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · peek · swim · wriggle · burrow · hide, peek: 0,0,0 = the mouth of its hole, 1 cm over the floor of the hole, or turned nose up on the mud, +z = out, it reaches 17 cm back into the hole; swim: y 0 = the middle of its body; idle, wriggle: the ground; burrow plays once, 0,0,0 = where the nose goes into the mud · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.15,
+    "wriggle": 0.093
+   }
+  },
+  "creatures/swampeel-far": {
+   "file": "models/creatures/swampeel-far.8224cedb.glb",
+   "bytes": 192804,
+   "raw": 390684,
+   "sha384": "sha384-6cyWFH49lOPVQA6XwUkGhHKhXMmm+lT5PUBAfgP5jrCi1iuZX1+nChwnRfBP8OTf",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "peek",
+    "swim",
+    "wriggle",
+    "burrow"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Swamp eel, far version (past 15 m), same bones and clips as creatures/swampeel · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.15,
+    "wriggle": 0.093
+   }
+  },
   "creatures/tapir": {
    "file": "models/creatures/tapir.145067a1.glb",
    "bytes": 812664,
@@ -2650,6 +3874,62 @@
     "dusk_walk": 0.482
    }
   },
+  "creatures/toad": {
+   "file": "models/creatures/toad.ea9ede16.glb",
+   "bytes": 774652,
+   "raw": 1407624,
+   "sha384": "sha384-MyO3l6YqkJpKOgZf37cfLunD0LybWbRgvjnUVmeyPgjDf8RsXVL0GCBNcYRWBhE1",
+   "tris": 7656,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "hop",
+    "puff_poison",
+    "croak"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian common toad (Creatursue V-3_8): K.models.load('creatures/toad') = true size, no height needed · sculpted in code: tools/models/sculpt/toad.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · hop · puff_poison · croak · y 0 = the ground · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.027,
+    "hop": 0.0875
+   }
+  },
+  "creatures/toad-far": {
+   "file": "models/creatures/toad-far.7ea4586d.glb",
+   "bytes": 266148,
+   "raw": 469944,
+   "sha384": "sha384-14DSUeVwncd6hHeIjh1IYl1T5kXm2117adY5yINssyrqFSPVwjLWwiASS6OCJHzq",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "hop",
+    "puff_poison",
+    "croak"
+   ],
+   "parts": [
+    "body",
+    "rig_frog",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian common toad, far version (past 15 m), same bones and clips as creatures/toad · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.027,
+    "hop": 0.0875
+   }
+  },
   "creatures/tokay": {
    "file": "models/creatures/tokay.4e2844fa.glb",
    "bytes": 962448,
@@ -2779,6 +4059,286 @@
     "run": 0.74
    }
   },
+  "creatures/walkingcatfish": {
+   "file": "models/creatures/walkingcatfish.6ab9c035.glb",
+   "bytes": 463984,
+   "raw": 897512,
+   "sha384": "sha384-07V3FjD1rm7JUveWJomb9I//1pe1Dml4LIix7MS8gYeR/6fYjGbb2AaXZPWYMQ7s",
+   "tris": 6356,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "wriggle",
+    "gulp"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Walking catfish (Creatursue V-5_6): K.models.load('creatures/walkingcatfish') = true size, no height needed · sculpted in code: tools/models/sculpt/walkingcatfish.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · swim · wriggle · gulp · y 0 = the ground under its belly; gulp: y 0 = the water; wriggle = walks on land on its stiff side fins · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "wriggle": 0.045,
+    "swim": 0.25
+   }
+  },
+  "creatures/walkingcatfish-far": {
+   "file": "models/creatures/walkingcatfish-far.be04df00.glb",
+   "bytes": 207244,
+   "raw": 349816,
+   "sha384": "sha384-WAf5gVX4SPxjRCnwL0ibjuPGKDZ/j4gQ60GV+1R8lEgZ5D9Ck+9Y7q4r6Cvkxy8f",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "wriggle",
+    "gulp"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Walking catfish, far version (past 15 m), same bones and clips as creatures/walkingcatfish · made by tools/models/far.mjs",
+   "speed": {
+    "wriggle": 0.045,
+    "swim": 0.25
+   }
+  },
+  "creatures/waterbug": {
+   "file": "models/creatures/waterbug.beffa33b.glb",
+   "bytes": 369896,
+   "raw": 750476,
+   "sha384": "sha384-HN25Nizn+AThxZlMhWpnnpuVMmDIIQqnTXwSwUGitdhje+suEMgvTwgD0Q9ygSTb",
+   "tris": 4870,
+   "anim": [
+    "idle",
+    "hide",
+    "cling",
+    "climb",
+    "swim",
+    "grab"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Giant water bug (Creatursue V-1_9): K.models.load('creatures/waterbug') = true size, no height needed · sculpted in code: tools/models/sculpt/waterbug.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · cling · climb · swim · grab · y 0 = the leaf, root or mud under its feet; cling, climb: y 0 = the front of a stem about 2 cm thick, +z = up; swim: y 0 = its belly · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.1,
+    "climb": 0.021
+   }
+  },
+  "creatures/waterbug-far": {
+   "file": "models/creatures/waterbug-far.15b4ddf4.glb",
+   "bytes": 217556,
+   "raw": 401564,
+   "sha384": "sha384-rj9XudCBVczp5Xr7flDWDCCJKbLAySt0UPuWXgO6caNAAfw4Jszr3APio7zvrPEt",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "cling",
+    "climb",
+    "swim",
+    "grab"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Giant water bug, far version (past 15 m), same bones and clips as creatures/waterbug · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.1,
+    "climb": 0.021
+   }
+  },
+  "creatures/watermonitor": {
+   "file": "models/creatures/watermonitor.dc8d776d.glb",
+   "bytes": 1021048,
+   "raw": 1799508,
+   "sha384": "sha384-+2B2HPcDKdLSosRP4QLeu1x2ryATpTdFfEM3k1ieFCmGprn9Plniu5iqANuuqGm9",
+   "tris": 8358,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "climb",
+    "tongue_flick",
+    "swim",
+    "dive"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian water monitor (Creatursue V-1_7): K.models.load('creatures/watermonitor') = true size, no height needed · sculpted in code: tools/models/sculpt/watermonitor.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · run · climb · tongue_flick · swim · dive · climb: y 0 = the bark, +z up the trunk; swim, dive: y 0 = the water (dive plays once) · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.29,
+    "run": 1.29,
+    "climb": 0.24,
+    "swim": 0.8
+   }
+  },
+  "creatures/watermonitor-far": {
+   "file": "models/creatures/watermonitor-far.09a4e5d5.glb",
+   "bytes": 365456,
+   "raw": 591000,
+   "sha384": "sha384-Trh5G7FmtH5F9DmWNAhNm42NtOrmoxBJWBC/gVQcZWum3wV2vF2g/+UxJEAAPkz4",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "run",
+    "climb",
+    "tongue_flick",
+    "swim",
+    "dive"
+   ],
+   "parts": [
+    "body",
+    "rig_lizard",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Asian water monitor, far version (past 15 m), same bones and clips as creatures/watermonitor · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.29,
+    "run": 1.29,
+    "climb": 0.24,
+    "swim": 0.8
+   }
+  },
+  "creatures/watersnake": {
+   "file": "models/creatures/watersnake.e7e07cd8.glb",
+   "bytes": 725728,
+   "raw": 1416476,
+   "sha384": "sha384-W1c7r8o+9gjEMuKp0cnYATnvmn6gmqre6ngzUAq2Y2PO9kcg2iJMuVFYVCrtOCao",
+   "tris": 6234,
+   "anim": [
+    "idle",
+    "hide",
+    "tongue_flick",
+    "swim",
+    "slither",
+    "peek"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Puff-faced water snake (Creatursue V-5_5): K.models.load('creatures/watersnake') = true size, no height needed · sculpted in code: tools/models/sculpt/watersnake.py · 3d-rv3 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · tongue_flick · swim · slither · peek · swim, peek: y 0 = the water; hide = coiled up, 20 cm wide · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "swim": 0.16,
+    "slither": 0.112
+   }
+  },
+  "creatures/watersnake-far": {
+   "file": "models/creatures/watersnake-far.98b7537b.glb",
+   "bytes": 267636,
+   "raw": 481272,
+   "sha384": "sha384-6krq7ujAM7YzN+bctEjS/7BWVz3X87QHEsVuIpjHnsHrZqVN42INJoDkD4B6sm9j",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "tongue_flick",
+    "swim",
+    "slither",
+    "peek"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Puff-faced water snake, far version (past 15 m), same bones and clips as creatures/watersnake · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.16,
+    "slither": 0.112
+   }
+  },
+  "creatures/waterstrider": {
+   "file": "models/creatures/waterstrider.7f9084f4.glb",
+   "bytes": 199968,
+   "raw": 411828,
+   "sha384": "sha384-HY/Yh5IgAvSXTmex2qLpgdrwrkv5rCCjLWT+SNsuJUS5tk1YA2dC/HLFHpQHt90w",
+   "tris": 3740,
+   "anim": [
+    "idle",
+    "hide",
+    "skate",
+    "shake"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Water strider (Creatursue V-1_4): K.models.load('creatures/waterstrider') = true size, no height needed · sculpted in code: tools/models/sculpt/waterstrider.py · 3d-rv2 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · skate · shake · y 0 = the water, the feet stand on it · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "skate": 0.35
+   }
+  },
+  "creatures/waterstrider-far": {
+   "file": "models/creatures/waterstrider-far.7c35beb6.glb",
+   "bytes": 176224,
+   "raw": 344668,
+   "sha384": "sha384-yQZvZ6aX8t9C/QwdQBowuTS9XRpqKFCAD36bNkEks3tNNr41t+u1a+0YbO8nwAwm",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "hide",
+    "skate",
+    "shake"
+   ],
+   "parts": [
+    "body",
+    "rig_bug",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Water strider, far version (past 15 m), same bones and clips as creatures/waterstrider · made by tools/models/far.mjs",
+   "speed": {
+    "skate": 0.35
+   }
+  },
   "creatures/weaverants": {
    "file": "models/creatures/weaverants.a9663181.glb",
    "bytes": 811600,
@@ -2822,6 +4382,66 @@
    "credit": "© STEAM Playground",
    "source": "",
    "note": "Weaver ants and nest, far version (past 15 m), same bones and clips as creatures/weaverants · made by tools/models/far.mjs"
+  },
+  "creatures/whistlingduck": {
+   "file": "models/creatures/whistlingduck.63644fe1.glb",
+   "bytes": 917260,
+   "raw": 1745036,
+   "sha384": "sha384-mcY2r6qwRqWpD70vJldq3HLZrlmU7+wEiXJeoVMXYG9YZ31D4qXU1ytLPhqs0O0H",
+   "tris": 8382,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "swim",
+    "whistle",
+    "perch",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Lesser whistling duck (Creatursue V-3_2): K.models.load('creatures/whistlingduck') = true size, no height needed · sculpted in code: tools/models/sculpt/whistlingduck.py · 3d-rv5 (Aowu 2026-12-24 08:05 \"Yes, build the whole map\") · clips idle · hide · walk · swim · whistle · perch · fly · y 0 = the ground or the top of a branch; swim: y 0 = the water · speed = metres a second at which the feet hold the ground",
+   "speed": {
+    "walk": 0.208,
+    "swim": 0.4,
+    "fly": 12
+   }
+  },
+  "creatures/whistlingduck-far": {
+   "file": "models/creatures/whistlingduck-far.13df8638.glb",
+   "bytes": 280188,
+   "raw": 588936,
+   "sha384": "sha384-DvIviAMAN+cV+Medb6eHu8jecECgcXKNYHbLU5cVcbDKG7iQX65LJo5KuliSHn+y",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "walk",
+    "swim",
+    "whistle",
+    "perch",
+    "fly"
+   ],
+   "parts": [
+    "body",
+    "rig_bird",
+    "hips"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Lesser whistling duck, far version (past 15 m), same bones and clips as creatures/whistlingduck · made by tools/models/far.mjs",
+   "speed": {
+    "walk": 0.208,
+    "swim": 0.4,
+    "fly": 12
+   }
   },
   "food/apple": {
    "file": "models/food/apple.2ac4113c.glb",
@@ -3406,7 +5026,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-23T21:14:44.505Z",
+ "built": "2026-12-24T04:49:01.577Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
