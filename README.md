@@ -60,6 +60,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/fireback-far` | 284 KB | 2999 | own | © STEAM Playground |
 | `creatures/firefly` | 416 KB | 5596 | own | © STEAM Playground |
 | `creatures/firefly-far` | 194 KB | 2499 | own | © STEAM Playground |
+| `creatures/fishingcat` | 1151 KB | 8066 | own | © STEAM Playground |
+| `creatures/fishingcat-far` | 505 KB | 2999 | own | © STEAM Playground |
 | `creatures/fishingspider` | 499 KB | 7676 | own | © STEAM Playground |
 | `creatures/fishingspider-far` | 283 KB | 3000 | own | © STEAM Playground |
 | `creatures/fishowl` | 962 KB | 8482 | own | © STEAM Playground |
@@ -78,6 +80,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/goldencat` | 1070 KB | 7862 | own | © STEAM Playground |
 | `creatures/goldencat-far` | 446 KB | 3000 | own | © STEAM Playground |
 | `creatures/goldtail` | 381 KB | 6361 | Tripo | Aowu (Tripo AI model, Goldtail) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/hairynoseotter` | 950 KB | 8394 | own | © STEAM Playground |
+| `creatures/hairynoseotter-far` | 426 KB | 2999 | own | © STEAM Playground |
 | `creatures/hawkmoth` | 641 KB | 6150 | own | © STEAM Playground |
 | `creatures/hawkmoth-far` | 266 KB | 3000 | own | © STEAM Playground |
 | `creatures/highclaw` | 280 KB | 13918 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2) · tools/models/lv-highclaw.mjs (no texture: painted vertex colours) |
@@ -103,8 +107,10 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/openbill-far` | 285 KB | 3000 | own | © STEAM Playground |
 | `creatures/orchidmantis` | 596 KB | 6884 | own | © STEAM Playground |
 | `creatures/orchidmantis-far` | 281 KB | 3000 | own | © STEAM Playground |
-| `creatures/otter` | 992 KB | 8200 | own | © STEAM Playground |
+| `creatures/otter` | 991 KB | 8200 | own | © STEAM Playground |
 | `creatures/otter-far` | 442 KB | 3000 | own | © STEAM Playground |
+| `creatures/paintedterrapin` | 714 KB | 8182 | own | © STEAM Playground |
+| `creatures/paintedterrapin-far` | 283 KB | 2999 | own | © STEAM Playground |
 | `creatures/pangolin` | 813 KB | 8150 | own | © STEAM Playground |
 | `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/peacockpheasant` | 1044 KB | 7832 | own | © STEAM Playground |
@@ -134,15 +140,21 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/riverprawn-far` | 473 KB | 3000 | own | © STEAM Playground |
 | `creatures/sambar` | 905 KB | 8355 | own | © STEAM Playground |
 | `creatures/sambar-far` | 368 KB | 3000 | own | © STEAM Playground |
+| `creatures/saruscrane` | 936 KB | 8494 | own | © STEAM Playground |
+| `creatures/saruscrane-far` | 367 KB | 3000 | own | © STEAM Playground |
 | `creatures/scopsowl` | 917 KB | 8486 | own | © STEAM Playground |
 | `creatures/scopsowl-far` | 254 KB | 3000 | own | © STEAM Playground |
 | `creatures/skimmer` | 511 KB | 7206 | own | © STEAM Playground |
 | `creatures/skimmer-far` | 269 KB | 2976 | own | © STEAM Playground |
 | `creatures/skysail` | 185 KB | 10338 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-sky1 → 3d-ds2) · tools/models/lv-skysail.mjs (no texture: painted vertex colours) |
+| `creatures/smallclawotter` | 1000 KB | 8194 | own | © STEAM Playground |
+| `creatures/smallclawotter-far` | 440 KB | 3000 | own | © STEAM Playground |
 | `creatures/snailturtle` | 694 KB | 8336 | own | © STEAM Playground |
 | `creatures/snailturtle-far` | 246 KB | 3000 | own | © STEAM Playground |
 | `creatures/snakehead` | 504 KB | 7352 | own | © STEAM Playground |
 | `creatures/snakehead-far` | 213 KB | 2999 | own | © STEAM Playground |
+| `creatures/softshell` | 588 KB | 7268 | own | © STEAM Playground |
+| `creatures/softshell-far` | 288 KB | 2999 | own | © STEAM Playground |
 | `creatures/splashell` | 352 KB | 6158 | Tripo | Aowu (Tripo AI model, Splashell) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/stick` | 496 KB | 6612 | own | © STEAM Playground |
 | `creatures/stick-far` | 273 KB | 2999 | own | © STEAM Playground |
@@ -154,6 +166,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/tapir-far` | 350 KB | 3000 | own | © STEAM Playground |
 | `creatures/tiger` | 1158 KB | 7982 | own | © STEAM Playground |
 | `creatures/tiger-far` | 479 KB | 3000 | own | © STEAM Playground |
+| `creatures/tigerfish` | 545 KB | 6368 | own | © STEAM Playground |
+| `creatures/tigerfish-far` | 220 KB | 3000 | own | © STEAM Playground |
 | `creatures/toad` | 756 KB | 7656 | own | © STEAM Playground |
 | `creatures/toad-far` | 260 KB | 2999 | own | © STEAM Playground |
 | `creatures/tokay` | 940 KB | 8316 | own | © STEAM Playground |
@@ -175,6 +189,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/weaverants-far` | 344 KB | 3000 | own | © STEAM Playground |
 | `creatures/whistlingduck` | 896 KB | 8382 | own | © STEAM Playground |
 | `creatures/whistlingduck-far` | 274 KB | 3000 | own | © STEAM Playground |
+| `creatures/whitewingduck` | 965 KB | 8278 | own | © STEAM Playground |
+| `creatures/whitewingduck-far` | 336 KB | 3055 | own | © STEAM Playground |
 | `food/apple` | 11 KB | 192 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/banana` | 7 KB | 104 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
 | `food/cherry` | 15 KB | 280 | CC0 | Quaternius (Food Pack Vol.1, 2016) · quaternius.com · CC0 copy github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius |
