@@ -87,6 +87,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/highclaw` | 280 KB | 13918 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2 → 3d-ds2) · tools/models/lv-highclaw.mjs (no texture: painted vertex colours) |
 | `creatures/hornbill` | 783 KB | 8224 | own | © STEAM Playground |
 | `creatures/hornbill-far` | 240 KB | 3000 | own | © STEAM Playground |
+| `creatures/irrawaddydolphin` | 356 KB | 8574 | own | © STEAM Playground |
+| `creatures/irrawaddydolphin-far` | 207 KB | 3000 | own | © STEAM Playground |
 | `creatures/junglefowl` | 916 KB | 8484 | own | © STEAM Playground |
 | `creatures/junglefowl-far` | 268 KB | 3000 | own | © STEAM Playground |
 | `creatures/kingfisher` | 853 KB | 8490 | own | © STEAM Playground |
@@ -97,6 +99,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/leopardcat-far` | 437 KB | 2999 | own | © STEAM Playground |
 | `creatures/loris` | 1042 KB | 8236 | own | © STEAM Playground |
 | `creatures/loris-far` | 367 KB | 3000 | own | © STEAM Playground |
+| `creatures/mekongcatfish` | 384 KB | 7542 | own | © STEAM Playground |
+| `creatures/mekongcatfish-far` | 179 KB | 3000 | own | © STEAM Playground |
 | `creatures/mudskipper` | 535 KB | 6610 | own | © STEAM Playground |
 | `creatures/mudskipper-far` | 201 KB | 3000 | own | © STEAM Playground |
 | `creatures/muntjac` | 884 KB | 7820 | own | © STEAM Playground |
@@ -115,6 +119,14 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/pangolin-far` | 309 KB | 3000 | own | © STEAM Playground |
 | `creatures/peacockpheasant` | 1044 KB | 7832 | own | © STEAM Playground |
 | `creatures/peacockpheasant-far` | 335 KB | 3000 | own | © STEAM Playground |
+| `creatures/phayanaga1` | 871 KB | 13998 | own | © STEAM Playground |
+| `creatures/phayanaga1-far` | 335 KB | 3999 | own | © STEAM Playground |
+| `creatures/phayanaga2` | 881 KB | 14000 | own | © STEAM Playground |
+| `creatures/phayanaga2-far` | 354 KB | 4000 | own | © STEAM Playground |
+| `creatures/phayanaga3` | 923 KB | 14000 | own | © STEAM Playground |
+| `creatures/phayanaga3-far` | 396 KB | 3999 | own | © STEAM Playground |
+| `creatures/phayanaga4` | 1018 KB | 13999 | own | © STEAM Playground |
+| `creatures/phayanaga4-far` | 437 KB | 3999 | own | © STEAM Playground |
 | `creatures/phuwi` | 302 KB | 6442 | Tripo | Aowu (Tripo AI model, Phuwi) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/phuwi/3-tripo/phuwi_003_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/pitta` | 757 KB | 6126 | own | © STEAM Playground |
 | `creatures/pitta-far` | 221 KB | 3000 | own | © STEAM Playground |

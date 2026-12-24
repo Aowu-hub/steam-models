@@ -2098,6 +2098,66 @@
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/hornbill"
   },
+  "creatures/irrawaddydolphin": {
+   "file": "models/creatures/irrawaddydolphin.e4335f85.glb",
+   "bytes": 364904,
+   "raw": 792080,
+   "sha384": "sha384-4GKqdIXomF+V3ttK0OjmtdMGVKOZS6VhwMK/PP+gxbUrOXfm+nmCFy2SUNVD1wH0",
+   "tris": 8574,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "swim_fast",
+    "breathe_roll",
+    "spyhop",
+    "spit_water"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Irrawaddy dolphin (Creatursue L-1_2): K.models.load('creatures/irrawaddydolphin') = true size, no height needed · sculpted in code: tools/models/sculpt/irrawaddydolphin.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · swim_fast · breathe_roll · spyhop · spit_water · y 0 = the middle of its body; breathe_roll, spyhop, spit_water: y 0 = the water; breathe_roll plays once and goes 1.35 m deep; spit_water brings its own jet, it lands 1 m in front; bone blow = the blowhole · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 1.1,
+    "swim_fast": 3,
+    "breathe_roll": 1.1
+   }
+  },
+  "creatures/irrawaddydolphin-far": {
+   "file": "models/creatures/irrawaddydolphin-far.ba99b6b5.glb",
+   "bytes": 211720,
+   "raw": 428364,
+   "sha384": "sha384-/lKckk8B9YLm+GdPfa1e2Cm7YiE8C7M19ELOfVXRXOOMbGtvLeG1DPWAAmK0Hc8S",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "swim_fast",
+    "breathe_roll",
+    "spyhop",
+    "spit_water"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Irrawaddy dolphin, far version (past 15 m), same bones and clips as creatures/irrawaddydolphin · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 1.1,
+    "swim_fast": 3,
+    "breathe_roll": 1.1
+   }
+  },
   "creatures/junglefowl": {
    "file": "models/creatures/junglefowl.c058d0a4.glb",
    "bytes": 938068,
@@ -2367,6 +2427,62 @@
    "credit": "© STEAM Playground",
    "source": "",
    "note": "far version (tools/models/far.mjs): same bones + clips as creatures/loris"
+  },
+  "creatures/mekongcatfish": {
+   "file": "models/creatures/mekongcatfish.14786856.glb",
+   "bytes": 393084,
+   "raw": 779292,
+   "sha384": "sha384-quiSA67vteLPOn4doGfbmeLXVENEMRU7GtG7FQPhGWKz3JhGKdL+USW8nZaASigd",
+   "tris": 7542,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "swim_fast",
+    "graze_bed",
+    "show_side"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Mekong giant catfish (Creatursue L-2_1): K.models.load('creatures/mekongcatfish') = true size, no height needed · sculpted in code: tools/models/sculpt/mekongcatfish.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · swim_fast · show_side · graze_bed · y 0 = the middle of its body; graze_bed: y 0 = the river bed · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.55,
+    "swim_fast": 1.9
+   }
+  },
+  "creatures/mekongcatfish-far": {
+   "file": "models/creatures/mekongcatfish-far.d62460cc.glb",
+   "bytes": 183064,
+   "raw": 322852,
+   "sha384": "sha384-tfljJmgK08sCU7OUPbzcB97SfENdlmvW0naUXsZNVShI35RJ3vkz+dMYLEYucjtl",
+   "tris": 3000,
+   "anim": [
+    "idle",
+    "hide",
+    "swim",
+    "swim_fast",
+    "graze_bed",
+    "show_side"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Mekong giant catfish, far version (past 15 m), same bones and clips as creatures/mekongcatfish · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.55,
+    "swim_fast": 1.9
+   }
   },
   "creatures/mudskipper": {
    "file": "models/creatures/mudskipper.3aa7e99e.glb",
@@ -2894,6 +3010,222 @@
    "speed": {
     "walk": 0.221,
     "run": 1.231
+   }
+  },
+  "creatures/phayanaga1": {
+   "file": "models/creatures/phayanaga1.7ce8e2e1.glb",
+   "bytes": 892180,
+   "raw": 1579352,
+   "sha384": "sha384-mb2EUIST1Az7Xzcvx+PG+x2S9Bhp2Z3AJy7fTBuYLY/qbgbagSyBytmUN4MouBLW",
+   "tris": 13998,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "phayanaga1",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 1 (1 head) (Creatursue M-1_1): K.models.load('creatures/phayanaga1') = true size, no height needed · the family's own Tripo model from Avateer Standalone, made long and rigged by tools/models/sculpt/naga.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · greet · dive · rise · y 0 = the water in every clip; it is 2.4 m high above the water, 1.0 m wide, and needs 1.4 m of water under it (hide = the whole body under the water, its top 3 to 35 cm down) · dive, rise and greet play once: dive ends lying under water like hide, rise starts there and ends in idle · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.898
+   }
+  },
+  "creatures/phayanaga1-far": {
+   "file": "models/creatures/phayanaga1-far.3986fd68.glb",
+   "bytes": 342548,
+   "raw": 687044,
+   "sha384": "sha384-jCx7CSKKMiBMiFgdSP1y7m+838YMKPXI/+khLD5YDMDY6sTz71/inm4nxoApD0TB",
+   "tris": 3999,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 1 (1 head), far version (past 15 m), same bones and clips as creatures/phayanaga1 · made by tools/models/sculpt/naga.py",
+   "speed": {
+    "swim": 0.898
+   }
+  },
+  "creatures/phayanaga2": {
+   "file": "models/creatures/phayanaga2.9818ab0c.glb",
+   "bytes": 902544,
+   "raw": 1678316,
+   "sha384": "sha384-RgvXtmcJb7BmG7Vv1OObVN7LJg/3w3UFzPNGZYL5Xxx6PFMOY4cioFqATTZoxz5N",
+   "tris": 14000,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "phayanaga2",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 2 (3 heads) (Creatursue M-1_1): K.models.load('creatures/phayanaga2') = true size, no height needed · the family's own Tripo model from Avateer Standalone, made long and rigged by tools/models/sculpt/naga.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · greet · dive · rise · y 0 = the water in every clip; it is 2.9 m high above the water, 2.4 m wide, and needs 1.8 m of water under it (hide = the whole body under the water, its top 3 to 35 cm down) · dive, rise and greet play once: dive ends lying under water like hide, rise starts there and ends in idle · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.948
+   }
+  },
+  "creatures/phayanaga2-far": {
+   "file": "models/creatures/phayanaga2-far.a3649791.glb",
+   "bytes": 362368,
+   "raw": 780776,
+   "sha384": "sha384-PTFzRbycasdYhMr0D7AiELo5qqhcWe5z0Xz3kB0xOi9LMRHeLuOF8J/1YKcdOvbg",
+   "tris": 4000,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 2 (3 heads), far version (past 15 m), same bones and clips as creatures/phayanaga2 · made by tools/models/sculpt/naga.py",
+   "speed": {
+    "swim": 0.948
+   }
+  },
+  "creatures/phayanaga3": {
+   "file": "models/creatures/phayanaga3.b7d2f5b3.glb",
+   "bytes": 945436,
+   "raw": 1913344,
+   "sha384": "sha384-w2LzlvKl68BLv/nnqORhtC4PB35EkULFdP8AC2NZ5L14jNtlbGHrQ64AJOK/WfSP",
+   "tris": 14000,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "phayanaga3",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 3 (7 heads) (Creatursue M-1_1): K.models.load('creatures/phayanaga3') = true size, no height needed · the family's own Tripo model from Avateer Standalone, made long and rigged by tools/models/sculpt/naga.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · greet · dive · rise · y 0 = the water in every clip; it is 3.5 m high above the water, 3.6 m wide, and needs 1.9 m of water under it (hide = the whole body under the water, its top 3 to 35 cm down) · dive, rise and greet play once: dive ends lying under water like hide, rise starts there and ends in idle · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.963
+   }
+  },
+  "creatures/phayanaga3-far": {
+   "file": "models/creatures/phayanaga3-far.ad9430d9.glb",
+   "bytes": 405252,
+   "raw": 966884,
+   "sha384": "sha384-9ckLL9/406CwFoMn4wC7o1FbPUY8qHVsCYxs4a8pEmAo9HtuyxDncxzBP47auSNh",
+   "tris": 3999,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 3 (7 heads), far version (past 15 m), same bones and clips as creatures/phayanaga3 · made by tools/models/sculpt/naga.py",
+   "speed": {
+    "swim": 0.963
+   }
+  },
+  "creatures/phayanaga4": {
+   "file": "models/creatures/phayanaga4.8283610c.glb",
+   "bytes": 1041920,
+   "raw": 2062168,
+   "sha384": "sha384-OkQ27Ede2wsPwzHAEN1LOBogfmqA4Klognxe9FZ4XZF+DU04F6rC6uO3eybVG/Uw",
+   "tris": 13999,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "phayanaga4",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 4 (9 heads) (Creatursue M-1_1): K.models.load('creatures/phayanaga4') = true size, no height needed · the family's own Tripo model from Avateer Standalone, made long and rigged by tools/models/sculpt/naga.py · 3d-rv7 (Aowu 2026-12-24 \"Go, all your picks\" (legends after the map; Naga 4 forms = 4 sightings)) · clips idle · hide · swim · greet · dive · rise · y 0 = the water in every clip; it is 3.9 m high above the water, 4.2 m wide, and needs 1.9 m of water under it (hide = the whole body under the water, its top 3 to 35 cm down) · dive, rise and greet play once: dive ends lying under water like hide, rise starts there and ends in idle · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 1.027
+   }
+  },
+  "creatures/phayanaga4-far": {
+   "file": "models/creatures/phayanaga4-far.395ab68b.glb",
+   "bytes": 447124,
+   "raw": 1056908,
+   "sha384": "sha384-JD9i9oBaFNVV8aoZo2SXSXy1EN4PmwTca7gUj62MU9+n0HpFqmMYTl8GpzV0w9uK",
+   "tris": 3999,
+   "anim": [
+    "idle",
+    "swim",
+    "greet",
+    "dive",
+    "rise",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_snake",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Phaya Naga, form 4 (9 heads), far version (past 15 m), same bones and clips as creatures/phayanaga4 · made by tools/models/sculpt/naga.py",
+   "speed": {
+    "swim": 1.027
    }
   },
   "creatures/phuwi": {
@@ -5520,7 +5852,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-24T07:19:34.934Z",
+ "built": "2026-12-24T09:10:55.844Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
