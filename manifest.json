@@ -856,6 +856,62 @@
     "walk_land": 0.034
    }
   },
+  "creatures/clownfish": {
+   "file": "models/creatures/clownfish.75ebb0b2.glb",
+   "bytes": 539408,
+   "raw": 1033872,
+   "sha384": "sha384-0LaDUEKijwHQkzfvA/wLsOBa08da2z8nKzEwKDXkiA/SXE/Gq4T4ys7nYExH4r1e",
+   "tris": 6718,
+   "anim": [
+    "idle",
+    "swim",
+    "dart",
+    "nestle",
+    "peek",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Clownfish (Creatursue O-2_1): K.models.load('creatures/clownfish') = true size, no height needed · sculpted in code: tools/models/sculpt/clownfish.py · 3d-oc1 (Aowu 2026-12-25 \"Go, all your picks\" (Coral Ocean look test)) · clips idle · swim · dart · nestle · peek · hide · y 0 = the middle of its body in every clip; 9 cm long, it lives in oc-anemone1 (info.nest = where) · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.12,
+    "dart": 0.5
+   }
+  },
+  "creatures/clownfish-far": {
+   "file": "models/creatures/clownfish-far.b8cc6664.glb",
+   "bytes": 233228,
+   "raw": 366320,
+   "sha384": "sha384-Fi4Al347bCzpidYzZIG6YlqUYRpi75JjPUTJupTLM3D4cSX0bboS4QX03JVceLc9",
+   "tris": 2499,
+   "anim": [
+    "idle",
+    "swim",
+    "dart",
+    "nestle",
+    "peek",
+    "hide"
+   ],
+   "parts": [
+    "body",
+    "rig_fish",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Clownfish, far version, same bones and clips as creatures/clownfish · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.12,
+    "dart": 0.5
+   }
+  },
   "creatures/colugo": {
    "file": "models/creatures/colugo.3f497a07.glb",
    "bytes": 626488,
@@ -1141,10 +1197,10 @@
    }
   },
   "creatures/elephant": {
-   "file": "models/creatures/elephant.6f01a0b2.glb",
-   "bytes": 1185268,
-   "raw": 2116780,
-   "sha384": "sha384-CDwRB86GT6rSXwQPOkdXQNxrrIDSHiE0B6aORDAS0WuxsyJJlm2s1+ayABYpRVwD",
+   "file": "models/creatures/elephant.a11f2777.glb",
+   "bytes": 1223872,
+   "raw": 2173384,
+   "sha384": "sha384-Wq+f3PmecNnvaywI0tUbwkcTvaDd9Z+2HCtLrTAxyxWDDeP0RGSkqmYUGCLFQQzN",
    "tris": 13934,
    "anim": [
     "idle",
@@ -1152,7 +1208,8 @@
     "trunk_lift",
     "ear_flap",
     "walk",
-    "run"
+    "run",
+    "swim"
    ],
    "parts": [
     "body",
@@ -1162,17 +1219,18 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Asian elephant (Creatursue R-1_2), 2.6 m at the back · sculpted in code: tools/models/sculpt/elephant.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\" · clips idle · hide · trunk_lift · ear_flap · walk · run (3d-an2: quick footfall, never all four feet off the ground)",
+   "note": "Asian elephant (Creatursue R-1_2), 2.6 m at the back · sculpted in code: tools/models/sculpt/elephant.py · 3d-an1, Aowu 2026-12-23 16:35 \"Go, all animals\" · clips idle · hide · trunk_lift · ear_flap · walk · run (3d-an2: quick footfall, never all four feet off the ground) · 3d-sw1 swim: y 0 = the water, loops 4.4 s; head dome, back line and trunk are out (trunk tip 1.0 to 1.2 m up), the feet reach 2.55 m down, so it needs 2.6 m of water",
    "speed": {
     "walk": 0.52,
-    "run": 3.99
+    "run": 3.99,
+    "swim": 0.6
    }
   },
   "creatures/elephant-far": {
-   "file": "models/creatures/elephant-far.f3e443ee.glb",
-   "bytes": 322088,
-   "raw": 477256,
-   "sha384": "sha384-0ef9gwBSYFBBzKSqfkwBjgN5jHTC1b4u4rFdBuY+2f+sx6Ky1VzcsvhlbmAXEgg2",
+   "file": "models/creatures/elephant-far.00d8002e.glb",
+   "bytes": 360692,
+   "raw": 533836,
+   "sha384": "sha384-Vh3CE5c71YtmIFjlp2xZRX42CiSOYGVVb9MmaOB4+u56aQBDU7/Ft00yHRhcNoXq",
    "tris": 4000,
    "anim": [
     "idle",
@@ -1180,7 +1238,8 @@
     "trunk_lift",
     "ear_flap",
     "walk",
-    "run"
+    "run",
+    "swim"
    ],
    "parts": [
     "body",
@@ -1190,10 +1249,11 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/elephant",
+   "note": "far version (tools/models/far.mjs): same bones + clips as creatures/elephant · 3d-sw1 swim: y 0 = the water, loops 4.4 s; head dome, back line and trunk are out (trunk tip 1.0 to 1.2 m up), the feet reach 2.55 m down, so it needs 2.6 m of water",
    "speed": {
     "walk": 0.52,
-    "run": 3.99
+    "run": 3.99,
+    "swim": 0.6
    }
   },
   "creatures/featherback": {
@@ -1911,6 +1971,60 @@
    "credit": "Aowu (Tripo AI model, Goldtail)",
    "source": "Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures)",
    "note": "3d-lv1 — Lost Valley creatures for Pinball 3D: K.models.load('creatures/goldtail')"
+  },
+  "creatures/greenturtle": {
+   "file": "models/creatures/greenturtle.ef78b740.glb",
+   "bytes": 656436,
+   "raw": 1271840,
+   "sha384": "sha384-PXV0hE1eDseY7k+kVwWs23QKR9F1OxijcN+Wc+rXxVgmFUy5yEi6HUZgKGY1U1Av",
+   "tris": 7508,
+   "anim": [
+    "idle",
+    "swim",
+    "look",
+    "hide",
+    "graze",
+    "breathe"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Green sea turtle (Creatursue O-1_6): K.models.load('creatures/greenturtle') = true size, no height needed · sculpted in code: tools/models/sculpt/greenturtle.py · 3d-oc1 (Aowu 2026-12-25 \"Go, all your picks\" (Coral Ocean look test)) · clips idle · swim · look · hide · graze · breathe · y 0 = the middle of its body in idle, swim, look; the sand in hide and graze; the water surface in breathe (plays once: up from 0.8 m, two breaths, down again) · speed = metres a second at which the swim looks right",
+   "speed": {
+    "swim": 0.6
+   }
+  },
+  "creatures/greenturtle-far": {
+   "file": "models/creatures/greenturtle-far.95088560.glb",
+   "bytes": 272172,
+   "raw": 512176,
+   "sha384": "sha384-n2oGRREB2XEtQGmVt9HGv/04i0ohw1Y9DOnHjDMTgGZcjgNbpJve634DUEbC0OkY",
+   "tris": 2999,
+   "anim": [
+    "idle",
+    "swim",
+    "look",
+    "hide",
+    "graze",
+    "breathe"
+   ],
+   "parts": [
+    "body",
+    "rig_turtle",
+    "body"
+   ],
+   "license": "own",
+   "credit": "© STEAM Playground",
+   "source": "",
+   "note": "Green sea turtle, far version, same bones and clips as creatures/greenturtle · made by tools/models/far.mjs",
+   "speed": {
+    "swim": 0.6
+   }
   },
   "creatures/hairynoseotter": {
    "file": "models/creatures/hairynoseotter.211a18c0.glb",
@@ -3780,10 +3894,10 @@
    }
   },
   "creatures/sambar": {
-   "file": "models/creatures/sambar.2534c79e.glb",
-   "bytes": 927220,
-   "raw": 1494032,
-   "sha384": "sha384-ixgAp7GkaFHWsTNuAszuKfFQwnrWTXE4HO8tbF8+UwDPZcAlkRgsLLCAje4qNgTq",
+   "file": "models/creatures/sambar.a3c3c3f7.glb",
+   "bytes": 952620,
+   "raw": 1535388,
+   "sha384": "sha384-X26LP2Xes8b82lr4rff76mAJzHb7DpPIbCNCP0/prKpaASgHZO0A4EWinWRzKdUg",
    "tris": 8355,
    "anim": [
     "idle",
@@ -3792,7 +3906,8 @@
     "run",
     "trot",
     "graze_dusk",
-    "browse"
+    "browse",
+    "swim"
    ],
    "parts": [
     "body",
@@ -3802,18 +3917,19 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Sambar deer (Creatursue R-5_9): K.models.load('creatures/sambar') = true size, no height needed · sculpted in code: tools/models/sculpt/deer.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · graze_dusk · browse · speed = metres a second at which the feet hold the ground",
+   "note": "Sambar deer (Creatursue R-5_9): K.models.load('creatures/sambar') = true size, no height needed · sculpted in code: tools/models/sculpt/deer.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · graze_dusk · browse · speed = metres a second at which the feet hold the ground · 3d-sw1 swim: y 0 = the water, loops 2.4 s, neck, head and antlers are out, needs 1.4 m of water",
    "speed": {
     "walk": 0.879,
     "trot": 2.51,
-    "run": 9.143
+    "run": 9.143,
+    "swim": 1.3
    }
   },
   "creatures/sambar-far": {
-   "file": "models/creatures/sambar-far.d11038bb.glb",
-   "bytes": 377108,
-   "raw": 527932,
-   "sha384": "sha384-m1NIeIppsndtqQ5VGRjVs003CpDDh2mjCHKxmySylazKoYlEMHvhjZjCbc+zzxQr",
+   "file": "models/creatures/sambar-far.438804ee.glb",
+   "bytes": 402504,
+   "raw": 569268,
+   "sha384": "sha384-QxrGKez2KkqtwT5MS3bSH55h9JsznBHDE0mjYrx03ouGwvPCMPtII5iZGEuIYgwY",
    "tris": 3000,
    "anim": [
     "idle",
@@ -3822,7 +3938,8 @@
     "run",
     "trot",
     "graze_dusk",
-    "browse"
+    "browse",
+    "swim"
    ],
    "parts": [
     "body",
@@ -3832,11 +3949,12 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Sambar deer, far version (past 15 m), same bones and clips as creatures/sambar · made by tools/models/far.mjs",
+   "note": "Sambar deer, far version (past 15 m), same bones and clips as creatures/sambar · made by tools/models/far.mjs · 3d-sw1 swim: y 0 = the water, loops 2.4 s, neck, head and antlers are out, needs 1.4 m of water",
    "speed": {
     "walk": 0.879,
     "trot": 2.51,
-    "run": 9.143
+    "run": 9.143,
+    "swim": 1.3
    }
   },
   "creatures/saruscrane": {
@@ -4451,10 +4569,10 @@
    }
   },
   "creatures/tapir": {
-   "file": "models/creatures/tapir.145067a1.glb",
-   "bytes": 812664,
-   "raw": 1311004,
-   "sha384": "sha384-Fs8GKlMqFh8NiDlxQV1rj0IwUbf7GSahskGG1eSpmtturE3sL28OXc9BxBRqXLNN",
+   "file": "models/creatures/tapir.8a2a2dd5.glb",
+   "bytes": 872584,
+   "raw": 1391472,
+   "sha384": "sha384-TjgqXPsaQs9+flYna+wBZ8/JGnmEqUxvZfx4ojk2vAc37tgiI5Rwr2+zWMr7/9bj",
    "tris": 8172,
    "anim": [
     "idle",
@@ -4464,7 +4582,9 @@
     "run",
     "stand_side",
     "snout_grab",
-    "night_walk"
+    "night_walk",
+    "swim",
+    "bottom_walk"
    ],
    "parts": [
     "body",
@@ -4474,19 +4594,21 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Malayan tapir (Creatursue R-2_4): K.models.load('creatures/tapir') = true size, no height needed · sculpted in code: tools/models/sculpt/tapir.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stand_side · snout_grab · night_walk · speed = metres a second at which the feet hold the ground",
+   "note": "Malayan tapir (Creatursue R-2_4): K.models.load('creatures/tapir') = true size, no height needed · sculpted in code: tools/models/sculpt/tapir.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stand_side · snout_grab · night_walk · speed = metres a second at which the feet hold the ground · 3d-sw1 swim: y 0 = the water, loops 2.4 s, snout, eyes and the line of the back are out, needs 0.95 m of water · bottom_walk: y 0 = the bottom, slow light steps under water, 0.9 m high",
    "speed": {
     "walk": 0.478,
     "trot": 1.78,
     "night_walk": 0.297,
-    "run": 4.15
+    "run": 4.15,
+    "swim": 0.8,
+    "bottom_walk": 0.346
    }
   },
   "creatures/tapir-far": {
-   "file": "models/creatures/tapir-far.a398d882.glb",
-   "bytes": 358028,
-   "raw": 497744,
-   "sha384": "sha384-GHyCVjfUbCVfeFJaPoKXxi/QNRkrJI6DKqLXpoSNham78AQW7uPuau8Dws0GYOrq",
+   "file": "models/creatures/tapir-far.19b10085.glb",
+   "bytes": 417948,
+   "raw": 578188,
+   "sha384": "sha384-vaGfQtbAccGj2qwfCP1WvcoqRdbQzo5tXvihM+DxHs8EN8UOglVgQHj2LWo0RvGZ",
    "tris": 3000,
    "anim": [
     "idle",
@@ -4496,7 +4618,9 @@
     "run",
     "stand_side",
     "snout_grab",
-    "night_walk"
+    "night_walk",
+    "swim",
+    "bottom_walk"
    ],
    "parts": [
     "body",
@@ -4506,19 +4630,21 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Malayan tapir, far version (past 15 m), same bones and clips as creatures/tapir · made by tools/models/far.mjs",
+   "note": "Malayan tapir, far version (past 15 m), same bones and clips as creatures/tapir · made by tools/models/far.mjs · 3d-sw1 swim: y 0 = the water, loops 2.4 s, snout, eyes and the line of the back are out, needs 0.95 m of water · bottom_walk: y 0 = the bottom, slow light steps under water, 0.9 m high",
    "speed": {
     "walk": 0.478,
     "trot": 1.78,
     "night_walk": 0.297,
-    "run": 4.15
+    "run": 4.15,
+    "swim": 0.8,
+    "bottom_walk": 0.346
    }
   },
   "creatures/tiger": {
-   "file": "models/creatures/tiger.514eb672.glb",
-   "bytes": 1186228,
-   "raw": 1800476,
-   "sha384": "sha384-na6oi0eZkACWRvGDsik3JW0VWisUcEaZQuN+pYxVv1JZJbXUqiAa0/zXVPrFq78z",
+   "file": "models/creatures/tiger.29b57cc3.glb",
+   "bytes": 1216324,
+   "raw": 1846660,
+   "sha384": "sha384-E+maXvS7E1oHH9xmyxLfGPh+Nf4eXSWS6o2ARWmLAqwsp3CEw3c60aR9JbxzVY2a",
    "tris": 7982,
    "anim": [
     "idle",
@@ -4529,7 +4655,8 @@
     "stalk_grass",
     "turn_side",
     "balance_turn",
-    "dusk_walk"
+    "dusk_walk",
+    "swim"
    ],
    "parts": [
     "body",
@@ -4539,20 +4666,21 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Tiger (Creatursue L-1_1): K.models.load('creatures/tiger') = true size, no height needed · sculpted in code: tools/models/sculpt/cat.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stalk_grass · turn_side · balance_turn · dusk_walk · speed = metres a second at which the feet hold the ground",
+   "note": "Tiger (Creatursue L-1_1): K.models.load('creatures/tiger') = true size, no height needed · sculpted in code: tools/models/sculpt/cat.py · 3d-an2 (Aowu 2026-12-23 21:21 \"do all animals too\") · clips idle · hide · walk · trot · run · stalk_grass · turn_side · balance_turn · dusk_walk · speed = metres a second at which the feet hold the ground · 3d-sw1 swim: y 0 = the water, loops 2.6 s, head, neck and tail tip are out, needs 1.1 m of water",
    "speed": {
     "walk": 0.77,
     "trot": 2.18,
     "run": 7.378,
     "stalk_grass": 0.237,
-    "dusk_walk": 0.482
+    "dusk_walk": 0.482,
+    "swim": 1.1
    }
   },
   "creatures/tiger-far": {
-   "file": "models/creatures/tiger-far.3357eafb.glb",
-   "bytes": 490880,
-   "raw": 601276,
-   "sha384": "sha384-DQs1c2jn0QunWzd/h0hiDOMmAFecURWd9oWQiFz+EbG0CUyOQ/3fbNrYrka07Ohy",
+   "file": "models/creatures/tiger-far.cb6feb36.glb",
+   "bytes": 520976,
+   "raw": 647440,
+   "sha384": "sha384-tcjnQ+Dqb6Uh5E8wtqPeZiRyK9T2izHFJXqeVqG7JexBqy2i2acYjlAZzATOxkpj",
    "tris": 3000,
    "anim": [
     "idle",
@@ -4563,7 +4691,8 @@
     "stalk_grass",
     "turn_side",
     "balance_turn",
-    "dusk_walk"
+    "dusk_walk",
+    "swim"
    ],
    "parts": [
     "body",
@@ -4573,13 +4702,14 @@
    "license": "own",
    "credit": "© STEAM Playground",
    "source": "",
-   "note": "Tiger, far version (past 15 m), same bones and clips as creatures/tiger · made by tools/models/far.mjs",
+   "note": "Tiger, far version (past 15 m), same bones and clips as creatures/tiger · made by tools/models/far.mjs · 3d-sw1 swim: y 0 = the water, loops 2.6 s, head, neck and tail tip are out, needs 1.1 m of water",
    "speed": {
     "walk": 0.77,
     "trot": 2.18,
     "run": 7.378,
     "stalk_grass": 0.237,
-    "dusk_walk": 0.482
+    "dusk_walk": 0.482,
+    "swim": 1.1
    }
   },
   "creatures/tigerfish": {
@@ -5852,7 +5982,7 @@
    "note": "pul-r2 — the grand piano load of Pultrick quest T6: K.models.load('props/pul_piano'), front +z"
   }
  },
- "built": "2026-12-24T09:10:55.844Z",
+ "built": "2026-12-25T15:13:16.040Z",
  "keep": [
   "models/creatures/highclaw.12abc6cd.glb",
   "models/creatures/skysail.43266c10.glb",
@@ -5866,6 +5996,14 @@
   "models/creatures/tapir.95fe4c33.glb",
   "models/creatures/tapir-far.1911401c.glb",
   "models/creatures/otter.abe6f069.glb",
-  "models/creatures/otter-far.92910d43.glb"
+  "models/creatures/otter-far.92910d43.glb",
+  "models/creatures/elephant.6f01a0b2.glb",
+  "models/creatures/elephant-far.f3e443ee.glb",
+  "models/creatures/sambar.2534c79e.glb",
+  "models/creatures/sambar-far.d11038bb.glb",
+  "models/creatures/tapir.145067a1.glb",
+  "models/creatures/tapir-far.a398d882.glb",
+  "models/creatures/tiger.514eb672.glb",
+  "models/creatures/tiger-far.3357eafb.glb"
  ]
 }

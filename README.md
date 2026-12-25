@@ -42,6 +42,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/civet-far` | 419 KB | 3000 | own | © STEAM Playground |
 | `creatures/climbingperch` | 438 KB | 6466 | own | © STEAM Playground |
 | `creatures/climbingperch-far` | 180 KB | 2999 | own | © STEAM Playground |
+| `creatures/clownfish` | 527 KB | 6718 | own | © STEAM Playground |
+| `creatures/clownfish-far` | 228 KB | 2499 | own | © STEAM Playground |
 | `creatures/colugo` | 612 KB | 6774 | own | © STEAM Playground |
 | `creatures/colugo-far` | 310 KB | 2999 | own | © STEAM Playground |
 | `creatures/crocodile` | 910 KB | 8438 | own | © STEAM Playground |
@@ -52,8 +54,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/darter-far` | 290 KB | 3000 | own | © STEAM Playground |
 | `creatures/draco` | 723 KB | 6820 | own | © STEAM Playground |
 | `creatures/draco-far` | 284 KB | 3000 | own | © STEAM Playground |
-| `creatures/elephant` | 1157 KB | 13934 | own | © STEAM Playground |
-| `creatures/elephant-far` | 315 KB | 4000 | own | © STEAM Playground |
+| `creatures/elephant` | 1195 KB | 13934 | own | © STEAM Playground |
+| `creatures/elephant-far` | 352 KB | 4000 | own | © STEAM Playground |
 | `creatures/featherback` | 475 KB | 4960 | own | © STEAM Playground |
 | `creatures/featherback-far` | 201 KB | 3000 | own | © STEAM Playground |
 | `creatures/fireback` | 901 KB | 8306 | own | © STEAM Playground |
@@ -80,6 +82,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/goldencat` | 1070 KB | 7862 | own | © STEAM Playground |
 | `creatures/goldencat-far` | 446 KB | 3000 | own | © STEAM Playground |
 | `creatures/goldtail` | 381 KB | 6361 | Tripo | Aowu (Tripo AI model, Goldtail) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/goldtail/3-tripo/goldtail_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
+| `creatures/greenturtle` | 641 KB | 7508 | own | © STEAM Playground |
+| `creatures/greenturtle-far` | 266 KB | 2999 | own | © STEAM Playground |
 | `creatures/hairynoseotter` | 950 KB | 8394 | own | © STEAM Playground |
 | `creatures/hairynoseotter-far` | 426 KB | 2999 | own | © STEAM Playground |
 | `creatures/hawkmoth` | 641 KB | 6150 | own | © STEAM Playground |
@@ -150,8 +154,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/ridger` | 258 KB | 3467 | Tripo | Aowu (Tripo AI model, Ridger the raptor) · Aowu's own Tripo generation ridger_002_tex.glb (6.2k △, 1k texture) — weld + simplify to 3.5k △, texture 256 by the 🧊 Classic 3D chat (c3-pb3p) · rigged (mesh untouched) with the 🦕 dino body plan, 22 bones, by the 🧊 3DKit chat: node tools/models/rig-creature.mjs … tools/models/rigs/ridger.json |
 | `creatures/riverprawn` | 716 KB | 8256 | own | © STEAM Playground |
 | `creatures/riverprawn-far` | 473 KB | 3000 | own | © STEAM Playground |
-| `creatures/sambar` | 905 KB | 8355 | own | © STEAM Playground |
-| `creatures/sambar-far` | 368 KB | 3000 | own | © STEAM Playground |
+| `creatures/sambar` | 930 KB | 8355 | own | © STEAM Playground |
+| `creatures/sambar-far` | 393 KB | 3000 | own | © STEAM Playground |
 | `creatures/saruscrane` | 936 KB | 8494 | own | © STEAM Playground |
 | `creatures/saruscrane-far` | 367 KB | 3000 | own | © STEAM Playground |
 | `creatures/scopsowl` | 917 KB | 8486 | own | © STEAM Playground |
@@ -174,10 +178,10 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/sunbear-far` | 404 KB | 3000 | own | © STEAM Playground |
 | `creatures/swampeel` | 368 KB | 5878 | own | © STEAM Playground |
 | `creatures/swampeel-far` | 188 KB | 3000 | own | © STEAM Playground |
-| `creatures/tapir` | 794 KB | 8172 | own | © STEAM Playground |
-| `creatures/tapir-far` | 350 KB | 3000 | own | © STEAM Playground |
-| `creatures/tiger` | 1158 KB | 7982 | own | © STEAM Playground |
-| `creatures/tiger-far` | 479 KB | 3000 | own | © STEAM Playground |
+| `creatures/tapir` | 852 KB | 8172 | own | © STEAM Playground |
+| `creatures/tapir-far` | 408 KB | 3000 | own | © STEAM Playground |
+| `creatures/tiger` | 1188 KB | 7982 | own | © STEAM Playground |
+| `creatures/tiger-far` | 509 KB | 3000 | own | © STEAM Playground |
 | `creatures/tigerfish` | 545 KB | 6368 | own | © STEAM Playground |
 | `creatures/tigerfish-far` | 220 KB | 3000 | own | © STEAM Playground |
 | `creatures/toad` | 756 KB | 7656 | own | © STEAM Playground |
