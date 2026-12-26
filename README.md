@@ -9,9 +9,13 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | Model | Size | Triangles | Licence | Credit |
 |---|---|---|---|---|
 | `creatures/aardvark` | 793 KB | 7284 | own | © STEAM Playground |
-| `creatures/aardvark-far` | 367 KB | 2556 | own | © STEAM Playground |
+| `creatures/aardvark-far` | 366 KB | 2556 | own | © STEAM Playground |
+| `creatures/aardwolf` | 1067 KB | 8518 | own | © STEAM Playground |
+| `creatures/aardwolf-far` | 438 KB | 2657 | own | © STEAM Playground |
 | `creatures/addax` | 939 KB | 7429 | own | © STEAM Playground |
 | `creatures/addax-far` | 389 KB | 3025 | own | © STEAM Playground |
+| `creatures/africancivet` | 1075 KB | 9756 | own | © STEAM Playground |
+| `creatures/africancivet-far` | 431 KB | 3069 | own | © STEAM Playground |
 | `creatures/africangoldencat` | 1019 KB | 6842 | own | © STEAM Playground |
 | `creatures/africangoldencat-far` | 387 KB | 2219 | own | © STEAM Playground |
 | `creatures/antlion` | 676 KB | 8274 | own | © STEAM Playground |
@@ -48,8 +52,12 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/atlasmoth-far` | 244 KB | 3000 | own | © STEAM Playground |
 | `creatures/augurbuzzard` | 868 KB | 8450 | own | © STEAM Playground |
 | `creatures/augurbuzzard-far` | 271 KB | 2798 | own | © STEAM Playground |
+| `creatures/avocet` | 971 KB | 9946 | own | © STEAM Playground |
+| `creatures/avocet-far` | 326 KB | 2999 | own | © STEAM Playground |
 | `creatures/baboon` | 1259 KB | 10531 | own | © STEAM Playground |
 | `creatures/baboon-far` | 396 KB | 2403 | own | © STEAM Playground |
+| `creatures/baboonspider` | 976 KB | 10368 | own | © STEAM Playground |
+| `creatures/baboonspider-far` | 520 KB | 3000 | own | © STEAM Playground |
 | `creatures/baby_ankylo` | 75 KB | 1998 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_bird` | 60 KB | 1746 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
 | `creatures/baby_duckbill` | 64 KB | 1908 | CC0 | STEAM Playground (code-built, 🧊 3DKit 3d-lv2) · tools/models/lv-babies.mjs (no texture: painted vertex colours) |
@@ -72,6 +80,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/barbarysheep-far` | 369 KB | 2938 | own | © STEAM Playground |
 | `creatures/basketstar` | 869 KB | 8430 | own | © STEAM Playground |
 | `creatures/basketstar-far` | 430 KB | 3340 | own | © STEAM Playground |
+| `creatures/batearedfox` | 1070 KB | 8724 | own | © STEAM Playground |
+| `creatures/batearedfox-far` | 406 KB | 2598 | own | © STEAM Playground |
 | `creatures/bathawk` | 935 KB | 11042 | own | © STEAM Playground |
 | `creatures/bathawk-far` | 370 KB | 3692 | own | © STEAM Playground |
 | `creatures/beardedseal` | 520 KB | 7524 | own | © STEAM Playground |
@@ -196,6 +206,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/crownedbullfrog-far` | 345 KB | 3000 | own | © STEAM Playground |
 | `creatures/crownedcrane` | 983 KB | 9334 | own | © STEAM Playground |
 | `creatures/crownedcrane-far` | 319 KB | 3056 | own | © STEAM Playground |
+| `creatures/crownedeagle` | 1005 KB | 10414 | own | © STEAM Playground |
+| `creatures/crownedeagle-far` | 377 KB | 3000 | own | © STEAM Playground |
 | `creatures/cuttlefish` | 582 KB | 6640 | own | © STEAM Playground |
 | `creatures/cuttlefish-far` | 382 KB | 2999 | own | © STEAM Playground |
 | `creatures/dabblizard` | 982 KB | 7878 | own | © STEAM Playground |
@@ -238,16 +250,20 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/dugong-far` | 293 KB | 3999 | own | © STEAM Playground |
 | `creatures/dugongcalf` | 603 KB | 10904 | own | © STEAM Playground |
 | `creatures/dugongcalf-far` | 241 KB | 3000 | own | © STEAM Playground |
+| `creatures/duiker` | 890 KB | 7636 | own | © STEAM Playground |
+| `creatures/duiker-far` | 339 KB | 2326 | own | © STEAM Playground |
 | `creatures/dumbooctopus` | 732 KB | 9872 | own | © STEAM Playground |
 | `creatures/dumbooctopus-far` | 485 KB | 2496 | own | © STEAM Playground |
 | `creatures/eagleowl` | 958 KB | 8482 | own | © STEAM Playground |
 | `creatures/eagleowl-far` | 285 KB | 3034 | own | © STEAM Playground |
 | `creatures/eagleray` | 610 KB | 6008 | own | © STEAM Playground |
 | `creatures/eagleray-far` | 356 KB | 3000 | own | © STEAM Playground |
+| `creatures/eggsnake` | 749 KB | 6968 | own | © STEAM Playground |
+| `creatures/eggsnake-far` | 285 KB | 2548 | own | © STEAM Playground |
 | `creatures/egyptianfruitbat` | 729 KB | 10103 | own | © STEAM Playground |
 | `creatures/egyptianfruitbat-far` | 256 KB | 3467 | own | © STEAM Playground |
 | `creatures/egyptvulture` | 940 KB | 9958 | own | © STEAM Playground |
-| `creatures/egyptvulture-far` | 316 KB | 3000 | own | © STEAM Playground |
+| `creatures/egyptvulture-far` | 321 KB | 3000 | own | © STEAM Playground |
 | `creatures/elephant` | 1195 KB | 13934 | own | © STEAM Playground |
 | `creatures/elephant-far` | 352 KB | 4000 | own | © STEAM Playground |
 | `creatures/ermine` | 1014 KB | 7678 | own | © STEAM Playground |
@@ -312,6 +328,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/frogmouth-far` | 296 KB | 2999 | own | © STEAM Playground |
 | `creatures/frogmouthcatfish` | 540 KB | 7968 | own | © STEAM Playground |
 | `creatures/frogmouthcatfish-far` | 217 KB | 3000 | own | © STEAM Playground |
+| `creatures/gaboon` | 970 KB | 8598 | own | © STEAM Playground |
+| `creatures/gaboon-far` | 349 KB | 3000 | own | © STEAM Playground |
 | `creatures/gardeneel` | 349 KB | 5072 | own | © STEAM Playground |
 | `creatures/gardeneel-far` | 175 KB | 2592 | own | © STEAM Playground |
 | `creatures/gaur` | 805 KB | 8051 | own | © STEAM Playground |
@@ -326,12 +344,16 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/giantcarp-far` | 219 KB | 2999 | own | © STEAM Playground |
 | `creatures/giantclam` | 726 KB | 8264 | own | © STEAM Playground |
 | `creatures/giantclam-far` | 283 KB | 3000 | own | © STEAM Playground |
+| `creatures/giantmillipede` | 810 KB | 10194 | own | © STEAM Playground |
+| `creatures/giantmillipede-far` | 430 KB | 3000 | own | © STEAM Playground |
 | `creatures/giantray` | 721 KB | 8456 | own | © STEAM Playground |
 | `creatures/giantray-far` | 292 KB | 2999 | own | © STEAM Playground |
 | `creatures/giantsquirrel` | 1037 KB | 8432 | own | © STEAM Playground |
 | `creatures/giantsquirrel-far` | 447 KB | 3000 | own | © STEAM Playground |
 | `creatures/gibbon` | 1105 KB | 8466 | own | © STEAM Playground |
 | `creatures/gibbon-far` | 377 KB | 3000 | own | © STEAM Playground |
+| `creatures/giraffe` | 1092 KB | 8382 | own | © STEAM Playground |
+| `creatures/giraffe-far` | 425 KB | 2566 | own | © STEAM Playground |
 | `creatures/glasscatfish` | 564 KB | 8424 | own | © STEAM Playground |
 | `creatures/glasscatfish-far` | 253 KB | 2998 | own | © STEAM Playground |
 | `creatures/globeskimmer` | 770 KB | 8368 | own | © STEAM Playground |
@@ -368,6 +390,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/hairypuffer-far` | 264 KB | 2999 | own | © STEAM Playground |
 | `creatures/halfbeak` | 621 KB | 5790 | own | © STEAM Playground |
 | `creatures/halfbeak-far` | 205 KB | 2999 | own | © STEAM Playground |
+| `creatures/hamerkop` | 983 KB | 9548 | own | © STEAM Playground |
+| `creatures/hamerkop-far` | 361 KB | 3000 | own | © STEAM Playground |
 | `creatures/harlequinshrimp` | 830 KB | 6574 | own | © STEAM Playground |
 | `creatures/harlequinshrimp-far` | 548 KB | 3000 | own | © STEAM Playground |
 | `creatures/harpseal` | 533 KB | 7572 | own | © STEAM Playground |
@@ -376,6 +400,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/hawkmoth-far` | 266 KB | 3000 | own | © STEAM Playground |
 | `creatures/hawksbill` | 713 KB | 7596 | own | © STEAM Playground |
 | `creatures/hawksbill-far` | 312 KB | 3000 | own | © STEAM Playground |
+| `creatures/heartbat` | 807 KB | 9741 | own | © STEAM Playground |
+| `creatures/heartbat-far` | 305 KB | 2999 | own | © STEAM Playground |
 | `creatures/helmeted` | 931 KB | 9520 | own | © STEAM Playground |
 | `creatures/helmeted-far` | 307 KB | 2780 | own | © STEAM Playground |
 | `creatures/hermitcrab` | 688 KB | 7460 | own | © STEAM Playground |
@@ -443,6 +469,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/leopardcat-far` | 437 KB | 2999 | own | © STEAM Playground |
 | `creatures/lesserflamingo` | 888 KB | 8082 | own | © STEAM Playground |
 | `creatures/lesserflamingo-far` | 279 KB | 2682 | own | © STEAM Playground |
+| `creatures/lhoest` | 1093 KB | 9422 | own | © STEAM Playground |
+| `creatures/lhoest-far` | 397 KB | 2189 | own | © STEAM Playground |
 | `creatures/linsang` | 1002 KB | 7418 | own | © STEAM Playground |
 | `creatures/linsang-far` | 318 KB | 2196 | own | © STEAM Playground |
 | `creatures/lionfish` | 647 KB | 7600 | own | © STEAM Playground |
@@ -479,6 +507,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/molerat-far` | 277 KB | 2292 | own | © STEAM Playground |
 | `creatures/mongoose` | 1025 KB | 8098 | own | © STEAM Playground |
 | `creatures/mongoose-far` | 439 KB | 2999 | own | © STEAM Playground |
+| `creatures/moonmoth` | 963 KB | 9600 | own | © STEAM Playground |
+| `creatures/moonmoth-far` | 320 KB | 2999 | own | © STEAM Playground |
 | `creatures/moorishidol` | 436 KB | 6050 | own | © STEAM Playground |
 | `creatures/moorishidol-far` | 205 KB | 2999 | own | © STEAM Playground |
 | `creatures/moray` | 457 KB | 7600 | own | © STEAM Playground |
@@ -597,6 +627,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/redphalarope-far` | 336 KB | 3635 | own | © STEAM Playground |
 | `creatures/redthroatedloon` | 808 KB | 8160 | own | © STEAM Playground |
 | `creatures/redthroatedloon-far` | 333 KB | 2896 | own | © STEAM Playground |
+| `creatures/reedbuck` | 952 KB | 7876 | own | © STEAM Playground |
+| `creatures/reedbuck-far` | 343 KB | 2425 | own | © STEAM Playground |
 | `creatures/reefmanta` | 536 KB | 6288 | own | © STEAM Playground |
 | `creatures/reefmanta-far` | 299 KB | 2999 | own | © STEAM Playground |
 | `creatures/rhinohornbill` | 749 KB | 8124 | own | © STEAM Playground |
@@ -680,6 +712,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/seaurchin-far` | 325 KB | 3286 | own | © STEAM Playground |
 | `creatures/secretarybird` | 930 KB | 8832 | own | © STEAM Playground |
 | `creatures/secretarybird-far` | 322 KB | 2864 | own | © STEAM Playground |
+| `creatures/sengi` | 1050 KB | 8476 | own | © STEAM Playground |
+| `creatures/sengi-far` | 415 KB | 2697 | own | © STEAM Playground |
 | `creatures/serow` | 945 KB | 7928 | own | © STEAM Playground |
 | `creatures/serow-far` | 324 KB | 1988 | own | © STEAM Playground |
 | `creatures/serval` | 1035 KB | 6842 | own | © STEAM Playground |
@@ -721,13 +755,15 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/spanishdancer-far` | 264 KB | 2999 | own | © STEAM Playground |
 | `creatures/spinylobster` | 881 KB | 7750 | own | © STEAM Playground |
 | `creatures/spinylobster-far` | 448 KB | 3000 | own | © STEAM Playground |
-| `creatures/spinymouse` | 1056 KB | 8002 | own | © STEAM Playground |
-| `creatures/spinymouse-far` | 421 KB | 2873 | own | © STEAM Playground |
+| `creatures/spinymouse` | 1048 KB | 8002 | own | © STEAM Playground |
+| `creatures/spinymouse-far` | 414 KB | 2873 | own | © STEAM Playground |
 | `creatures/spittingcobra` | 870 KB | 7990 | own | © STEAM Playground |
 | `creatures/spittingcobra-far` | 325 KB | 2778 | own | © STEAM Playground |
 | `creatures/splashell` | 352 KB | 6158 | Tripo | Aowu (Tripo AI model, Splashell) · Aowu's own Tripo generation for Avateer Standalone (modelist folder bosses/Island 1/splashell/3-tripo/splashell_002_tex.glb) — mesh untouched, texture 512 JPEG (table-size creatures) |
 | `creatures/spoonbilledsandpiper` | 938 KB | 8411 | own | © STEAM Playground |
 | `creatures/spoonbilledsandpiper-far` | 400 KB | 2807 | own | © STEAM Playground |
+| `creatures/springhare` | 1010 KB | 8776 | own | © STEAM Playground |
+| `creatures/springhare-far` | 321 KB | 2593 | own | © STEAM Playground |
 | `creatures/spurredtortoise` | 803 KB | 8582 | own | © STEAM Playground |
 | `creatures/spurredtortoise-far` | 279 KB | 3046 | own | © STEAM Playground |
 | `creatures/standardnightjar` | 1108 KB | 8792 | own | © STEAM Playground |
@@ -746,10 +782,14 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/sunbear-far` | 404 KB | 3000 | own | © STEAM Playground |
 | `creatures/sunbird` | 827 KB | 8962 | own | © STEAM Playground |
 | `creatures/sunbird-far` | 309 KB | 2870 | own | © STEAM Playground |
+| `creatures/suni` | 946 KB | 7549 | own | © STEAM Playground |
+| `creatures/suni-far` | 351 KB | 2305 | own | © STEAM Playground |
 | `creatures/sunstar` | 1007 KB | 9856 | own | © STEAM Playground |
 | `creatures/sunstar-far` | 473 KB | 3000 | own | © STEAM Playground |
 | `creatures/suvannamaccha` | 1889 KB | 16977 | own | © STEAM Playground |
 | `creatures/suvannamaccha-far` | 722 KB | 6800 | own | © STEAM Playground |
+| `creatures/swallowtail` | 760 KB | 6390 | own | © STEAM Playground |
+| `creatures/swallowtail-far` | 252 KB | 2048 | own | © STEAM Playground |
 | `creatures/swampeel` | 431 KB | 5878 | own | © STEAM Playground |
 | `creatures/swampeel-far` | 194 KB | 3000 | own | © STEAM Playground |
 | `creatures/tadpoleshrimp` | 713 KB | 7894 | own | © STEAM Playground |
@@ -791,6 +831,8 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/upsidedownjelly-far` | 401 KB | 2656 | own | © STEAM Playground |
 | `creatures/velvetmite` | 771 KB | 9978 | own | © STEAM Playground |
 | `creatures/velvetmite-far` | 335 KB | 2213 | own | © STEAM Playground |
+| `creatures/verreauxowl` | 939 KB | 8868 | own | © STEAM Playground |
+| `creatures/verreauxowl-far` | 266 KB | 2452 | own | © STEAM Playground |
 | `creatures/vulture` | 857 KB | 8734 | own | © STEAM Playground |
 | `creatures/vulture-far` | 290 KB | 2766 | own | © STEAM Playground |
 | `creatures/walkingcatfish` | 453 KB | 6356 | own | © STEAM Playground |
@@ -823,18 +865,22 @@ Please don't re-host these files; this repo is written ONLY by the private `aowu
 | `creatures/whistlingduck-far` | 274 KB | 3000 | own | © STEAM Playground |
 | `creatures/whitespotpuffer` | 555 KB | 7202 | own | © STEAM Playground |
 | `creatures/whitespotpuffer-far` | 292 KB | 2999 | own | © STEAM Playground |
+| `creatures/whitetailmongoose` | 1121 KB | 8824 | own | © STEAM Playground |
+| `creatures/whitetailmongoose-far` | 389 KB | 2691 | own | © STEAM Playground |
 | `creatures/whitewingduck` | 965 KB | 8278 | own | © STEAM Playground |
 | `creatures/whitewingduck-far` | 336 KB | 3055 | own | © STEAM Playground |
 | `creatures/wildcat` | 1132 KB | 8254 | own | © STEAM Playground |
 | `creatures/wildcat-far` | 428 KB | 2718 | own | © STEAM Playground |
 | `creatures/wolf` | 1201 KB | 9454 | own | © STEAM Playground |
-| `creatures/wolf-far` | 457 KB | 3063 | own | © STEAM Playground |
+| `creatures/wolf-far` | 458 KB | 3063 | own | © STEAM Playground |
 | `creatures/wolfspider` | 926 KB | 10108 | own | © STEAM Playground |
 | `creatures/wolfspider-far` | 526 KB | 3000 | own | © STEAM Playground |
 | `creatures/wolverine` | 1183 KB | 9114 | own | © STEAM Playground |
 | `creatures/wolverine-far` | 507 KB | 3600 | own | © STEAM Playground |
 | `creatures/woollybear` | 842 KB | 8274 | own | © STEAM Playground |
 | `creatures/woollybear-far` | 373 KB | 3399 | own | © STEAM Playground |
+| `creatures/yellowbat` | 863 KB | 10124 | own | © STEAM Playground |
+| `creatures/yellowbat-far` | 331 KB | 3000 | own | © STEAM Playground |
 | `creatures/yellowbilledloon` | 869 KB | 8118 | own | © STEAM Playground |
 | `creatures/yellowbilledloon-far` | 397 KB | 4099 | own | © STEAM Playground |
 | `creatures/zebrashark` | 527 KB | 6480 | own | © STEAM Playground |
